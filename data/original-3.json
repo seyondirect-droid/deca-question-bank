@@ -1,0 +1,1617 @@
+[
+  {
+    "id": "o-pi-01",
+    "pi": "PI:001",
+    "difficulty": "easy",
+    "concept": "Price as an exchange value",
+    "stem": "Which element of the offer is its price?",
+    "scenario": "A bike shop charges $18 to reserve a cargo bike for one hour.",
+    "choices": [
+      "Hourly charge",
+      "Pickup location",
+      "Helmet fitting",
+      "Reminder email"
+    ],
+    "answer": 0,
+    "why": [
+      "The $18 is the amount the customer gives up in the exchange.",
+      "The location concerns access and distribution.",
+      "Fitting is part of the service provided.",
+      "The reminder is a communication with the customer."
+    ],
+    "tags": [
+      "exchange value",
+      "service price"
+    ]
+  },
+  {
+    "id": "o-pi-02",
+    "pi": "PI:002",
+    "difficulty": "easy",
+    "concept": "Markup based on cost",
+    "stem": "What is the selling price?",
+    "scenario": "A shop buys a planter for $20 and adds 25% of cost to set its price.",
+    "choices": [
+      "$25",
+      "$5",
+      "$24",
+      "$26.67"
+    ],
+    "answer": 0,
+    "why": [
+      "A quarter of $20 is $5. Adding $5 to cost gives $25.",
+      "This is the markup in dollars before adding the base cost.",
+      "Adding $4 would be a 20% markup on cost.",
+      "Dividing cost by 0.75 would target a 25% margin on selling price."
+    ],
+    "tags": [
+      "markup on cost",
+      "margin"
+    ]
+  },
+  {
+    "id": "o-pi-03",
+    "pi": "PI:001",
+    "difficulty": "medium",
+    "concept": "Delivered price comparisons",
+    "stem": "Which offer costs less for 12 cases, and by how much?",
+    "scenario": "Supplier East quotes $44 per case plus $48 shipping per 12-case order. Supplier West quotes $47 per case with shipping included. Product and service are identical.",
+    "choices": [
+      "East by $12",
+      "West by $12",
+      "East by $36",
+      "West by $48"
+    ],
+    "answer": 1,
+    "why": [
+      "The $12 difference favors the delivered offer from West.",
+      "East costs 12 × $44 + $48 = $576. West costs 12 × $47 = $564.",
+      "This compares only the unit quotes and omits East's freight.",
+      "West saves on freight but charges $36 more for the cases."
+    ],
+    "tags": [
+      "freight",
+      "delivered price"
+    ]
+  },
+  {
+    "id": "o-pi-04",
+    "pi": "PI:016",
+    "difficulty": "medium",
+    "concept": "Controlling automated quotes",
+    "stem": "Which change addresses the cause while preserving automated quotes?",
+    "scenario": "A distributor's pricing tool still uses a discontinued freight allowance. Sales reps notice that distant deliveries produce unusually low margins.",
+    "choices": [
+      "Estimate profitability using only the invoice price.",
+      "Update the freight rule and verify sample quotes by delivery zone.",
+      "Add the same dollar amount to every order nationwide.",
+      "Require larger discounts on distant deliveries."
+    ],
+    "answer": 1,
+    "why": [
+      "The selling price alone omits delivery and product costs.",
+      "This corrects the obsolete input and tests quotes exposed to it.",
+      "This spreads a location-specific error to other customers.",
+      "Extra discounts further reduce the affected margins."
+    ],
+    "tags": [
+      "automated quoting",
+      "pricing rules"
+    ]
+  },
+  {
+    "id": "o-pi-05",
+    "pi": "PI:015",
+    "difficulty": "easy",
+    "concept": "Independent pricing",
+    "stem": "Which action preserves independent pricing?",
+    "scenario": "Two competing print shops sell similar poster packages.",
+    "choices": [
+      "Take turns announcing a prearranged increase.",
+      "Exchange promises to end discounts on the same day.",
+      "Use the shop's own costs and demand estimates to set next month's price.",
+      "Privately agree on a minimum poster price."
+    ],
+    "answer": 2,
+    "why": [
+      "Alternating announcements still implements a shared decision.",
+      "A mutual promise coordinates the competing shops' prices.",
+      "The business makes its own decision using its operating conditions.",
+      "The shops would jointly set a floor for competitors."
+    ],
+    "tags": [
+      "price fixing",
+      "competition"
+    ]
+  },
+  {
+    "id": "o-pi-06",
+    "pi": "PI:017",
+    "difficulty": "medium",
+    "concept": "Binding price ceilings",
+    "stem": "What result follows from the quantities given?",
+    "scenario": "A venue's usual clearing price for a booth is $90. At a binding $60 ceiling, 150 vendors want booths while organizers offer 95.",
+    "choices": [
+      "A shortage of 95 booths",
+      "A balanced market at 150 booths",
+      "A shortage of 55 booths",
+      "A surplus of 55 booths"
+    ],
+    "answer": 2,
+    "why": [
+      "Ninety-five booths can be supplied, so only the remaining requests are unfilled.",
+      "Interest in 150 booths does not create the missing supply.",
+      "At $60 demand exceeds supply by 150 − 95 = 55.",
+      "A surplus would require more booths offered than requested."
+    ],
+    "tags": [
+      "price ceiling",
+      "shortage"
+    ]
+  },
+  {
+    "id": "o-pi-07",
+    "pi": "PI:002",
+    "difficulty": "hard",
+    "concept": "Discount and contribution trade-offs",
+    "stem": "How would the price cut change total monthly contribution?",
+    "scenario": "A museum store sells 200 kits at $30 each per month. Variable cost is $18 per kit. A price cut to $27 is expected to raise monthly sales to 250. Fixed costs stay constant.",
+    "choices": [
+      "Increase it by $750",
+      "Increase it by $150",
+      "Decrease it by $600",
+      "Decrease it by $150"
+    ],
+    "answer": 3,
+    "why": [
+      "Revenue increases by $750, but selling 50 extra kits adds $900 in variable cost.",
+      "The absolute difference is $150, but the lower-price plan earns less contribution.",
+      "This applies the $3 cut to current units while ignoring contribution from extra volume.",
+      "Current contribution is 200 × $12 = $2,400. The proposed contribution is 250 × $9 = $2,250."
+    ],
+    "tags": [
+      "unit contribution",
+      "discount analysis"
+    ]
+  },
+  {
+    "id": "o-pi-08",
+    "pi": "PI:016",
+    "difficulty": "hard",
+    "concept": "Evaluating dynamic pricing",
+    "stem": "Which setting maximizes forecast contribution, and by how much?",
+    "scenario": "A hotel tests an automated rate on 100 rooms for one night. Comparable demand gives two forecasts. At $110 it would sell 85 rooms. At $125 it would sell 72. Serving an occupied room costs $30. Fixed costs are identical.",
+    "choices": [
+      "$110, by $350",
+      "$125, by $1,080",
+      "$110, by $390",
+      "$125, by $40"
+    ],
+    "answer": 3,
+    "why": [
+      "The lower rate earns $350 more revenue, but incurs $390 more variable cost.",
+      "This applies the $15 increase to 72 bookings while ignoring the contribution from the 13 bookings lost.",
+      "This is the cost of servicing the extra 13 rooms, an expense of the lower rate.",
+      "The rates yield 72 × $95 = $6,840 and 85 × $80 = $6,800. The higher rate leads by $40."
+    ],
+    "tags": [
+      "dynamic pricing",
+      "occupancy",
+      "contribution"
+    ]
+  },
+  {
+    "id": "o-pi-09",
+    "pi": "PI:017",
+    "difficulty": "medium",
+    "concept": "Transparent advertised prices",
+    "stem": "Which display best serves this aim?",
+    "scenario": "A rental shop promotes a $12 day rate. Every renter must also pay the shop a $7 handling fee. The owner wants customers to compare the full compulsory charge easily.",
+    "choices": [
+      "Show $19 per day prominently and itemize the two charges underneath.",
+      "Show $12 and reveal handling after the customer signs.",
+      "Call the $7 an optional service on signs.",
+      "Advertise savings of $7 without changing the final bill."
+    ],
+    "answer": 0,
+    "why": [
+      "Every customer can see the full charge and understand its components.",
+      "A comparison made before signing would omit the compulsory fee.",
+      "That description contradicts the fee charged to every renter.",
+      "There is no $7 saving if the required payment stays the same."
+    ],
+    "tags": [
+      "price transparency",
+      "mandatory fees"
+    ]
+  },
+  {
+    "id": "o-pi-10",
+    "pi": "PI:002",
+    "difficulty": "hard",
+    "concept": "Markdown and target margin",
+    "stem": "What original ticket price meets both targets exactly?",
+    "scenario": "A store needs a 30% gross margin on the final selling price of a $42-cost jacket. It plans to discount the original ticket by 20%.",
+    "choices": [
+      "$75",
+      "$60",
+      "$68.25",
+      "$72"
+    ],
+    "answer": 0,
+    "why": [
+      "The sale price must be $42 ÷ 0.70 = $60. A $75 ticket discounted by 20% yields $60.",
+      "This is the required final selling price. Discounting it would reduce the margin below target.",
+      "This begins with a 30% markup on cost, which differs from a 30% margin on sales.",
+      "Adding 20% to $60 fails to reverse a 20% reduction on the larger original ticket."
+    ],
+    "tags": [
+      "markdown",
+      "gross margin",
+      "target price"
+    ]
+  },
+  {
+    "id": "o-pm-01",
+    "pi": "PM:024",
+    "difficulty": "easy",
+    "concept": "Maturity in a product life cycle",
+    "stem": "Which stage best fits this pattern?",
+    "scenario": "A widely owned desk lamp sells steadily. Most purchases replace worn lamps, and similar models compete for established customers.",
+    "choices": [
+      "Growth",
+      "Decline",
+      "Maturity",
+      "Introduction"
+    ],
+    "answer": 2,
+    "why": [
+      "Growth normally brings rapidly rising adoption and sales.",
+      "The case specifies steady sales rather than a sustained contraction.",
+      "Broad adoption and leveling sales are characteristic of a mature market.",
+      "An introductory product is still building initial awareness and distribution."
+    ],
+    "tags": [
+      "product life cycle",
+      "replacement demand"
+    ]
+  },
+  {
+    "id": "o-pm-02",
+    "pi": "PM:003",
+    "difficulty": "medium",
+    "concept": "Assortment breadth and depth",
+    "stem": "What changed in its assortment?",
+    "scenario": "A bakery sells bread and cakes. It adds three new bread flavors and keeps its existing categories.",
+    "choices": [
+      "The bread line contracted.",
+      "The cake line was repositioned.",
+      "The depth of the bread line increased.",
+      "The breadth of the mix increased by three lines."
+    ],
+    "answer": 2,
+    "why": [
+      "Contraction would remove variants rather than add them.",
+      "The case describes no change to cakes or how customers perceive them.",
+      "More variants were added within an existing line.",
+      "The business still offers the same two product lines."
+    ],
+    "tags": [
+      "product depth",
+      "assortment"
+    ]
+  },
+  {
+    "id": "o-pm-03",
+    "pi": "PM:019",
+    "difficulty": "easy",
+    "concept": "Measurable service standards",
+    "stem": "Which statement meets that need?",
+    "scenario": "A repair shop wants a standard that a supervisor can verify from work records.",
+    "choices": [
+      "Make every estimate feel quick.",
+      "Be the most helpful repair shop in town.",
+      "Make the estimate better than expected.",
+      "Send an estimate within two business days of intake."
+    ],
+    "answer": 3,
+    "why": [
+      "The phrase supplies no measurable threshold.",
+      "This is an aspiration without a stated measure or comparison method.",
+      "Individual expectations vary and the record contains no objective benchmark.",
+      "Intake and dispatch timestamps allow the supervisor to check compliance."
+    ],
+    "tags": [
+      "service standard",
+      "quality"
+    ]
+  },
+  {
+    "id": "o-pm-04",
+    "pi": "PM:020",
+    "difficulty": "medium",
+    "concept": "Interpreting warranty coverage",
+    "stem": "Which response follows the written coverage?",
+    "scenario": "A blender warranty covers motor defects for two years and excludes broken containers. A customer's motor fails from a confirmed manufacturing defect after 16 months.",
+    "choices": [
+      "Deny the claim because containers are excluded.",
+      "Require purchase of a new container before reviewing the motor.",
+      "Promise lifetime free service for the entire blender.",
+      "Start a covered motor claim using the purchase record."
+    ],
+    "answer": 3,
+    "why": [
+      "The exclusion applies to containers, and the defective part is the motor.",
+      "The stated warranty contains no such condition.",
+      "The warranty is limited to specified defects for two years.",
+      "The component, cause and time all meet the stated conditions."
+    ],
+    "tags": [
+      "warranty",
+      "coverage"
+    ]
+  },
+  {
+    "id": "o-pm-05",
+    "pi": "PM:042",
+    "difficulty": "medium",
+    "concept": "Competitive positioning",
+    "stem": "Which positioning claim best uses this evidence?",
+    "scenario": "Interviews show that cyclists will pay for a mechanic who comes to their workplace. Local rivals already advertise low prices at their workshops.",
+    "choices": [
+      "Bike repairs at your office while you work.",
+      "The cheapest repairs available anywhere.",
+      "Repair service for everyone who owns a bicycle.",
+      "The most advanced workshop on the block."
+    ],
+    "answer": 0,
+    "why": [
+      "The claim focuses on a valued convenience that distinguishes the service.",
+      "Customers identified convenience, and the case provides no cost-leadership evidence.",
+      "This broad description gives customers no reason to prefer the provider.",
+      "The claim emphasizes a workshop, while the unmet need is on-site service."
+    ],
+    "tags": [
+      "point of difference",
+      "convenience"
+    ]
+  },
+  {
+    "id": "o-pm-06",
+    "pi": "PM:276",
+    "difficulty": "hard",
+    "concept": "Net promoter score",
+    "stem": "What is its net promoter score?",
+    "scenario": "A brand receives 120 recommendation ratings. Fifty-four customers rate it 9–10, 42 rate it 7–8, and 24 rate it 0–6.",
+    "choices": [
+      "25",
+      "30",
+      "55",
+      "45"
+    ],
+    "answer": 0,
+    "why": [
+      "Promoters are 45% and detractors are 20% of all respondents. Subtracting gives 25 points.",
+      "This subtracts the raw counts. NPS uses percentages of all responses.",
+      "This subtracts the promoter percentage from 100 and does not account for detractors.",
+      "This is the promoter percentage before subtracting detractors."
+    ],
+    "tags": [
+      "net promoter score",
+      "brand loyalty"
+    ]
+  },
+  {
+    "id": "o-pm-07",
+    "pi": "PM:041",
+    "difficulty": "easy",
+    "concept": "Mixed bundling",
+    "stem": "Which strategy is the studio using?",
+    "scenario": "A ceramics studio sells a mug for $18 and a matching plate for $14, or both together for $28.",
+    "choices": [
+      "Private branding",
+      "Mixed bundling",
+      "Pure bundling",
+      "Product deletion"
+    ],
+    "answer": 1,
+    "why": [
+      "The offer describes how items are sold, without identifying who owns the brand.",
+      "Customers can purchase either item individually or buy the combined offer.",
+      "A pure bundle makes the items available only as a package.",
+      "Both items remain in the assortment."
+    ],
+    "tags": [
+      "mixed bundling",
+      "pure bundling"
+    ]
+  },
+  {
+    "id": "o-pm-08",
+    "pi": "PM:041",
+    "difficulty": "hard",
+    "concept": "Bundle contribution and cannibalization",
+    "stem": "What is the expected change in total contribution?",
+    "scenario": "A shop earns $10 contribution per notebook-and-pen pair purchased separately. Its proposed discounted bundle earns $7 contribution. It expects 40 existing pair buyers to switch and 20 additional customers to buy a bundle who otherwise would buy nothing.",
+    "choices": [
+      "Increase of $420",
+      "Increase of $20",
+      "Increase of $140",
+      "Decrease of $120"
+    ],
+    "answer": 1,
+    "why": [
+      "This is total bundle contribution after the change, before subtracting former pair contribution.",
+      "Switchers reduce contribution by 40 × $3 = $120. New buyers add 20 × $7 = $140.",
+      "This counts new customers but ignores the discount given to existing buyers.",
+      "This counts the loss from switchers while omitting the new customers."
+    ],
+    "tags": [
+      "bundling",
+      "cannibalization",
+      "contribution"
+    ]
+  },
+  {
+    "id": "o-pm-09",
+    "pi": "PM:128",
+    "difficulty": "medium",
+    "concept": "Divergent idea generation",
+    "stem": "Which meeting rule best supports this phase?",
+    "scenario": "A design team has agreed on a need for easier one-handed lunch containers. It has ten minutes to generate many possible solutions.",
+    "choices": [
+      "Vote after each suggestion and develop only the current leader.",
+      "Start by choosing the material and locking the design.",
+      "Record every idea first and evaluate feasibility afterward.",
+      "Discard suggestions immediately if no supplier is known."
+    ],
+    "answer": 2,
+    "why": [
+      "Early selection interrupts the search for additional solutions.",
+      "Fixing the solution first limits the breadth of ideas.",
+      "Deferring judgment allows unconventional alternatives to accumulate.",
+      "Screening during generation narrows alternatives prematurely."
+    ],
+    "tags": [
+      "divergent thinking",
+      "brainstorming"
+    ]
+  },
+  {
+    "id": "o-pm-10",
+    "pi": "PM:039",
+    "difficulty": "medium",
+    "concept": "Testing prototypes",
+    "stem": "What should the team do before ordering that tool?",
+    "scenario": "A team suspects that a new bottle cap is difficult to open with wet hands. The molding tool for mass production is expensive.",
+    "choices": [
+      "Launch the full run and count complaints in six months.",
+      "Test whether the marketing team remembers the cap name.",
+      "Test functional cap prototypes with users whose hands are wet.",
+      "Ask buyers to rate photographs of the cap color."
+    ],
+    "answer": 2,
+    "why": [
+      "This commits the tooling expense before testing the suspected defect.",
+      "Name recall measures communication effectiveness, not usability.",
+      "The task directly checks opening performance under the relevant condition.",
+      "A visual preference does not measure grip or opening effort."
+    ],
+    "tags": [
+      "prototype",
+      "usability"
+    ]
+  },
+  {
+    "id": "o-pm-11",
+    "pi": "PM:001",
+    "difficulty": "hard",
+    "concept": "Discontinuing a product line",
+    "stem": "Which decision gives the larger annual profit, and by how much?",
+    "scenario": "A low-volume product earns $14,000 per year after variable costs. It is charged $18,000 in shared rent that will continue if it is dropped. Discontinuation would save $4,000 in product-specific annual support. There is no alternative use of the space.",
+    "choices": [
+      "Drop the line, by $8,000.",
+      "Keep the line, by $14,000.",
+      "Drop the line, by $4,000.",
+      "Keep the line, by $10,000."
+    ],
+    "answer": 3,
+    "why": [
+      "This treats the shared rent allocation as avoidable in the comparison.",
+      "This ignores the support spending that could be saved by discontinuing.",
+      "This counts only the support saving and misses the lost contribution.",
+      "Dropping it loses $14,000 contribution and saves $4,000 in avoidable support. Shared rent continues either way."
+    ],
+    "tags": [
+      "product discontinuation",
+      "avoidable cost",
+      "product mix"
+    ]
+  },
+  {
+    "id": "o-pd-01",
+    "pi": "PD:250",
+    "difficulty": "easy",
+    "concept": "Clarifying workplace procedures",
+    "stem": "What should the assistant do before processing a disputed refund?",
+    "scenario": "A new shop assistant sees that the induction handout and current till guide give different instructions for refunds.",
+    "choices": [
+      "Modify both guides to match the assistant's preference.",
+      "Ask the supervising manager which written procedure is current.",
+      "Choose whichever guide allows the largest refund.",
+      "Use the older handout because it came first."
+    ],
+    "answer": 1,
+    "why": [
+      "Changing official instructions exceeds the assistant's stated authority.",
+      "The authorized supervisor can resolve the conflict and direct consistent handling.",
+      "The customer's preferred outcome does not establish the valid procedure.",
+      "Earlier publication does not establish current authority."
+    ],
+    "tags": [
+      "procedures",
+      "supervision"
+    ]
+  },
+  {
+    "id": "o-pd-02",
+    "pi": "PD:251",
+    "difficulty": "medium",
+    "concept": "Confidentiality and limited access",
+    "stem": "Which response protects confidentiality while allowing design work?",
+    "scenario": "A freelancer asks a marketing intern for a customer contact list to prepare a sample design. The freelancer has no approval to receive customer records.",
+    "choices": [
+      "Use a personal messaging account to keep the request informal.",
+      "Provide mock entries and refer any real-data request to the authorized manager.",
+      "Send only customers with common surnames.",
+      "Send the complete list and request deletion after the meeting."
+    ],
+    "answer": 1,
+    "why": [
+      "Switching channels does not grant permission to share records.",
+      "Invented sample data meet the layout need while access to actual records follows policy.",
+      "Their contact details can still identify them.",
+      "The initial disclosure would still be unauthorized."
+    ],
+    "tags": [
+      "confidentiality",
+      "authorization"
+    ]
+  },
+  {
+    "id": "o-pd-03",
+    "pi": "PD:012",
+    "difficulty": "easy",
+    "concept": "Generating alternatives",
+    "stem": "Which change would improve its brainstorming?",
+    "scenario": "A team has ten possible booth themes and immediately dismisses unusual ones while collecting new ideas.",
+    "choices": [
+      "Allow only the manager to contribute new ideas.",
+      "Use last year's theme as the only acceptable starting and ending point.",
+      "Separate idea collection from judging the themes.",
+      "Require each idea to win a vote before the next is heard."
+    ],
+    "answer": 2,
+    "why": [
+      "Limiting contributors loses perspectives.",
+      "A predetermined outcome prevents exploration.",
+      "Deferring evaluation encourages a wider range of alternatives.",
+      "Voting during generation interrupts it."
+    ],
+    "tags": [
+      "brainstorming",
+      "creative thinking"
+    ]
+  },
+  {
+    "id": "o-pd-04",
+    "pi": "PD:017",
+    "difficulty": "hard",
+    "concept": "Weighted decision criteria",
+    "stem": "Which option ranks higher under the student's weights?",
+    "scenario": "A student compares internships using 60% learning, 30% schedule fit and 10% pay. Alpha scores 4, 2 and 5 out of 5 on those criteria. Beta scores 3, 5 and 4.",
+    "choices": [
+      "Beta, by 1 point.",
+      "The internships tie at 3.5 points.",
+      "Beta, by 0.20 points.",
+      "Alpha, by 1 point."
+    ],
+    "answer": 2,
+    "why": [
+      "The unweighted totals differ by one, but the student specified different weights.",
+      "Only Alpha scores 3.5. Beta's stronger schedule fit raises its score to 3.7.",
+      "Alpha scores 2.4 + 0.6 + 0.5 = 3.5. Beta scores 1.8 + 1.5 + 0.4 = 3.7.",
+      "Alpha leads by one on learning alone. The other criteria also count."
+    ],
+    "tags": [
+      "weighted decision matrix",
+      "criteria"
+    ]
+  },
+  {
+    "id": "o-pd-05",
+    "pi": "PD:019",
+    "difficulty": "medium",
+    "concept": "Scheduling prerequisite tasks",
+    "stem": "Which plan best protects the deadline?",
+    "scenario": "A trainee has to proof a flyer before sending it for approval. Approval usually takes two working days, and the printer needs the approved file on Friday morning.",
+    "choices": [
+      "Submit unproofed copy on Thursday and finish proofing afterward.",
+      "Start proofing when the printer asks for the final file.",
+      "Spend Tuesday on optional layout ideas and reserve Friday for approval.",
+      "Complete proofing and submit for approval by Tuesday morning."
+    ],
+    "answer": 3,
+    "why": [
+      "This reverses the required sequence and leaves insufficient time.",
+      "Approval still needs two working days after proofing.",
+      "Friday approval cannot provide the approved file by Friday morning.",
+      "This respects the dependency and allows the review period before the printer deadline."
+    ],
+    "tags": [
+      "dependencies",
+      "time management"
+    ]
+  },
+  {
+    "id": "o-pd-06",
+    "pi": "PD:018",
+    "difficulty": "easy",
+    "concept": "Measurable professional goals",
+    "stem": "Which goal makes her progress observable?",
+    "scenario": "A retail associate wants to improve her product presentations.",
+    "choices": [
+      "Become much better at selling soon.",
+      "Try harder whenever possible.",
+      "Like delivering presentations more.",
+      "Complete four practice demonstrations and obtain supervisor feedback by May 15."
+    ],
+    "answer": 3,
+    "why": [
+      "Neither the target nor the deadline is defined.",
+      "Effort has no observable completion criterion here.",
+      "Personal preference alone gives no defined performance target.",
+      "The count, milestone and date make completion verifiable."
+    ],
+    "tags": [
+      "goal setting",
+      "measurable objectives"
+    ]
+  },
+  {
+    "id": "o-pd-07",
+    "pi": "PD:013",
+    "difficulty": "medium",
+    "concept": "Career fit through self-assessment",
+    "stem": "What is the best first comparison?",
+    "scenario": "A student enjoys interpreting customer research but dislikes public presentations. She is comparing an entry-level research analyst opening with an event host opening.",
+    "choices": [
+      "Compare the daily duties of each opening with her interests and strengths.",
+      "Choose the position with the most impressive title.",
+      "Choose the company with the larger social following.",
+      "Discard both roles because no job fits every preference."
+    ],
+    "answer": 0,
+    "why": [
+      "Daily tasks reveal whether the roles use the work she enjoys.",
+      "Titles alone do not describe work or fit.",
+      "Audience size does not identify the student's daily tasks.",
+      "A realistic comparison can identify a better fit even with trade-offs."
+    ],
+    "tags": [
+      "self-assessment",
+      "career exploration"
+    ]
+  },
+  {
+    "id": "o-pd-08",
+    "pi": "PD:036",
+    "difficulty": "medium",
+    "concept": "Evaluating trade information",
+    "stem": "Which step most strengthens its professional use?",
+    "scenario": "A merchandising assistant reads a forecast in a trade publication. The forecast could influence next season's buying plan.",
+    "choices": [
+      "Examine its date, evidence and industry segment before applying it to the store.",
+      "Apply every prediction to every product category.",
+      "Treat the advertiser's endorsement as independent verification.",
+      "Give the oldest forecast priority because it has circulated longer."
+    ],
+    "answer": 0,
+    "why": [
+      "These checks establish whether the forecast is current and relevant.",
+      "Category demand can differ from the segment analyzed.",
+      "The advertiser may benefit from the forecast's conclusions.",
+      "Time in circulation does not establish present relevance."
+    ],
+    "tags": [
+      "trade publication",
+      "professional development"
+    ]
+  },
+  {
+    "id": "o-pd-09",
+    "pi": "PD:030",
+    "difficulty": "medium",
+    "concept": "Tailoring an application letter",
+    "stem": "Which line offers the strongest evidence for this requirement?",
+    "scenario": "A job posting asks for experience tracking inventory discrepancies. An applicant helped a student store reconcile its counts.",
+    "choices": [
+      "Your company is widely respected in the industry.",
+      "I compared shelf counts with our ledger weekly and documented the differences for the buyer.",
+      "I have wanted this position for a long time.",
+      "My friends consider me easy to work with."
+    ],
+    "answer": 1,
+    "why": [
+      "Praise gives no evidence of the applicant's qualifications.",
+      "It identifies a relevant task and how the applicant carried it out.",
+      "Interest does not demonstrate the requested skill.",
+      "This addresses interpersonal qualities rather than discrepancy tracking."
+    ],
+    "tags": [
+      "application letter",
+      "evidence"
+    ]
+  },
+  {
+    "id": "o-pd-10",
+    "pi": "PD:022",
+    "difficulty": "easy",
+    "concept": "Professional networking",
+    "stem": "What follow-up builds the relationship appropriately?",
+    "scenario": "At a trade meeting, a student meets a buyer who offers to discuss career paths.",
+    "choices": [
+      "Send repeated daily messages until the buyer replies.",
+      "Send a brief thank-you referring to the conversation and propose a convenient time.",
+      "Add the buyer to an ongoing promotional mailing list.",
+      "Ask the buyer to guarantee a job before agreeing to meet."
+    ],
+    "answer": 1,
+    "why": [
+      "Frequent unsolicited reminders can undermine a professional relationship.",
+      "A specific, respectful follow-up recognizes the offer and makes it easy to respond.",
+      "The offer to discuss careers did not authorize marketing messages.",
+      "The offer was for information, not employment."
+    ],
+    "tags": [
+      "networking",
+      "follow-up"
+    ]
+  },
+  {
+    "id": "o-pd-11",
+    "pi": "PD:179",
+    "difficulty": "hard",
+    "concept": "Prioritizing fixed commitments",
+    "stem": "Which schedule best addresses dependencies and deadlines?",
+    "scenario": "By noon today, a coordinator must submit a supplier form that unlocks tomorrow's shipment. A report due at 5 p.m. takes two hours. A colleague requests nonurgent design feedback today. It is 10 a.m., the form takes 90 minutes, and no one can substitute.",
+    "choices": [
+      "Give design feedback first and complete both obligations when convenient.",
+      "Begin all three tasks at once and leave completion order undecided.",
+      "Finish the form first, reserve two hours for the report, and agree on a later feedback slot.",
+      "Finish the report first to eliminate the longest task."
+    ],
+    "answer": 2,
+    "why": [
+      "The optional request could consume the narrow window for the shipment form.",
+      "Switching tasks does not reserve the 90 minutes needed before noon.",
+      "The shipment dependency and limited time before noon make the form urgent. The report still has a protected work block.",
+      "The report would finish at noon before the required form has even begun."
+    ],
+    "tags": [
+      "prioritization",
+      "deadline",
+      "dependency"
+    ]
+  },
+  {
+    "id": "o-pr-01",
+    "pi": "PR:002",
+    "difficulty": "easy",
+    "concept": "Institutional promotion",
+    "stem": "What is the film's main promotional purpose?",
+    "scenario": "A food co-op pays for a short film about its long-standing support for local growers. No products, prices or purchase offers appear.",
+    "choices": [
+      "Build the co-op's institutional image.",
+      "Trigger redemption of a discount.",
+      "Demonstrate a specific product feature.",
+      "Secure shelf space from a wholesaler."
+    ],
+    "answer": 0,
+    "why": [
+      "The story promotes the organization and its values as a whole.",
+      "The film contains no offer for viewers to redeem.",
+      "No individual product is featured.",
+      "The message does not address distribution terms or shelf placement."
+    ],
+    "tags": [
+      "institutional promotion",
+      "corporate image"
+    ]
+  },
+  {
+    "id": "o-pr-02",
+    "pi": "PR:003",
+    "difficulty": "medium",
+    "concept": "Push and pull promotion",
+    "stem": "Which tactic best fits that objective?",
+    "scenario": "A new sauce maker has funding for one campaign. Its immediate objective is to persuade grocery buyers to stock the sauce before a consumer launch.",
+    "choices": [
+      "Demonstrate the sauce at a grocery buyers' trade fair and offer trial cases.",
+      "Give households recipes asking them to request the sauce locally.",
+      "Buy a broad consumer radio campaign about family dinners.",
+      "Sponsor a public cookout without contacting stores."
+    ],
+    "answer": 0,
+    "why": [
+      "The promotion targets channel members who decide what stores stock.",
+      "This is a pull tactic that acts indirectly through consumer demand.",
+      "A household audience does not directly address purchasing managers.",
+      "Public exposure alone does not target stocking decisions."
+    ],
+    "tags": [
+      "push strategy",
+      "trade promotion"
+    ]
+  },
+  {
+    "id": "o-pr-03",
+    "pi": "PR:007",
+    "difficulty": "hard",
+    "concept": "Cost per thousand target impressions",
+    "stem": "Which has the lower cost per thousand target impressions?",
+    "scenario": "A local magazine charges $600 for 30,000 impressions, of which 60% reach the target audience. A streaming placement charges $720 for 32,000 impressions, of which 75% reach the target. Assume comparable quality and no overlap adjustment.",
+    "choices": [
+      "Magazine at $33.33",
+      "Streaming at $30.00",
+      "Magazine at $20.00",
+      "Streaming at $22.50"
+    ],
+    "answer": 1,
+    "why": [
+      "The magazine's target CPM is about $33.33, which exceeds streaming's $30.",
+      "Streaming reaches 24,000 target impressions. $720 ÷ 24 = $30. The magazine reaches 18,000 at about $33.33 per thousand.",
+      "This uses every magazine impression and ignores the specified target share.",
+      "That is its cost per thousand total impressions, before adjusting to the target audience."
+    ],
+    "tags": [
+      "target CPM",
+      "media selection"
+    ]
+  },
+  {
+    "id": "o-pr-04",
+    "pi": "PR:014",
+    "difficulty": "easy",
+    "concept": "Calls to action",
+    "stem": "Which addition is a call to action?",
+    "scenario": "A concert advertisement already states the date, venue and performers.",
+    "choices": [
+      "The stage backdrop is midnight blue.",
+      "Reserve your seats on the venue website today.",
+      "The concert features a six-piece ensemble.",
+      "The venue opened in 1954."
+    ],
+    "answer": 1,
+    "why": [
+      "This describes a visual feature without requesting action.",
+      "It gives the audience a specific next step.",
+      "This supplies information about the performers.",
+      "This provides background about the venue."
+    ],
+    "tags": [
+      "call to action",
+      "advertising copy"
+    ]
+  },
+  {
+    "id": "o-pr-05",
+    "pi": "PR:089",
+    "difficulty": "medium",
+    "concept": "Tracking direct response",
+    "stem": "Which feature makes the comparison most useful?",
+    "scenario": "A nursery sends different postcards to two randomly selected, equal-sized groups. It wants to know which design produces more orders attributable to the mailing.",
+    "choices": [
+      "Use total monthly store visits as the only outcome.",
+      "Ask the designer to predict which card looks more persuasive.",
+      "Place a different redemption code on each design and record codes at checkout.",
+      "Use the same code everywhere, including in newspaper ads."
+    ],
+    "answer": 2,
+    "why": [
+      "Visits include other influences and do not identify postcard-generated orders.",
+      "An opinion does not measure the orders customers actually place.",
+      "Design-specific codes connect recorded orders to the tested mailing.",
+      "A shared code prevents separation by source or design."
+    ],
+    "tags": [
+      "direct response",
+      "attribution"
+    ]
+  },
+  {
+    "id": "o-pr-06",
+    "pi": "PR:100",
+    "difficulty": "medium",
+    "concept": "Digital promotion measurement",
+    "stem": "What click-through rate should appear in its campaign summary?",
+    "scenario": "A retailer paid for 40,000 ad impressions and recorded 800 clicks during the campaign.",
+    "choices": [
+      "5%",
+      "50%",
+      "2%",
+      "0.02%"
+    ],
+    "answer": 2,
+    "why": [
+      "Five percent of 40,000 would be 2,000 clicks.",
+      "There is one click per 50 impressions, which equals 2%, not 50%.",
+      "Divide clicks by impressions: 800 ÷ 40,000 = 0.02.",
+      "The decimal fraction must be multiplied by 100 to express it as a percent."
+    ],
+    "tags": [
+      "click-through rate",
+      "impressions"
+    ]
+  },
+  {
+    "id": "o-pr-07",
+    "pi": "PR:249",
+    "difficulty": "easy",
+    "concept": "Trial incentives",
+    "stem": "Which technique directly meets the objective?",
+    "scenario": "A grocery brand wants shoppers who have never tried its new dip to experience the flavor before paying for a full container.",
+    "choices": [
+      "Award loyalty points after ten purchases.",
+      "Mail an annual corporate report.",
+      "Provide a bulk discount for six containers.",
+      "Offer small tasting samples near the refrigerated case."
+    ],
+    "answer": 3,
+    "why": [
+      "The shopper would need to purchase repeatedly before receiving the reward.",
+      "Company information cannot provide a sensory trial.",
+      "A quantity discount increases the purchase commitment required for trial.",
+      "Sampling removes the purchase commitment while allowing a taste test."
+    ],
+    "tags": [
+      "sampling",
+      "sales promotion"
+    ]
+  },
+  {
+    "id": "o-pr-08",
+    "pi": "PR:249",
+    "difficulty": "hard",
+    "concept": "Incremental return on a coupon",
+    "stem": "What is the coupon campaign's projected incremental profit?",
+    "scenario": "Without a promotion a café expects to sell 100 sandwiches at $8. With a $1 coupon used on every sale it expects 150 sales. Variable cost is $4 per sandwich, and printing costs $30. Other costs are unchanged.",
+    "choices": [
+      "$50",
+      "$150",
+      "$420",
+      "$20"
+    ],
+    "answer": 3,
+    "why": [
+      "This is the improvement before the $30 printing expense.",
+      "This counts $3 contribution on 50 extra sandwiches and misses the discount on baseline sales and printing.",
+      "This is the campaign-period contribution after printing, before subtracting baseline contribution.",
+      "Baseline contribution is $400. With the coupon, 150 × ($7 − $4) − $30 = $420. The difference is $20."
+    ],
+    "tags": [
+      "incremental sales",
+      "coupon",
+      "contribution"
+    ]
+  },
+  {
+    "id": "o-pr-09",
+    "pi": "PR:252",
+    "difficulty": "medium",
+    "concept": "Two-way community relations",
+    "stem": "Which public relations activity best meets that goal?",
+    "scenario": "A theater is changing its evening schedule. Nearby residents are worried about noise after closing, and management wants their input before deciding.",
+    "choices": [
+      "Hold a listening session and document concerns for the scheduling decision.",
+      "Send a release announcing that the schedule is final.",
+      "Buy additional ads for the evening shows.",
+      "Post only testimonials from supportive ticket holders."
+    ],
+    "answer": 0,
+    "why": [
+      "Residents can respond and management can incorporate their feedback before adoption.",
+      "A final announcement does not invite input before the decision.",
+      "Ticket advertising addresses demand instead of residents' concerns.",
+      "Selecting favorable comments fails to gather the neighborhood's views."
+    ],
+    "tags": [
+      "community relations",
+      "two-way communication"
+    ]
+  },
+  {
+    "id": "o-pr-10",
+    "pi": "PR:099",
+    "difficulty": "medium",
+    "concept": "Transparent sponsorship",
+    "stem": "Which approach best accomplishes this?",
+    "scenario": "A running store gives a creator free gear in return for a review. The store wants the review to be transparent about the relationship.",
+    "choices": [
+      "Have the creator clearly disclose the free gear with the review.",
+      "Mention the gift only in a private agreement.",
+      "Describe the reviewer as an ordinary paying customer.",
+      "Require unqualified praise before allowing disclosure."
+    ],
+    "answer": 0,
+    "why": [
+      "The audience can consider the relationship when evaluating the recommendation.",
+      "Viewers cannot assess a relationship they are never told about.",
+      "That description conflicts with the arrangement.",
+      "A disclosure should accompany the review regardless of whether it is favorable."
+    ],
+    "tags": [
+      "sponsorship",
+      "disclosure"
+    ]
+  },
+  {
+    "id": "o-pr-11",
+    "pi": "PR:251",
+    "difficulty": "medium",
+    "concept": "Visual hierarchy and message clarity",
+    "stem": "Which revision addresses the observed problem?",
+    "scenario": "A poster uses six equally large headlines, a tiny date and a pale checkout link. Viewers recall the event but cannot figure out when or how to book.",
+    "choices": [
+      "Set the booking link in a lighter shade to blend with the background.",
+      "Prioritize one headline and group a legible date with a prominent booking instruction.",
+      "Give all six headlines stronger colors and keep the other elements tiny.",
+      "Remove the date to make the layout less crowded."
+    ],
+    "answer": 1,
+    "why": [
+      "Reducing contrast makes the booking action even harder to find.",
+      "This directs attention from the message to the information needed to act.",
+      "This preserves the hierarchy problem and increases competition for attention.",
+      "The date is information viewers specifically need."
+    ],
+    "tags": [
+      "visual hierarchy",
+      "readability"
+    ]
+  },
+  {
+    "id": "o-se-01",
+    "pi": "SE:048",
+    "difficulty": "easy",
+    "concept": "Needs discovery",
+    "stem": "Which opening question is most helpful?",
+    "scenario": "A shopper asks for a camera but gives no information about how it will be used.",
+    "choices": [
+      "Would you prefer to buy our highest-priced model?",
+      "Can I ring up the display model now?",
+      "How many cameras did we sell last month?",
+      "What subjects and conditions do you expect to photograph most often?"
+    ],
+    "answer": 3,
+    "why": [
+      "A price-based proposal comes before understanding the shopper's needs.",
+      "Attempting a close skips discovery.",
+      "Store volume does not identify this customer's requirements.",
+      "This open question reveals uses that can guide feature recommendations."
+    ],
+    "tags": [
+      "needs discovery",
+      "open-ended question"
+    ]
+  },
+  {
+    "id": "o-se-02",
+    "pi": "SE:359",
+    "difficulty": "medium",
+    "concept": "Patronage buying motives",
+    "stem": "Which factor best explains her choice of seller?",
+    "scenario": "Two bookshops sell the same edition at the same price. A customer chooses the one where the staff remembers her reading preferences.",
+    "choices": [
+      "A product motive based on superior paper quality",
+      "A price motive based on a lower ticket price",
+      "An impulse arising from an unplanned purchase",
+      "A patronage motive based on personal service"
+    ],
+    "answer": 3,
+    "why": [
+      "The product is the same edition at both shops.",
+      "The two ticket prices are equal.",
+      "The case explains store choice and provides no evidence the purchase was unplanned.",
+      "The preference concerns where she buys, driven by the retailer's service."
+    ],
+    "tags": [
+      "patronage motive",
+      "buyer behavior"
+    ]
+  },
+  {
+    "id": "o-se-03",
+    "pi": "SE:062",
+    "difficulty": "medium",
+    "concept": "Verifying technical product claims",
+    "stem": "What should the associate do?",
+    "scenario": "A customer asks whether a compact printer supports a newly released operating system. The sales associate's product training predates the release.",
+    "choices": [
+      "Check the manufacturer's current compatibility documentation before answering.",
+      "Guarantee compatibility because the previous version worked.",
+      "Infer support from the packaging color.",
+      "Offer a discount in place of answering the question."
+    ],
+    "answer": 0,
+    "why": [
+      "A current, model-specific source supports a reliable claim.",
+      "Compatibility with one version does not establish support for its successor.",
+      "Color gives no evidence of operating-system compatibility.",
+      "A lower price does not solve a potential compatibility problem."
+    ],
+    "tags": [
+      "product knowledge",
+      "compatibility"
+    ]
+  },
+  {
+    "id": "o-se-04",
+    "pi": "SE:109",
+    "difficulty": "easy",
+    "concept": "Feature-to-benefit translation",
+    "stem": "Which statement connects that feature to her stated need?",
+    "scenario": "A commuter tells a salesperson that her bag often gets wet on a bicycle ride. The bag on display has sealed seams.",
+    "choices": [
+      "The sealed seams help keep rain from reaching the items you carry.",
+      "The seams are sealed at the factory.",
+      "The bag comes in four colors.",
+      "The designer introduced this model last season."
+    ],
+    "answer": 0,
+    "why": [
+      "It translates the construction detail into an outcome relevant to the commuter.",
+      "This repeats the feature without explaining its value.",
+      "The color range does not address wet conditions.",
+      "The introduction date is unrelated to protection in rain."
+    ],
+    "tags": [
+      "feature-benefit selling",
+      "customer need"
+    ]
+  },
+  {
+    "id": "o-se-05",
+    "pi": "SE:076",
+    "difficulty": "medium",
+    "concept": "Service recovery and retention",
+    "stem": "What should the salesperson do first to restore confidence?",
+    "scenario": "A customer reports that a promised replacement arrived with the wrong connector. The order records confirm the mismatch.",
+    "choices": [
+      "Explain that another team packed it and close the case.",
+      "Acknowledge the mismatch, confirm the needed connector, and arrange the authorized correction.",
+      "Send another unit without checking the connector.",
+      "Ask for a positive review before arranging help."
+    ],
+    "answer": 1,
+    "why": [
+      "Assigning blame leaves the customer without a working replacement.",
+      "This addresses the verified error and reduces the chance of another incorrect shipment.",
+      "That repeats the process that produced the mismatch.",
+      "A review does not resolve the error and makes service conditional."
+    ],
+    "tags": [
+      "service recovery",
+      "retention"
+    ]
+  },
+  {
+    "id": "o-se-06",
+    "pi": "SE:828",
+    "difficulty": "easy",
+    "concept": "Follow-up after installation",
+    "stem": "Which follow-up most directly supports a lasting sales relationship?",
+    "scenario": "A supplier has delivered and installed a new display system at a retailer.",
+    "choices": [
+      "Close the customer record once installation is marked complete.",
+      "Contact the buyer after first use to confirm the system works and resolve questions.",
+      "Call only when the next system is available for sale.",
+      "Immediately ask the buyer to replace the new display."
+    ],
+    "answer": 1,
+    "why": [
+      "Closing the record prevents planned follow-up.",
+      "The conversation verifies the promised outcome and offers timely help.",
+      "This misses problems that arise during the first use.",
+      "An unnecessary replacement ignores the buyer's actual experience."
+    ],
+    "tags": [
+      "follow-up",
+      "customer loyalty"
+    ]
+  },
+  {
+    "id": "o-se-07",
+    "pi": "SE:106",
+    "difficulty": "medium",
+    "concept": "Accuracy of a sales claim",
+    "stem": "Which answer is most responsible?",
+    "scenario": "An associate knows a cleaner has been tested only on uncoated tile. A customer asks whether it can safely clean a delicate coated surface.",
+    "choices": [
+      "Say all competitors are riskier without supporting data.",
+      "Recommend a larger bottle because it costs less per ounce.",
+      "Explain the tested use and check the maker's guidance for the coated surface.",
+      "Promise it is safe because both surfaces are called tile."
+    ],
+    "answer": 2,
+    "why": [
+      "An unsupported comparison does not answer the safety question.",
+      "Unit price cannot establish suitability for a surface.",
+      "It distinguishes verified facts from an untested use and seeks applicable guidance.",
+      "Coatings may respond differently despite the same underlying material."
+    ],
+    "tags": [
+      "selling ethics",
+      "substantiation"
+    ]
+  },
+  {
+    "id": "o-se-08",
+    "pi": "SE:932",
+    "difficulty": "hard",
+    "concept": "Applying a selling policy consistently",
+    "stem": "Which response preserves authority and the relationship?",
+    "scenario": "A wholesaler permits its reps to grant up to 5% off. Larger discounts require the sales manager's written approval. A returning buyer requests 8% today and offers to place two orders next month.",
+    "choices": [
+      "Record 5% as a discount and disguise 3% as a service credit.",
+      "Reject the buyer permanently because the request exceeds 5%.",
+      "Offer the authorized terms and submit the 8% request with the buyer's volume proposal for review.",
+      "Promise 8% now and seek approval only if the orders materialize."
+    ],
+    "answer": 2,
+    "why": [
+      "Changing labels conceals the larger concession and bypasses the approval rule.",
+      "The policy provides a review route for larger requests.",
+      "This keeps the rep within policy while presenting a commercial reason for an exception.",
+      "The rep would commit the firm before obtaining required authorization."
+    ],
+    "tags": [
+      "selling policy",
+      "discount authority",
+      "exception"
+    ]
+  },
+  {
+    "id": "o-se-09",
+    "pi": "SE:107",
+    "difficulty": "hard",
+    "concept": "Interpreting a CRM pipeline",
+    "stem": "What is the weighted pipeline revenue?",
+    "scenario": "A salesperson uses probability-weighted revenue. The CRM contains a $20,000 opportunity at 40%, a $12,000 opportunity at 75%, and a $5,000 opportunity marked lost. Its value must contribute zero to the forecast.",
+    "choices": [
+      "$32,000",
+      "$22,000",
+      "$37,000",
+      "$17,000"
+    ],
+    "answer": 3,
+    "why": [
+      "This adds both open deals at face value and ignores their probabilities.",
+      "This incorrectly adds the full $5,000 value of a lost deal to the weighted open deals.",
+      "This sums all face values, including the lost opportunity.",
+      "The forecast is $20,000 × 0.40 + $12,000 × 0.75 + $0 = $17,000."
+    ],
+    "tags": [
+      "CRM",
+      "weighted pipeline",
+      "forecast"
+    ]
+  },
+  {
+    "id": "o-se-10",
+    "pi": "SE:107",
+    "difficulty": "medium",
+    "concept": "Shared customer records",
+    "stem": "Which CRM change best addresses the problem?",
+    "scenario": "Two reps keep contacting the same prospect because each has a separate spreadsheet. The prospect has asked for one point of contact.",
+    "choices": [
+      "Create a new prospect record for every message.",
+      "Delete the prospect's request from both spreadsheets.",
+      "Schedule reminders for both reps to call more frequently.",
+      "Merge duplicate records, assign one owner and share the contact history."
+    ],
+    "answer": 3,
+    "why": [
+      "More separate records make duplication more likely.",
+      "Removing the request will not coordinate the reps.",
+      "This increases the unwanted duplicate contact.",
+      "Ownership and a unified history coordinate outreach and preserve the prospect's request."
+    ],
+    "tags": [
+      "CRM",
+      "account ownership",
+      "deduplication"
+    ]
+  },
+  {
+    "id": "o-se-11",
+    "pi": "SE:048",
+    "difficulty": "hard",
+    "concept": "Qualifying a complex sale",
+    "stem": "Which next step most improves the chance of a qualified sale?",
+    "scenario": "A trainer loves a supplier's equipment but has no purchasing authority. The director approves spending only after facilities verifies floor capacity. The team wants a demonstration next week.",
+    "choices": [
+      "Arrange a demonstration involving the trainer, director and facilities reviewer, with specifications in advance.",
+      "Treat the trainer's enthusiasm as a firm purchase order.",
+      "Skip technical review to preserve momentum.",
+      "Offer the trainer a personal rebate for immediate approval."
+    ],
+    "answer": 0,
+    "why": [
+      "It connects user needs, purchase authority and technical approval in one qualified opportunity.",
+      "Enthusiasm does not grant purchasing authority or facility approval.",
+      "The director explicitly requires that review before approving purchase.",
+      "The trainer still lacks authority, and a personal incentive undermines the decision process."
+    ],
+    "tags": [
+      "lead qualification",
+      "purchasing authority",
+      "decision criteria"
+    ]
+  },
+  {
+    "id": "o-sm-01",
+    "pi": "SM:001",
+    "difficulty": "easy",
+    "concept": "Planning as a management function",
+    "stem": "Which management function is she performing?",
+    "scenario": "A store manager is deciding how much sales growth to target and which neighborhoods to serve next year.",
+    "choices": [
+      "Directing",
+      "Controlling",
+      "Planning",
+      "Staffing"
+    ],
+    "answer": 2,
+    "why": [
+      "Directing guides employees as they carry out work.",
+      "Controlling compares results with standards and responds to deviations.",
+      "She is establishing objectives and choosing a future direction.",
+      "Staffing concerns filling roles with suitable people."
+    ],
+    "tags": [
+      "planning",
+      "organizational goals"
+    ]
+  },
+  {
+    "id": "o-sm-02",
+    "pi": "SM:001",
+    "difficulty": "easy",
+    "concept": "Levels of management",
+    "stem": "Which management level does the regional role illustrate?",
+    "scenario": "A chain's regional manager translates the executives' growth plan into targets for eight store managers.",
+    "choices": [
+      "Frontline supervision",
+      "Individual contributor",
+      "Middle management",
+      "Top management"
+    ],
+    "answer": 2,
+    "why": [
+      "A frontline supervisor typically oversees employees doing daily operating work.",
+      "The regional manager has responsibility for other managers and their targets.",
+      "The role connects executive strategy with the managers who oversee stores.",
+      "Executives establish the chain-wide direction in this case."
+    ],
+    "tags": [
+      "middle management",
+      "strategy implementation"
+    ]
+  },
+  {
+    "id": "o-sm-03",
+    "pi": "SM:076",
+    "difficulty": "easy",
+    "concept": "Frontline sources of risk information",
+    "stem": "Whom should the organizer consult for firsthand observations about where queues formed?",
+    "scenario": "An outdoor market organizer is preparing for a larger crowd. Stall attendants handled queues at last year's event.",
+    "choices": [
+      "A designer who created a new logo after the event",
+      "A supplier who mailed boxes and did not attend",
+      "A sponsor evaluating only social media impressions",
+      "The attendants who worked the stalls"
+    ],
+    "answer": 3,
+    "why": [
+      "Design work after the event supplies no firsthand observations of the queues.",
+      "The supplier had no direct view of crowd movements.",
+      "Online reach does not reveal where queues physically formed.",
+      "They directly observed customer flow at the relevant operating points."
+    ],
+    "tags": [
+      "risk identification",
+      "frontline input"
+    ]
+  },
+  {
+    "id": "o-sm-04",
+    "pi": "SM:001",
+    "difficulty": "medium",
+    "concept": "Controlling against standards",
+    "stem": "Which action is an example of the controlling function?",
+    "scenario": "A manager set a target that 95% of orders ship within two days. Actual performance is 83%.",
+    "choices": [
+      "Describe an unrelated five-year expansion vision.",
+      "Advertise a vacancy with no link to shipping capacity.",
+      "Announce that the 95% target has been achieved.",
+      "Investigate the 12-point gap and correct the cause of missed dispatches."
+    ],
+    "answer": 3,
+    "why": [
+      "That activity sets direction and does not address measured deviation.",
+      "Recruitment alone does not analyze the performance gap.",
+      "The stated actual result contradicts that announcement.",
+      "Control uses a standard, measures actual results and makes adjustments."
+    ],
+    "tags": [
+      "controlling",
+      "performance variance"
+    ]
+  },
+  {
+    "id": "o-sm-05",
+    "pi": "SM:001",
+    "difficulty": "medium",
+    "concept": "Organizing resources",
+    "stem": "What should management do during organizing?",
+    "scenario": "A service firm has approved a new returns program. It now needs to clarify who can authorize refunds and which team handles pickups.",
+    "choices": [
+      "Assign responsibilities, authority and reporting relationships for the returns process.",
+      "Set only an annual revenue goal.",
+      "Wait until customers complain to decide who handles returns.",
+      "Measure last year's profit without identifying process owners."
+    ],
+    "answer": 0,
+    "why": [
+      "Organizing arranges people and work so the approved plan can be executed.",
+      "A goal does not establish who authorizes or performs the work.",
+      "Undefined responsibilities undermine consistent execution.",
+      "Historic profit does not assign the required roles."
+    ],
+    "tags": [
+      "organizing",
+      "delegation",
+      "authority"
+    ]
+  },
+  {
+    "id": "o-sm-06",
+    "pi": "SM:076",
+    "difficulty": "medium",
+    "concept": "Assessing likelihood and impact",
+    "stem": "Which risk receives higher priority under this rule?",
+    "scenario": "A store scores risks by multiplying likelihood by impact, each on a 1–5 scale. A payment outage scores 3 and 5. A label printer jam scores 5 and 2. Both are pending review.",
+    "choices": [
+      "The payment outage, with a score of 15.",
+      "The printer jam, because its likelihood is 5.",
+      "They tie because both events have one rating of 5.",
+      "The outage, with a score of 8."
+    ],
+    "answer": 0,
+    "why": [
+      "The outage scores 3 × 5 = 15, above the printer jam's 5 × 2 = 10.",
+      "Likelihood alone ignores impact in the stated scoring rule.",
+      "The other rating differs, so their products differ.",
+      "Adding its ratings gives 8, but the rule requires multiplication."
+    ],
+    "tags": [
+      "risk matrix",
+      "likelihood",
+      "impact"
+    ]
+  },
+  {
+    "id": "o-sm-07",
+    "pi": "SM:076",
+    "difficulty": "hard",
+    "concept": "Expected loss and mitigation cost",
+    "stem": "What is the control's net expected annual saving?",
+    "scenario": "A one-year stock loss has a 20% probability and would cost $30,000. A proposed control costs $2,000 and reduces probability to 8%, with loss severity unchanged. Consider only expected monetary cost.",
+    "choices": [
+      "$28,000",
+      "$1,600",
+      "$3,600",
+      "$4,400"
+    ],
+    "answer": 1,
+    "why": [
+      "Subtracting control cost from the full loss ignores the probability of the event.",
+      "Expected loss falls from $6,000 to $2,400, a $3,600 reduction. Subtract the $2,000 control cost.",
+      "That is the gross reduction in expected loss before paying for the control.",
+      "This is the expected total cost with the control, not the saving relative to the $6,000 baseline."
+    ],
+    "tags": [
+      "expected loss",
+      "mitigation",
+      "residual risk"
+    ]
+  },
+  {
+    "id": "o-sm-08",
+    "pi": "SM:076",
+    "difficulty": "hard",
+    "concept": "Dependencies in risk estimates",
+    "stem": "What should the manager examine before predicting a large risk reduction?",
+    "scenario": "A vendor offers a second checkout terminal as protection from outages. Both terminals would share the same internet connection. Logs show that most downtime came from that connection rather than terminal faults.",
+    "choices": [
+      "Whether the second terminal is newer than the first.",
+      "How many past outages the shared connection would still cause and whether an independent connection is feasible.",
+      "Only the total number of terminals after purchase.",
+      "Whether both terminals can display different colors."
+    ],
+    "answer": 1,
+    "why": [
+      "A newer terminal can still lose the same connection.",
+      "The proposed backup retains the main common failure point, so historical causes matter to residual risk.",
+      "Equipment count alone says little about a shared dependency.",
+      "Appearance does not affect connectivity failures."
+    ],
+    "tags": [
+      "common dependency",
+      "residual risk",
+      "business continuity"
+    ]
+  },
+  {
+    "id": "o-sm-09",
+    "pi": "SM:001",
+    "difficulty": "hard",
+    "concept": "Choosing a management response",
+    "stem": "Which managerial response most directly addresses the variance?",
+    "scenario": "A retailer's service target is a median wait below four minutes. Weekly sales meet plan, but median wait is six minutes. Logs show the queue grows only during the shift change when both cashiers must count tills together.",
+    "choices": [
+      "Add equal staffing throughout every hour and stop measuring waits.",
+      "Replace the median with weekly sales in the service report.",
+      "Test staggered handoffs and compare the resulting median waits with the four-minute target.",
+      "Raise sales targets because revenue determines service performance."
+    ],
+    "answer": 2,
+    "why": [
+      "This ignores the concentration of the problem and removes the test of improvement.",
+      "Changing the measure would hide the missed service objective.",
+      "The intervention addresses the observed bottleneck and checks whether it corrects the variance.",
+      "Sales met plan and the evidence points to staffing overlap, not revenue targets."
+    ],
+    "tags": [
+      "control cycle",
+      "resource allocation",
+      "performance standard"
+    ]
+  },
+  {
+    "id": "o-sm-10",
+    "pi": "SM:076",
+    "difficulty": "medium",
+    "concept": "Updating a risk assessment",
+    "stem": "What should the owner update first?",
+    "scenario": "A café's original risk assessment assumed that two suppliers could deliver independently. The owner learns both now use the same distribution warehouse.",
+    "choices": [
+      "The sales forecast as though both suppliers had already failed.",
+      "The assessment date alone, leaving assumptions unchanged.",
+      "The likelihood and impact of a single warehouse interruption affecting both suppliers.",
+      "The café logo to show two supplier names."
+    ],
+    "answer": 2,
+    "why": [
+      "A risk event is possible, but the case does not say it has happened.",
+      "Updating the date does not capture the changed exposure.",
+      "The new dependency changes the protection expected from supplier diversity.",
+      "Branding does not address a common operational dependency."
+    ],
+    "tags": [
+      "supplier concentration",
+      "risk reassessment"
+    ]
+  }
+]

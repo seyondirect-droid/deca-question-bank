@@ -1,0 +1,943 @@
+[
+  {
+    "id": "o-core-01",
+    "pi": "BL:002",
+    "difficulty": "medium",
+    "concept": "Contract formation",
+    "scenario": "A print shop offers to make 500 brochures for $200. Its customer responds that it will buy 600 brochures for that price.",
+    "stem": "How should the shop interpret the response?",
+    "choices": [
+      "A counteroffer",
+      "An acceptance of the original order",
+      "Performance of the contract",
+      "A request to cancel a completed sale"
+    ],
+    "answer": 0,
+    "why": [
+      "The customer proposes a different quantity, which changes a material term of the offer.",
+      "The original offer specified 500 brochures.",
+      "No brochures or payments have been exchanged.",
+      "The conversation describes a proposed agreement."
+    ],
+    "tags": [
+      "contract formation"
+    ]
+  },
+  {
+    "id": "o-core-02",
+    "pi": "BL:003",
+    "difficulty": "easy",
+    "concept": "Ownership interests",
+    "scenario": "",
+    "stem": "Which document typically shows that its holder owns a portion of a corporation?",
+    "choices": [
+      "A supplier invoice",
+      "A share certificate",
+      "A bond certificate",
+      "A purchase order"
+    ],
+    "answer": 1,
+    "why": [
+      "An invoice asks for payment for a transaction.",
+      "Shares represent units of ownership in the company.",
+      "A bond generally records a lending relationship.",
+      "A purchase order records requested goods or services."
+    ],
+    "tags": [
+      "ownership interests"
+    ]
+  },
+  {
+    "id": "o-core-03",
+    "pi": "BL:069",
+    "difficulty": "medium",
+    "concept": "Civil liability",
+    "scenario": "A customer slips on a spill. Staff documented the spill an hour earlier but took no steps to clean it or warn shoppers.",
+    "stem": "Which legal concept most directly concerns the store’s failure to take reasonable care?",
+    "choices": [
+      "Breach of a confidentiality agreement",
+      "Contract formation",
+      "Negligence",
+      "Trademark infringement"
+    ],
+    "answer": 2,
+    "why": [
+      "No protected information or disclosure is involved.",
+      "The issue concerns the store’s conduct toward visitors.",
+      "The alleged failure to address a known hazard concerns the duty of reasonable care.",
+      "No use of a protected brand identifier is described."
+    ],
+    "tags": [
+      "civil liability"
+    ]
+  },
+  {
+    "id": "o-core-04",
+    "pi": "BL:051",
+    "difficulty": "easy",
+    "concept": "Trademark identification",
+    "scenario": "",
+    "stem": "A café wants customers to recognize its distinctive name as the source of its coffee. Which kind of intellectual property is most relevant?",
+    "choices": [
+      "Patent",
+      "Trade secret",
+      "Copyright in a training manual",
+      "Trademark"
+    ],
+    "answer": 3,
+    "why": [
+      "Patents concern qualifying inventions.",
+      "Trade secrets depend on keeping valuable information confidential.",
+      "Copyright in a manual protects its expression and serves a different purpose.",
+      "Trademarks identify the commercial source of products or services."
+    ],
+    "tags": [
+      "trademark identification"
+    ]
+  },
+  {
+    "id": "o-core-05",
+    "pi": "BL:073",
+    "difficulty": "hard",
+    "concept": "Regulatory compliance",
+    "scenario": "A local permit limits a studio’s wastewater discharge to 90 liters each day. Current daily discharge is 70 liters. The proposed second shift adds 35. Treatment can remove 20 liters before discharge.",
+    "stem": "Which decision keeps both shifts within the stated limit?",
+    "choices": [
+      "Install and verify the treatment before operating the second shift.",
+      "Start both shifts untreated because each shift separately discharges less than 90 liters.",
+      "Average discharge across two days and close early tomorrow.",
+      "Install treatment that removes only 10 liters a day."
+    ],
+    "answer": 0,
+    "why": [
+      "70 + 35 − 20 = 85 liters a day, within the permit limit.",
+      "The limit applies to the daily combined discharge of 105 liters.",
+      "The permit sets a daily limit with no averaging provision.",
+      "The remaining 95 liters would still exceed the limit."
+    ],
+    "tags": [
+      "regulatory compliance"
+    ]
+  },
+  {
+    "id": "o-core-06",
+    "pi": "BL:072",
+    "difficulty": "medium",
+    "concept": "Agency and conflicts of interest",
+    "scenario": "A buyer’s representative earns a private bonus if the buyer chooses a supplier owned by the representative’s sibling.",
+    "stem": "What should the representative do before recommending that supplier?",
+    "choices": [
+      "Describe the bonus as a customer discount.",
+      "Disclose the relationship and incentive to the buyer.",
+      "Hide the bonus unless the supplier loses.",
+      "Report only the supplier’s posted price."
+    ],
+    "answer": 1,
+    "why": [
+      "The bonus benefits the representative rather than the buyer.",
+      "The buyer needs the relevant conflict information to evaluate the recommendation.",
+      "The incentive can affect the recommendation regardless of the outcome.",
+      "The price leaves the financial interest undisclosed."
+    ],
+    "tags": [
+      "agency",
+      "conflicts of interest"
+    ]
+  },
+  {
+    "id": "o-core-07",
+    "pi": "CM:003",
+    "difficulty": "easy",
+    "concept": "Direct distribution",
+    "scenario": "",
+    "stem": "Which arrangement gives a maker a direct channel to final customers?",
+    "choices": [
+      "Selling cases to a wholesaler",
+      "Licensing a distributor to resell to stores",
+      "Selling its ceramics through its own checkout and shipping to buyers",
+      "Supplying independent gift shops"
+    ],
+    "answer": 2,
+    "why": [
+      "The wholesaler is an intermediary.",
+      "The distributor and stores participate in the channel.",
+      "The maker takes the final customer’s order without a reseller.",
+      "The gift shop resells the goods to the consumer."
+    ],
+    "tags": [
+      "direct distribution"
+    ]
+  },
+  {
+    "id": "o-core-08",
+    "pi": "CM:004",
+    "difficulty": "medium",
+    "concept": "Inventory data exchange",
+    "scenario": "A chain and its supplier agree that a message should be sent automatically when stock falls below a reorder point.",
+    "stem": "Which change most directly supports that agreement?",
+    "choices": [
+      "Add customer star ratings to product pages.",
+      "Replace printed shelf labels with larger labels.",
+      "Send suppliers an annual brand survey.",
+      "Connect inventory records to an electronic purchase-order system."
+    ],
+    "answer": 3,
+    "why": [
+      "Ratings provide product feedback without transmitting stock orders.",
+      "Label readability leaves the ordering process unchanged.",
+      "A yearly survey cannot communicate a live reorder event.",
+      "The stock signal can trigger a structured order without manual re-entry."
+    ],
+    "tags": [
+      "inventory data exchange"
+    ]
+  },
+  {
+    "id": "o-core-09",
+    "pi": "CM:006",
+    "difficulty": "medium",
+    "concept": "Channel transparency",
+    "scenario": "A distributor discovers a defect affecting one shipment. Its retailers still have units on shelves.",
+    "stem": "Which action best supports responsible channel management?",
+    "choices": [
+      "Identify the affected lots and promptly notify all receiving retailers.",
+      "Notify only the retailer with the largest order.",
+      "Offer a discount on the next shipment without explaining the defect.",
+      "Wait until all units have sold before contacting stores."
+    ],
+    "answer": 0,
+    "why": [
+      "Lot-specific communication helps downstream partners isolate the affected goods.",
+      "Smaller recipients face the same defect risk.",
+      "A future price adjustment leaves retailers unable to identify current risk.",
+      "Delay prevents partners from responding while goods remain in the channel."
+    ],
+    "tags": [
+      "channel transparency"
+    ]
+  },
+  {
+    "id": "o-core-10",
+    "pi": "CM:008",
+    "difficulty": "hard",
+    "concept": "Vertical channel conflict",
+    "scenario": "An outdoor brand promises dealers exclusive territories, then starts accepting online orders inside those territories. Dealers provide fittings that support those sales.",
+    "stem": "Which change addresses the dealers’ underlying conflict while retaining online checkout?",
+    "choices": [
+      "Shorten the return period for online shoppers.",
+      "Credit territory dealers for qualifying local online orders and define fitting responsibilities.",
+      "Increase online advertising in dealer territories.",
+      "Require every dealer to adopt the same employee uniforms."
+    ],
+    "answer": 1,
+    "why": [
+      "Retention policy does not resolve who benefits from local service work.",
+      "This recognizes the dealers’ sales support and clarifies the rules for overlapping channels.",
+      "More online demand leaves credit and responsibilities unresolved.",
+      "Uniforms affect presentation while leaving the competing incentives in place."
+    ],
+    "tags": [
+      "vertical channel conflict"
+    ]
+  },
+  {
+    "id": "o-core-11",
+    "pi": "CM:021",
+    "difficulty": "easy",
+    "concept": "Affinity partnerships",
+    "scenario": "",
+    "stem": "Which collaboration most clearly reaches a shared audience through complementary offerings?",
+    "choices": [
+      "A competitor removes a similar product from sale.",
+      "A landlord collects the month’s rent.",
+      "A trail association and a local gear shop host a boot-fitting clinic for hikers.",
+      "A shop buys its usual shipping boxes at a posted price."
+    ],
+    "answer": 2,
+    "why": [
+      "No collaborative activity or shared offer is described.",
+      "The transaction concerns property use.",
+      "Both partners serve hikers and contribute distinct resources to the event.",
+      "This is a routine supplier purchase."
+    ],
+    "tags": [
+      "affinity partnerships"
+    ]
+  },
+  {
+    "id": "o-core-12",
+    "pi": "CO:017",
+    "difficulty": "easy",
+    "concept": "Active listening",
+    "scenario": "",
+    "stem": "During an order discussion, which response best checks that the listener understood a customer’s timing requirement?",
+    "choices": [
+      "“We make very popular uniforms.”",
+      "“Let me describe the other fabrics first.”",
+      "“I’ll assume you mean the end of the week.”",
+      "“You need the uniforms delivered by Friday morning. Is that right?”"
+    ],
+    "answer": 3,
+    "why": [
+      "Popularity does not confirm the deadline.",
+      "Changing topics leaves the timing requirement unverified.",
+      "An unconfirmed assumption can produce a missed deadline.",
+      "Restating the requirement invites the customer to confirm or correct it."
+    ],
+    "tags": [
+      "active listening"
+    ]
+  },
+  {
+    "id": "o-core-13",
+    "pi": "CO:063",
+    "difficulty": "medium",
+    "concept": "Effective meetings",
+    "scenario": "",
+    "stem": "A team has 15 minutes to choose one of three display layouts. Which meeting preparation best supports a decision?",
+    "choices": [
+      "Share the options and decision criteria before the meeting.",
+      "Invite all employees without stating the purpose.",
+      "Reserve most of the meeting for reading last month’s entire sales log.",
+      "Collect votes before showing the alternatives."
+    ],
+    "answer": 0,
+    "why": [
+      "Advance access lets participants compare alternatives during the limited meeting time.",
+      "A larger audience adds coordination without preparing the decision.",
+      "This uses time without establishing the layout criteria.",
+      "Participants would have insufficient information to evaluate the choices."
+    ],
+    "tags": [
+      "effective meetings"
+    ]
+  },
+  {
+    "id": "o-core-14",
+    "pi": "CO:055",
+    "difficulty": "medium",
+    "concept": "Reading procedural conditions",
+    "scenario": "A store manual says refunds above $50 require approval unless the damaged item was documented at pickup. A customer requests $65 for an item recorded as damaged at pickup.",
+    "stem": "What does this rule require concerning approval?",
+    "choices": [
+      "All purchases at pickup qualify regardless of condition.",
+      "The documented pickup damage qualifies for the stated exception.",
+      "Every refund over $50 must be rejected.",
+      "Approval is required solely because the item was damaged."
+    ],
+    "answer": 1,
+    "why": [
+      "The manual specifically requires documentation of the damage.",
+      "The exception applies to this documented case even though the amount is above $50.",
+      "The procedure describes approval and an exception, not a rejection rule.",
+      "Documented damage at pickup is precisely the exception."
+    ],
+    "tags": [
+      "reading procedural conditions"
+    ]
+  },
+  {
+    "id": "o-core-15",
+    "pi": "CO:031",
+    "difficulty": "medium",
+    "concept": "Persuasive business writing",
+    "scenario": "",
+    "stem": "A buyer must decide whether to test a new shelf display. Which opening best connects the proposal to the buyer’s decision?",
+    "choices": [
+      "“The enclosed document has six pages.”",
+      "“All good buyers accept new displays immediately.”",
+      "“A two-week pilot can test whether the display raises sales enough to cover its $80 setup cost.”",
+      "“Our display team has always enjoyed its work.”"
+    ],
+    "answer": 2,
+    "why": [
+      "Length does not explain the proposal’s value.",
+      "An unsupported generalization pressures the reader without evidence.",
+      "It names a decision, measurable outcome, cost and manageable test.",
+      "The team’s enthusiasm offers little basis for a pilot decision."
+    ],
+    "tags": [
+      "persuasive business writing"
+    ]
+  },
+  {
+    "id": "o-core-16",
+    "pi": "CO:087",
+    "difficulty": "hard",
+    "concept": "Communicating comparisons",
+    "scenario": "A retailer wants managers to compare the proportion of returns across branches. Branch volumes range from 150 to 12,000 transactions.",
+    "stem": "Which visual best supports a fair comparison?",
+    "choices": [
+      "A bar chart of raw returns with no transaction counts",
+      "A pie chart of each branch’s share of all transactions",
+      "A line linking branches alphabetically by raw returns",
+      "A bar chart of returns per 100 transactions with transaction counts shown beside each branch"
+    ],
+    "answer": 3,
+    "why": [
+      "A large branch can have more returns solely because it has more transactions.",
+      "Transaction share alone supplies no return information.",
+      "The sequence implies a progression and still fails to adjust for volume.",
+      "Rates adjust for different exposure, while counts reveal the size behind each estimate."
+    ],
+    "tags": [
+      "communicating comparisons"
+    ]
+  },
+  {
+    "id": "o-core-17",
+    "pi": "CR:005",
+    "difficulty": "easy",
+    "concept": "Service communication",
+    "scenario": "",
+    "stem": "A shopper asks where to collect a paid order. Which answer best puts a service orientation into practice?",
+    "choices": [
+      "“The pickup desk is beside the north entrance. I can show you the way.”",
+      "“Pickup instructions were printed on your receipt.”",
+      "“Our pickup service is highly rated.”",
+      "“The pickup department handles that.”"
+    ],
+    "answer": 0,
+    "why": [
+      "The answer provides a specific location and offers practical help.",
+      "It redirects the shopper without supplying the requested location.",
+      "A reputation claim leaves the question unanswered.",
+      "It identifies a department without explaining how to reach it."
+    ],
+    "tags": [
+      "service communication"
+    ]
+  },
+  {
+    "id": "o-core-18",
+    "pi": "CR:010",
+    "difficulty": "medium",
+    "concept": "Complaint resolution",
+    "scenario": "A shopper received a navy jacket after ordering a black one. The receipt confirms the order and the black jacket is in stock.",
+    "stem": "What is the most useful next step?",
+    "choices": [
+      "Ask the shopper to submit a product design suggestion.",
+      "Acknowledge the error and offer the available replacement under the return policy.",
+      "Start by explaining how the warehouse schedules shifts.",
+      "Recommend a second navy jacket at full price."
+    ],
+    "answer": 1,
+    "why": [
+      "The mismatch is a fulfillment issue.",
+      "This addresses the documented problem with a concrete remedy.",
+      "The staffing explanation does not correct the order.",
+      "A second purchase leaves the original error unresolved."
+    ],
+    "tags": [
+      "complaint resolution"
+    ]
+  },
+  {
+    "id": "o-core-19",
+    "pi": "CR:001",
+    "difficulty": "hard",
+    "concept": "Delivering a brand promise",
+    "scenario": "A repair chain promises updates every 48 hours. Some repairs take a week while waiting for parts. Staff currently contact customers only when work is complete.",
+    "stem": "Which service standard would most directly deliver the promise?",
+    "choices": [
+      "Advertise faster repairs without changing communication procedures.",
+      "Send one survey two weeks after pickup.",
+      "Assign each open ticket a next-contact deadline and send an update even when parts are pending.",
+      "Track the average number of parts ordered per worker."
+    ],
+    "answer": 2,
+    "why": [
+      "Quicker advertising claims leave the update process untouched.",
+      "A later survey does not meet the promised in-repair contact schedule.",
+      "The promise concerns update frequency, including periods with no repair progress.",
+      "Parts activity does not measure whether customers receive updates."
+    ],
+    "tags": [
+      "delivering a brand promise"
+    ]
+  },
+  {
+    "id": "o-core-20",
+    "pi": "EC:004",
+    "difficulty": "easy",
+    "concept": "Time utility",
+    "scenario": "",
+    "stem": "A shop begins opening before dawn so workers can purchase breakfast before their shift. Which utility has it added most directly?",
+    "choices": [
+      "Form utility",
+      "Place utility",
+      "Possession utility through credit",
+      "Time utility"
+    ],
+    "answer": 3,
+    "why": [
+      "The breakfast’s physical form is unchanged.",
+      "The shop stays at the same location.",
+      "There is no change in payment or financing.",
+      "The product is available at a more convenient time."
+    ],
+    "tags": [
+      "time utility"
+    ]
+  },
+  {
+    "id": "o-core-21",
+    "pi": "EC:005",
+    "difficulty": "medium",
+    "concept": "Supply and price",
+    "scenario": "A larger crop increases the supply of local pears, while demand is unchanged. Sellers compete and prices can adjust.",
+    "stem": "What does the standard supply-and-demand model predict?",
+    "choices": [
+      "A lower equilibrium price and a higher equilibrium quantity",
+      "A higher equilibrium price and a lower equilibrium quantity",
+      "A higher price and higher quantity from increased demand",
+      "An unchanged quantity because buyers’ preferences stayed stable"
+    ],
+    "answer": 0,
+    "why": [
+      "A rightward supply shift moves the market down the existing demand curve.",
+      "That pattern is associated with a decrease in supply.",
+      "The scenario holds demand constant.",
+      "The quantity demanded changes along the demand curve as price adjusts."
+    ],
+    "tags": [
+      "supply",
+      "price"
+    ]
+  },
+  {
+    "id": "o-core-22",
+    "pi": "EC:010",
+    "difficulty": "medium",
+    "concept": "Profit and revenue",
+    "scenario": "A weekend kiosk earns $980 in sales and incurs $520 in merchandise cost, $130 in rent and $90 in wages. These are its only costs.",
+    "stem": "What is the kiosk’s profit?",
+    "choices": [
+      "$740",
+      "$240",
+      "$460",
+      "$330"
+    ],
+    "answer": 1,
+    "why": [
+      "This is the sum of the costs, not the remaining profit.",
+      "Subtract all costs from revenue. $980 − $520 − $130 − $90 = $240.",
+      "This subtracts only merchandise cost.",
+      "This leaves out wages of $90."
+    ],
+    "tags": [
+      "profit",
+      "revenue"
+    ]
+  },
+  {
+    "id": "o-core-23",
+    "pi": "EC:023",
+    "difficulty": "hard",
+    "concept": "Diminishing marginal returns",
+    "scenario": "With one oven and two workers a bakery makes 70 loaves per shift. A third worker lifts output to 100. A fourth lifts it to 115. All shifts have the same duration.",
+    "stem": "Which conclusion is supported?",
+    "choices": [
+      "The third and fourth workers have equal marginal output.",
+      "The added workers prove the bakery’s profits have fallen.",
+      "The fourth worker adds less output than the third while total output still rises.",
+      "The fourth worker reduces total production."
+    ],
+    "answer": 2,
+    "why": [
+      "Their additions are 30 and 15 respectively.",
+      "Profit also depends on wages, prices and other costs.",
+      "Marginal output falls from 30 to 15 loaves. Total output rises from 100 to 115.",
+      "The fourth-worker total is higher than the third-worker total."
+    ],
+    "tags": [
+      "diminishing marginal returns"
+    ]
+  },
+  {
+    "id": "o-core-24",
+    "pi": "EC:017",
+    "difficulty": "medium",
+    "concept": "GDP and final output",
+    "scenario": "",
+    "stem": "A bakery buys $2 of flour and sells a $6 loaf to a household. Both sales concern this year’s domestic output. Using the final-goods approach, how much does the loaf add to GDP?",
+    "choices": [
+      "$8",
+      "$4",
+      "$2",
+      "$6"
+    ],
+    "answer": 3,
+    "why": [
+      "Adding the intermediate input to the loaf price double-counts the flour.",
+      "This is the bakery’s own value added and omits the upstream contribution.",
+      "The flour is an intermediate input, not the final household purchase.",
+      "The household buys the final good. Its price already includes the flour’s value."
+    ],
+    "tags": [
+      "gdp",
+      "final output"
+    ]
+  },
+  {
+    "id": "o-core-25",
+    "pi": "EC:100",
+    "difficulty": "hard",
+    "concept": "Exchange-rate exposure",
+    "scenario": "A retailer owes €5,000 in 30 days and earns dollars. The exchange rate moves from $1.10 per euro to $1.16 per euro before payment.",
+    "stem": "What happens to the dollar cost if the retailer pays at the new rate?",
+    "choices": [
+      "It rises by $300.",
+      "It falls by $300.",
+      "It rises by $30.",
+      "It stays at $5,000."
+    ],
+    "answer": 0,
+    "why": [
+      "The payment rises from $5,500 to $5,800 because each euro costs six more cents.",
+      "The dollar weakened against the euro, increasing the dollar outlay.",
+      "A six-cent change across 5,000 euros equals $300.",
+      "The invoice fixes the euro amount while the dollar equivalent varies."
+    ],
+    "tags": [
+      "exchange-rate exposure"
+    ]
+  },
+  {
+    "id": "o-core-26",
+    "pi": "EI:003",
+    "difficulty": "easy",
+    "concept": "Using feedback",
+    "scenario": "",
+    "stem": "A supervisor says a presentation needed clearer numerical comparisons. Which response best turns that feedback into a development step?",
+    "choices": [
+      "Explain that the slides took several hours to make.",
+      "Ask which comparison was unclear, revise that slide and request another review.",
+      "Remove all numerical information from future presentations.",
+      "Ask colleagues to avoid commenting on the slides."
+    ],
+    "answer": 1,
+    "why": [
+      "Effort does not identify how to improve the comparison.",
+      "A specific example and another review make improvement observable.",
+      "The feedback concerns clarity rather than the presence of data.",
+      "This removes opportunities to learn."
+    ],
+    "tags": [
+      "using feedback"
+    ]
+  },
+  {
+    "id": "o-core-27",
+    "pi": "EI:092",
+    "difficulty": "medium",
+    "concept": "Working with ambiguity",
+    "scenario": "A team must prepare a launch plan before the final shipping date is known.",
+    "stem": "Which response best demonstrates tolerance for ambiguity?",
+    "choices": [
+      "Cancel all launch preparation until every detail is fixed.",
+      "Assume the earliest possible date is guaranteed.",
+      "Prepare plans for two likely dates and identify the decision point for selecting one.",
+      "Publish a guessed shipping date as confirmed."
+    ],
+    "answer": 2,
+    "why": [
+      "This delays work that can already be done.",
+      "Optimism alone does not resolve the uncertainty.",
+      "The team can make progress while explicitly handling the unresolved date.",
+      "This conceals uncertainty from people depending on the plan."
+    ],
+    "tags": [
+      "working with ambiguity"
+    ]
+  },
+  {
+    "id": "o-core-28",
+    "pi": "EI:041",
+    "difficulty": "medium",
+    "concept": "Coaching for transfer",
+    "scenario": "",
+    "stem": "An employee can follow a demonstration but struggles when the customer’s request changes. Which coaching step best builds independent judgment?",
+    "choices": [
+      "Repeat the same script and forbid deviations.",
+      "Complete all difficult cases for the employee.",
+      "Assess speed alone and omit feedback.",
+      "Have the employee handle a varied case and explain the reasoning, then give targeted feedback."
+    ],
+    "answer": 3,
+    "why": [
+      "A fixed script gives little practice adapting to variation.",
+      "The employee loses the opportunity to form and test a judgment.",
+      "Speed does not show whether the reasoning fits the changed request.",
+      "Practice with a changed case reveals how the employee applies the principle."
+    ],
+    "tags": [
+      "coaching for transfer"
+    ]
+  },
+  {
+    "id": "o-core-29",
+    "pi": "EI:062",
+    "difficulty": "hard",
+    "concept": "Interest-based negotiation",
+    "scenario": "A store wants deliveries before opening to avoid aisle traffic. Its supplier cannot add a dawn route but already stops nearby the night before. A secure receiving room is available.",
+    "stem": "Which proposal best addresses the interests of both parties?",
+    "choices": [
+      "Use the existing evening route and establish a secure overnight receiving procedure.",
+      "Demand a dawn stop without discussing route cost.",
+      "Accept midday unloading in the busiest aisle.",
+      "Alternate dawn and midday deliveries without changing the route plan."
+    ],
+    "answer": 0,
+    "why": [
+      "It avoids customer traffic while respecting the supplier’s route constraint.",
+      "This preserves the store’s stated position while ignoring the supplier’s constraint.",
+      "This sacrifices the store’s underlying need to avoid disruption.",
+      "The dawn constraint remains unresolved and some deliveries still disrupt customers."
+    ],
+    "tags": [
+      "interest-based negotiation"
+    ]
+  },
+  {
+    "id": "o-core-30",
+    "pi": "EI:030",
+    "difficulty": "easy",
+    "concept": "Empathy at work",
+    "scenario": "",
+    "stem": "A colleague looks upset after a difficult customer interaction. Which response demonstrates empathy?",
+    "choices": [
+      "Give public feedback on the colleague’s expression.",
+      "Ask privately how the interaction felt and listen before suggesting next steps.",
+      "Assume the colleague wants the customer banned.",
+      "Immediately describe a worse experience of your own."
+    ],
+    "answer": 1,
+    "why": [
+      "Public critique can add pressure without understanding the situation.",
+      "The colleague has space to describe the experience in their own terms.",
+      "This assigns a preference without listening.",
+      "The focus shifts away from the colleague’s experience."
+    ],
+    "tags": [
+      "empathy at work"
+    ]
+  },
+  {
+    "id": "o-core-31",
+    "pi": "EI:077",
+    "difficulty": "medium",
+    "concept": "Managing commitments",
+    "scenario": "A designer discovers that two promised deadlines cannot both be met after a priority change.",
+    "stem": "Which action best demonstrates accountability?",
+    "choices": [
+      "Promise both deadlines again without changing resources.",
+      "Wait until both projects are overdue to seek help.",
+      "Notify both stakeholders early, explain the conflict and agree on revised priorities.",
+      "Silently miss the lower-value deadline."
+    ],
+    "answer": 2,
+    "why": [
+      "Repeating the promise does not address the capacity problem.",
+      "The delay limits the available options.",
+      "Early disclosure lets the stakeholders choose a workable tradeoff.",
+      "The affected stakeholder cannot plan around an undisclosed delay."
+    ],
+    "tags": [
+      "managing commitments"
+    ]
+  },
+  {
+    "id": "o-core-32",
+    "pi": "EN:039",
+    "difficulty": "easy",
+    "concept": "Entrepreneurial opportunity",
+    "scenario": "",
+    "stem": "Which observation provides the clearest starting point for investigating a business opportunity?",
+    "choices": [
+      "A founder likes the color of a delivery van.",
+      "A rival has recently changed its logo.",
+      "A supplier prints a longer product catalog.",
+      "Caterers repeatedly pay for emergency cooler rentals because weekend capacity is scarce."
+    ],
+    "answer": 3,
+    "why": [
+      "A personal preference alone supplies no customer need.",
+      "A changed logo does not establish a market gap.",
+      "The catalog length gives no direct evidence of unmet demand.",
+      "Recurring unmet demand with demonstrated spending gives a specific need to investigate."
+    ],
+    "tags": [
+      "entrepreneurial opportunity"
+    ]
+  },
+  {
+    "id": "o-core-33",
+    "pi": "EN:040",
+    "difficulty": "hard",
+    "concept": "Venture resource priorities",
+    "scenario": "A founder has $4,000. A validated first order requires $2,500 of materials and $900 in delivery costs. A logo redesign costs $1,200 and can wait. The customer pays after delivery.",
+    "stem": "Which allocation protects the ability to fulfill the order?",
+    "choices": [
+      "Reserve $3,400 for fulfillment and keep the remaining $600 available.",
+      "Buy materials and the logo redesign first.",
+      "Spend the whole budget on materials to get a discount.",
+      "Count the unpaid invoice as cash already available for the redesign."
+    ],
+    "answer": 0,
+    "why": [
+      "Materials and delivery require cash before the customer pays. This allocation fully funds them.",
+      "Only $300 would remain for the $900 delivery bill.",
+      "The order cannot generate payment until it is delivered.",
+      "A receivable cannot pay an immediate delivery bill without financing."
+    ],
+    "tags": [
+      "venture resource priorities"
+    ]
+  },
+  {
+    "id": "o-core-34",
+    "pi": "CM:007",
+    "difficulty": "medium",
+    "concept": "Channel and promotion coordination",
+    "scenario": "A snack brand advertises a weekend trial offer in one city. Participating stores will run out on Friday unless replenished.",
+    "stem": "Which action coordinates distribution with promotion?",
+    "choices": [
+      "Change the design of the warehouse time sheet.",
+      "Reserve inventory for those stores and schedule delivery before the offer starts.",
+      "Send the advertising team a list of unused slogans.",
+      "Add a new flavor after the weekend."
+    ],
+    "answer": 1,
+    "why": [
+      "That change has no specified effect on the delivery schedule.",
+      "The advertised product must be available at the promised place and time.",
+      "Copy alternatives leave the supply gap in place.",
+      "A later product change cannot fulfill this offer."
+    ],
+    "tags": [
+      "channel",
+      "promotion coordination"
+    ]
+  },
+  {
+    "id": "o-core-35",
+    "pi": "CO:085",
+    "difficulty": "easy",
+    "concept": "Action-oriented notes",
+    "scenario": "",
+    "stem": "Which meeting note best helps a team follow through on an agreed task?",
+    "choices": [
+      "“Some figures may change.”",
+      "“Purchasing was mentioned several times.”",
+      "“Rina will send the revised display costs to purchasing by Thursday.”",
+      "“The cost discussion lasted a long time.”"
+    ],
+    "answer": 2,
+    "why": [
+      "The note gives no owner or next step.",
+      "Mention frequency does not capture the commitment.",
+      "It records an owner, deliverable, recipient and deadline.",
+      "Duration does not tell anyone what action to take."
+    ],
+    "tags": [
+      "action-oriented notes"
+    ]
+  },
+  {
+    "id": "o-core-36",
+    "pi": "CR:016",
+    "difficulty": "medium",
+    "concept": "Customer relationship records",
+    "scenario": "A service agent can see a shopper’s unresolved replacement request from yesterday. The shopper contacts the store again.",
+    "stem": "How can the agent use that record to improve service?",
+    "choices": [
+      "Open a second replacement without checking the first.",
+      "Use the complaint to send an unrelated accessory offer first.",
+      "Delete the history so that each interaction starts fresh.",
+      "Confirm the outstanding issue and continue from the last documented action."
+    ],
+    "answer": 3,
+    "why": [
+      "This risks duplicate work or shipments.",
+      "The unresolved need is service recovery.",
+      "Deletion removes information needed for a coordinated response.",
+      "Continuity reduces repeated explanations and keeps the next step tied to the actual case."
+    ],
+    "tags": [
+      "customer relationship records"
+    ]
+  },
+  {
+    "id": "o-core-37",
+    "pi": "EC:014",
+    "difficulty": "easy",
+    "concept": "Division of labor",
+    "scenario": "",
+    "stem": "A workshop assigns cutting, stitching and inspection to different trained workers. What is this arrangement called?",
+    "choices": [
+      "Division of labor",
+      "Vertical integration",
+      "Price discrimination",
+      "Collective bargaining"
+    ],
+    "answer": 0,
+    "why": [
+      "The production process is split into specialized tasks.",
+      "Integration concerns ownership or control of multiple stages of a supply chain.",
+      "That describes charging different prices under particular conditions.",
+      "That involves negotiation over employment terms."
+    ],
+    "tags": [
+      "division of labor"
+    ]
+  },
+  {
+    "id": "o-core-38",
+    "pi": "EI:129",
+    "difficulty": "hard",
+    "concept": "Constructive disagreement",
+    "scenario": "Two supervisors give conflicting accounts of why a deadline was missed. The team needs to prevent a recurrence while preserving trust.",
+    "stem": "What should the project lead do first?",
+    "choices": [
+      "Split responsibility equally before reviewing the records.",
+      "Invite both supervisors to reconstruct the timeline using shared records and identify where their accounts differ.",
+      "Announce that the more senior supervisor’s account is correct.",
+      "Publish both accusations to encourage a fast response."
+    ],
+    "answer": 1,
+    "why": [
+      "Equal blame is an assumption and may hide the actual process failure.",
+      "A common factual sequence makes it possible to discuss disputed assumptions without assigning blame in advance.",
+      "Seniority does not establish what happened.",
+      "Public pressure can damage trust without clarifying the events."
+    ],
+    "tags": [
+      "constructive disagreement"
+    ]
+  },
+  {
+    "id": "o-core-39",
+    "pi": "BL:126",
+    "difficulty": "medium",
+    "concept": "Customs documentation",
+    "scenario": "",
+    "stem": "A distributor’s crossing is delayed because the shipment manifest lists the wrong quantity. What would most directly reduce similar delays?",
+    "choices": [
+      "Send an additional advertising brochure with each shipment.",
+      "Shorten the customer survey.",
+      "Reconcile the packing list, invoice and manifest before dispatch.",
+      "Increase the retail markup after delivery."
+    ],
+    "answer": 2,
+    "why": [
+      "Promotional material does not reconcile the declared quantity.",
+      "Customer research is separate from shipment documentation.",
+      "Matching the shipment records helps prevent inaccurate declarations.",
+      "The selling price after delivery does not correct quantity data."
+    ],
+    "tags": [
+      "customs documentation"
+    ]
+  }
+]

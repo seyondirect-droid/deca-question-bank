@@ -1,0 +1,5 @@
+.analysis/
+local/
+__pycache__/
+*.pyc
+.qa/

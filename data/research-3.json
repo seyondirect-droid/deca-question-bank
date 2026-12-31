@@ -1,0 +1,2016 @@
+{
+ "test-11": {
+  "1": [
+   "Contracts",
+   "easy",
+   "Scope of contract law"
+  ],
+  "2": [
+   "Legal procedure",
+   "easy",
+   "Notice in procedural due process"
+  ],
+  "3": [
+   "Business ownership",
+   "easy",
+   "Duration of joint ventures"
+  ],
+  "4": [
+   "Channel functions",
+   "easy",
+   "Channel information and customer needs"
+  ],
+  "5": [
+   "Channel functions",
+   "easy",
+   "Market access through distribution"
+  ],
+  "6": [
+   "Channel regulation",
+   "hard",
+   "Exclusive dealing and market power",
+   "The source applies a categorical legal conclusion to context-dependent antitrust facts."
+  ],
+  "7": [
+   "Channel relationships",
+   "medium",
+   "Reducing conflict through differentiated assortments"
+  ],
+  "8": [
+   "Questioning and listening",
+   "medium",
+   "Recognizing leading questions"
+  ],
+  "9": [
+   "Group communication",
+   "easy",
+   "Building on others' ideas"
+  ],
+  "10": [
+   "Written communication",
+   "easy",
+   "Formalizing business agreements"
+  ],
+  "11": [
+   "Written communication",
+   "easy",
+   "Purpose of informational messages"
+  ],
+  "12": [
+   "Business reports",
+   "easy",
+   "Using an executive summary"
+  ],
+  "13": [
+   "Business reports",
+   "easy",
+   "Internal memoranda"
+  ],
+  "14": [
+   "Questioning and listening",
+   "easy",
+   "Selective note-taking"
+  ],
+  "15": [
+   "Service delivery",
+   "medium",
+   "Practical assistance during checkout"
+  ],
+  "16": [
+   "Service delivery",
+   "medium",
+   "Nonverbal signals of attentiveness"
+  ],
+  "17": [
+   "Customer data",
+   "medium",
+   "Loyalty-card transaction data"
+  ],
+  "18": [
+   "Economic utility",
+   "medium",
+   "Product improvement and form utility"
+  ],
+  "19": [
+   "Economic systems",
+   "easy",
+   "Ownership in a market economy"
+  ],
+  "20": [
+   "Productivity",
+   "medium",
+   "Research and production efficiency"
+  ],
+  "21": [
+   "Production costs",
+   "medium",
+   "Incremental cost per unit",
+   "The calculation gives average incremental cost over 1,000 units. Additional assumptions are needed for marginal cost of a single unit."
+  ],
+  "22": [
+   "Economic indicators",
+   "medium",
+   "Demand and Keynesian unemployment"
+  ],
+  "23": [
+   "Business cycles",
+   "medium",
+   "External shocks to the economy"
+  ],
+  "24": [
+   "International trade",
+   "medium",
+   "Macroeconomic conditions and competitiveness"
+  ],
+  "25": [
+   "Exchange rates",
+   "medium",
+   "Confidence and currency demand"
+  ],
+  "26": [
+   "Self-awareness",
+   "easy",
+   "Strengths in career decisions"
+  ],
+  "27": [
+   "Professional conduct",
+   "easy",
+   "Accountability for errors"
+  ],
+  "28": [
+   "Professional conduct",
+   "easy",
+   "Language and professional image"
+  ],
+  "29": [
+   "Negotiation and conflict",
+   "easy",
+   "Negotiation and continuing relationships"
+  ],
+  "30": [
+   "Assertiveness",
+   "medium",
+   "Assertiveness under social pressure"
+  ],
+  "31": [
+   "Negotiation and conflict",
+   "medium",
+   "Scarcity as a source of workplace disagreement"
+  ],
+  "32": [
+   "Leadership and coaching",
+   "easy",
+   "Humility in coaching"
+  ],
+  "33": [
+   "Workplace relationships",
+   "medium",
+   "Respecting religious differences"
+  ],
+  "34": [
+   "Workplace relationships",
+   "medium",
+   "Informal politics and conflicting goals"
+  ],
+  "35": [
+   "Venture risk",
+   "medium",
+   "Currency exposure in international expansion"
+  ],
+  "36": [
+   "Money and banking",
+   "easy",
+   "Government-issued currency"
+  ],
+  "37": [
+   "Credit",
+   "easy",
+   "Credit and impulse purchases"
+  ],
+  "38": [
+   "Taxation",
+   "easy",
+   "Property tax liability"
+  ],
+  "39": [
+   "Financial decisions",
+   "medium",
+   "Using financial data for assortment decisions"
+  ],
+  "40": [
+   "Accounting systems",
+   "easy",
+   "Invoice and payment automation"
+  ],
+  "41": [
+   "Financial statements",
+   "medium",
+   "Retained earnings as equity"
+  ],
+  "42": [
+   "Employee compensation",
+   "easy",
+   "Variable compensation"
+  ],
+  "43": [
+   "Marketing data applications",
+   "medium",
+   "Using data to determine service levels"
+  ],
+  "44": [
+   "Research planning",
+   "easy",
+   "Written research project plans"
+  ],
+  "45": [
+   "Research sources",
+   "medium",
+   "Incomplete secondary data"
+  ],
+  "46": [
+   "Research design",
+   "medium",
+   "Exploratory research before expansion"
+  ],
+  "47": [
+   "Market measurement",
+   "medium",
+   "Comparing industry market share"
+  ],
+  "48": [
+   "Research design",
+   "easy",
+   "Focus groups and qualitative evidence"
+  ],
+  "49": [
+   "Data analysis",
+   "easy",
+   "Coding survey responses"
+  ],
+  "50": [
+   "Survey design",
+   "medium",
+   "Detecting loaded language"
+  ],
+  "51": [
+   "Research planning",
+   "easy",
+   "Defining the research problem"
+  ],
+  "52": [
+   "Marketing strategy",
+   "easy",
+   "Efficiency through common marketing objectives"
+  ],
+  "53": [
+   "Market segmentation",
+   "medium",
+   "Occasion-based segmentation"
+  ],
+  "54": [
+   "Situation analysis",
+   "medium",
+   "Internal strengths in SWOT"
+  ],
+  "55": [
+   "Sales forecasting",
+   "medium",
+   "Economic conditions and category-specific demand"
+  ],
+  "56": [
+   "Information management",
+   "easy",
+   "Decision support across the business"
+  ],
+  "57": [
+   "Business technology",
+   "easy",
+   "Software as a system component"
+  ],
+  "58": [
+   "Business technology",
+   "easy",
+   "Electronic scheduling tools"
+  ],
+  "59": [
+   "Business technology",
+   "easy",
+   "Word-processing applications"
+  ],
+  "60": [
+   "Web communication",
+   "easy",
+   "Navigation back to the homepage"
+  ],
+  "61": [
+   "Environmental scanning",
+   "easy",
+   "Technological change and operations"
+  ],
+  "62": [
+   "Environmental scanning",
+   "easy",
+   "Tax policy as an external force"
+  ],
+  "63": [
+   "Workplace safety",
+   "easy",
+   "Compliance and accident prevention"
+  ],
+  "64": [
+   "Project management",
+   "easy",
+   "Setting project goals"
+  ],
+  "65": [
+   "Project management",
+   "easy",
+   "Human resources for projects"
+  ],
+  "66": [
+   "Project management",
+   "medium",
+   "Process and deliverable quality"
+  ],
+  "67": [
+   "Production management",
+   "easy",
+   "Follow-up in production control"
+  ],
+  "68": [
+   "Quality management",
+   "easy",
+   "Organization-wide quality management"
+  ],
+  "69": [
+   "Expense control",
+   "easy",
+   "Use of employer property"
+  ],
+  "70": [
+   "Time management",
+   "easy",
+   "Documenting personal objectives"
+  ],
+  "71": [
+   "Career planning",
+   "easy",
+   "Journaling to identify behavior patterns"
+  ],
+  "72": [
+   "Career planning",
+   "easy",
+   "Risk tolerance in entrepreneurship"
+  ],
+  "73": [
+   "Job applications",
+   "easy",
+   "Preparing personal employment records"
+  ],
+  "74": [
+   "Job applications",
+   "easy",
+   "Using mutual contacts in application letters"
+  ],
+  "75": [
+   "Career development",
+   "easy",
+   "Industry information in trade publications"
+  ],
+  "76": [
+   "Marketing careers",
+   "easy",
+   "Product knowledge in sales roles"
+  ],
+  "77": [
+   "Pricing ethics",
+   "medium",
+   "Access to essential products"
+  ],
+  "78": [
+   "Pricing decisions",
+   "medium",
+   "Markups to cover markdown risk"
+  ],
+  "79": [
+   "Product mix",
+   "medium",
+   "Effect of product withdrawal on customers"
+  ],
+  "80": [
+   "Product life cycle",
+   "medium",
+   "Distribution decisions in decline"
+  ],
+  "81": [
+   "Product development",
+   "easy",
+   "Structured ideation through attribute listing"
+  ],
+  "82": [
+   "Product development",
+   "medium",
+   "Separating evaluation from brainstorming"
+  ],
+  "83": [
+   "Product standards",
+   "medium",
+   "Time standards for services"
+  ],
+  "84": [
+   "Warranties",
+   "easy",
+   "Communicating warranty service locations"
+  ],
+  "85": [
+   "Product mix",
+   "medium",
+   "Reasons for assortment contraction"
+  ],
+  "86": [
+   "Product mix",
+   "easy",
+   "Value perception through bundling"
+  ],
+  "87": [
+   "Brand management",
+   "easy",
+   "Visual elements of brand identity"
+  ],
+  "88": [
+   "Promotional mix",
+   "easy",
+   "Relationship between marketing and promotion"
+  ],
+  "89": [
+   "Digital promotion",
+   "easy",
+   "Social networks as communication channels"
+  ],
+  "90": [
+   "Direct marketing",
+   "easy",
+   "Targeting through direct mail"
+  ],
+  "91": [
+   "Word of mouth",
+   "medium",
+   "Organic customer advocacy"
+  ],
+  "92": [
+   "Direct marketing",
+   "medium",
+   "External sources of mailing lists"
+  ],
+  "93": [
+   "Sales promotion",
+   "easy",
+   "Immediate price incentives"
+  ],
+  "94": [
+   "Advertising design",
+   "easy",
+   "Message consistency in print advertising"
+  ],
+  "95": [
+   "Selling policies",
+   "medium",
+   "External influences on sales policy"
+  ],
+  "96": [
+   "Selling ethics",
+   "medium",
+   "Misreporting sales in team competitions"
+  ],
+  "97": [
+   "Selling regulations",
+   "easy",
+   "Rescission during a cooling-off period"
+  ],
+  "98": [
+   "Product knowledge",
+   "easy",
+   "Using labels to explain care instructions"
+  ],
+  "99": [
+   "Features and benefits",
+   "easy",
+   "Durability as a buying consideration"
+  ],
+  "100": [
+   "Management functions",
+   "easy",
+   "Responsibilities of middle managers"
+  ]
+ },
+ "test-12": {
+  "1": [
+   "Organizational structure",
+   "medium",
+   "Informal subcultures within a firm"
+  ],
+  "2": [
+   "Research ethics",
+   "medium",
+   "Credibility through transparent methods"
+  ],
+  "3": [
+   "Operational data",
+   "easy",
+   "Qualitative evidence from interviews"
+  ],
+  "4": [
+   "Research planning",
+   "medium",
+   "Costs and decision value of research"
+  ],
+  "5": [
+   "Project management",
+   "easy",
+   "Resources used by a project"
+  ],
+  "6": [
+   "Public relations",
+   "medium",
+   "Matching investor concerns to messages"
+  ],
+  "7": [
+   "Sales forecasting",
+   "easy",
+   "Population shifts as external influences"
+  ],
+  "8": [
+   "Insurance",
+   "medium",
+   "Dwelling coverage for structural damage"
+  ],
+  "9": [
+   "Research ethics",
+   "medium",
+   "Disguised fundraising"
+  ],
+  "10": [
+   "Advertising media",
+   "easy",
+   "Product placement as stealth promotion"
+  ],
+  "11": [
+   "Survey design",
+   "easy",
+   "Ordering high-priority questions"
+  ],
+  "12": [
+   "Marketing planning",
+   "easy",
+   "Establishing marketing objectives"
+  ],
+  "13": [
+   "Channel functions",
+   "easy",
+   "Distribution access to the target market"
+  ],
+  "14": [
+   "Marketing data applications",
+   "easy",
+   "Estimates versus observed values"
+  ],
+  "15": [
+   "Advertising media",
+   "easy",
+   "Consumer versus trade publications"
+  ],
+  "16": [
+   "Data analysis",
+   "easy",
+   "Firmographic segmentation variables"
+  ],
+  "17": [
+   "Channel relationships",
+   "medium",
+   "Conflict between same-level retailers"
+  ],
+  "18": [
+   "Product knowledge",
+   "easy",
+   "Competitive intelligence at trade shows"
+  ],
+  "19": [
+   "Word of mouth",
+   "medium",
+   "Community-based grassroots promotion"
+  ],
+  "20": [
+   "Customer experience",
+   "easy",
+   "Recommendation likelihood as a loyalty measure"
+  ],
+  "21": [
+   "Product development",
+   "medium",
+   "Product adaptations to dietary trends"
+  ],
+  "22": [
+   "International trade regulation",
+   "easy",
+   "Export compliance"
+  ],
+  "23": [
+   "Institutional promotion",
+   "medium",
+   "Cost and measurement of image campaigns"
+  ],
+  "24": [
+   "Pricing decisions",
+   "medium",
+   "Interaction of price and product quality"
+  ],
+  "25": [
+   "Sales process",
+   "easy",
+   "Postpurchase follow-up"
+  ],
+  "26": [
+   "Brand positioning",
+   "easy",
+   "Identifying brand differentiation"
+  ],
+  "27": [
+   "Supply chain management",
+   "medium",
+   "Disruption response through collaboration"
+  ],
+  "28": [
+   "Leadership and coaching",
+   "medium",
+   "Matching autonomy to leadership style"
+  ],
+  "29": [
+   "Supply and demand",
+   "medium",
+   "Indicators of a seller's market"
+  ],
+  "30": [
+   "Business technology",
+   "easy",
+   "People in information systems"
+  ],
+  "31": [
+   "Marketing strategy",
+   "easy",
+   "Social browsing as a touchpoint"
+  ],
+  "32": [
+   "Research sources",
+   "medium",
+   "Primary research with former employees"
+  ],
+  "33": [
+   "Channel regulation",
+   "medium",
+   "Recognizing tied purchases",
+   "The source gives a categorical legal conclusion about tied products. Competitive effects and jurisdiction matter."
+  ],
+  "34": [
+   "Brand positioning",
+   "easy",
+   "Celebrity endorsement in positioning"
+  ],
+  "35": [
+   "Selling policies",
+   "easy",
+   "External determinants of sales policy"
+  ],
+  "36": [
+   "Product mix",
+   "medium",
+   "Pure bundling versus optional packages"
+  ],
+  "37": [
+   "Research design",
+   "easy",
+   "Exploratory clarification of concepts"
+  ],
+  "38": [
+   "Teamwork",
+   "medium",
+   "Complementary skills in task allocation"
+  ],
+  "39": [
+   "Pricing technology",
+   "easy",
+   "Quoting with automated pricing"
+  ],
+  "40": [
+   "Decision making",
+   "medium",
+   "Extensive career decisions"
+  ],
+  "41": [
+   "Features and benefits",
+   "easy",
+   "Customer outcomes versus attributes"
+  ],
+  "42": [
+   "Public relations",
+   "easy",
+   "One-way publicity communication"
+  ],
+  "43": [
+   "Channel functions",
+   "easy",
+   "Retailer as final intermediary"
+  ],
+  "44": [
+   "Marketing ethics",
+   "medium",
+   "Fair compensation practices"
+  ],
+  "45": [
+   "Cash flow",
+   "easy",
+   "Operating sales as a cash source"
+  ],
+  "46": [
+   "Marketing careers",
+   "easy",
+   "Public relations responsibilities"
+  ],
+  "47": [
+   "Time management",
+   "easy",
+   "Allocating time to activities"
+  ],
+  "48": [
+   "Research design",
+   "easy",
+   "Basic versus applied research"
+  ],
+  "49": [
+   "Product ethics",
+   "easy",
+   "Planned obsolescence"
+  ],
+  "50": [
+   "Leadership and coaching",
+   "medium",
+   "Distinguishing vision from a measurable goal"
+  ],
+  "51": [
+   "Economic utility",
+   "medium",
+   "Differences in utility by user"
+  ],
+  "52": [
+   "Marketing planning",
+   "easy",
+   "Mission in a marketing plan summary"
+  ],
+  "53": [
+   "Direct marketing",
+   "easy",
+   "Targeted direct communication"
+  ],
+  "54": [
+   "Business technology",
+   "easy",
+   "Personal productivity apps"
+  ],
+  "55": [
+   "Customer relationships",
+   "easy",
+   "Post-sale satisfaction surveys"
+  ],
+  "56": [
+   "Digital promotion",
+   "easy",
+   "Digital promotional media"
+  ],
+  "57": [
+   "Market segmentation",
+   "easy",
+   "Purchasing power and willingness"
+  ],
+  "58": [
+   "Channel technology",
+   "easy",
+   "Technology-enabled service improvements"
+  ],
+  "59": [
+   "Advertising design",
+   "easy",
+   "Brand consistency across channels"
+  ],
+  "60": [
+   "Research technology",
+   "easy",
+   "Technology for gathering customer data"
+  ],
+  "61": [
+   "Digital communication",
+   "easy",
+   "Workplace privacy in social media"
+  ],
+  "62": [
+   "Pricing regulation",
+   "medium",
+   "Imbalances caused by price controls"
+  ],
+  "63": [
+   "Productivity",
+   "easy",
+   "Specialization and division of labor"
+  ],
+  "64": [
+   "Product development",
+   "medium",
+   "Problem-led idea generation"
+  ],
+  "65": [
+   "Customer experience",
+   "easy",
+   "Touchpoints across the customer journey"
+  ],
+  "66": [
+   "Group communication",
+   "easy",
+   "Facilitating through questions"
+  ],
+  "67": [
+   "Collaborative documents",
+   "easy",
+   "Shared editorial style guides"
+  ],
+  "68": [
+   "Channel partnerships",
+   "medium",
+   "Affinity marketing partnerships"
+  ],
+  "69": [
+   "Situation analysis",
+   "easy",
+   "Competitor assessment"
+  ],
+  "70": [
+   "Public relations",
+   "easy",
+   "Organizational reputation"
+  ],
+  "71": [
+   "Product development",
+   "medium",
+   "Process versus visible product innovation"
+  ],
+  "72": [
+   "Managing uncertainty",
+   "medium",
+   "Ambiguity arising from complexity"
+  ],
+  "73": [
+   "Advertising design",
+   "easy",
+   "Function of an advertisement headline"
+  ],
+  "74": [
+   "Brand management",
+   "easy",
+   "Retailer-owned distributor brands"
+  ],
+  "75": [
+   "Brand positioning",
+   "medium",
+   "Positioning through convenience"
+  ],
+  "76": [
+   "Product standards",
+   "easy",
+   "Public grading systems"
+  ],
+  "77": [
+   "Sales promotion",
+   "easy",
+   "Consumer promotional incentives"
+  ],
+  "78": [
+   "Written communication",
+   "medium",
+   "Secondary audiences in digital distribution"
+  ],
+  "79": [
+   "Project management",
+   "easy",
+   "Time boundaries of a project"
+  ],
+  "80": [
+   "Money and banking",
+   "easy",
+   "Backing of fiat money"
+  ],
+  "81": [
+   "Selling ethics",
+   "medium",
+   "Inducements that create a bribe"
+  ],
+  "82": [
+   "Data analysis",
+   "easy",
+   "Mode of a data set"
+  ],
+  "83": [
+   "Pricing ethics",
+   "medium",
+   "Collusion on prices"
+  ],
+  "84": [
+   "Advertising regulation",
+   "easy",
+   "Truthful promotional claims"
+  ],
+  "85": [
+   "Organizational structure",
+   "easy",
+   "Flow of reporting authority"
+  ],
+  "86": [
+   "Leadership and coaching",
+   "medium",
+   "Morale effects of power abuse"
+  ],
+  "87": [
+   "Research planning",
+   "medium",
+   "Strategy-oriented decision problems"
+  ],
+  "88": [
+   "Product technology",
+   "medium",
+   "Digital printing in product labeling"
+  ],
+  "89": [
+   "Channel ethics",
+   "medium",
+   "Excess shipping to inflate reported performance"
+  ],
+  "90": [
+   "Sampling and error",
+   "medium",
+   "Response bias as nonsampling error"
+  ],
+  "91": [
+   "Consumer behavior",
+   "medium",
+   "Prioritizing safety over status"
+  ],
+  "92": [
+   "Sales technology",
+   "easy",
+   "CRM for sales data"
+  ],
+  "93": [
+   "Product life cycle",
+   "medium",
+   "Recognizing declining demand"
+  ],
+  "94": [
+   "Survey design",
+   "easy",
+   "Precision in survey wording"
+  ],
+  "95": [
+   "Self-awareness",
+   "easy",
+   "Self-questioning before skills assessment"
+  ],
+  "96": [
+   "Taxation",
+   "easy",
+   "Tax treatment of charitable gifts",
+   "Tax treatment depends on tax year, jurisdiction, and taxpayer. Preserve historical source context."
+  ],
+  "97": [
+   "Digital analytics",
+   "easy",
+   "Engagement in social media"
+  ],
+  "98": [
+   "Marketing data applications",
+   "medium",
+   "Situation analysis using customer and sales data"
+  ],
+  "99": [
+   "Product strategy",
+   "medium",
+   "Managing portfolio risk"
+  ],
+  "100": [
+   "Customer privacy",
+   "easy",
+   "Notice before collecting personal information"
+  ]
+ },
+ "test-13": {
+  "1": [
+   "Torts",
+   "easy",
+   "Liability categories in tort law"
+  ],
+  "2": [
+   "Distribution strategy",
+   "medium",
+   "Selective distribution"
+  ],
+  "3": [
+   "Channel functions",
+   "easy",
+   "Wholesale intermediary role"
+  ],
+  "4": [
+   "Channel technology",
+   "easy",
+   "Efficiency gains from channel technology"
+  ],
+  "5": [
+   "Channel ethics",
+   "medium",
+   "Slotting allowances for shelf placement"
+  ],
+  "6": [
+   "Channel functions",
+   "easy",
+   "Place decisions in distribution"
+  ],
+  "7": [
+   "Channel relationships",
+   "medium",
+   "Vertical conflict from delivery delays"
+  ],
+  "8": [
+   "Channel partnerships",
+   "easy",
+   "Audience and trust benefits of affinity marketing"
+  ],
+  "9": [
+   "Group communication",
+   "easy",
+   "Receiving feedback objectively"
+  ],
+  "10": [
+   "Business reports",
+   "medium",
+   "Chronological progress reporting"
+  ],
+  "11": [
+   "Written communication",
+   "medium",
+   "Revision versus proofreading"
+  ],
+  "12": [
+   "Customer experience",
+   "easy",
+   "Learning through brand touchpoints"
+  ],
+  "13": [
+   "Price signals",
+   "easy",
+   "Ratio between relative prices"
+  ],
+  "14": [
+   "Profit and risk",
+   "easy",
+   "Losses when expenses exceed revenue"
+  ],
+  "15": [
+   "Labor relations",
+   "easy",
+   "Membership in an industrial union"
+  ],
+  "16": [
+   "Business cycles",
+   "easy",
+   "Expansion and prosperity"
+  ],
+  "17": [
+   "Change management",
+   "easy",
+   "Growth orientation among change leaders"
+  ],
+  "18": [
+   "Self-management",
+   "medium",
+   "Objective measures of personal progress"
+  ],
+  "19": [
+   "Motivation",
+   "medium",
+   "Responsibility as a workplace motivator"
+  ],
+  "20": [
+   "Negotiation and conflict",
+   "medium",
+   "Competitive bargaining orientation"
+  ],
+  "21": [
+   "Stress management",
+   "easy",
+   "Recognizing overcommitment"
+  ],
+  "22": [
+   "Leadership and coaching",
+   "medium",
+   "Reward-based influence"
+  ],
+  "23": [
+   "Money and banking",
+   "medium",
+   "Deposits showing intent to complete a transaction"
+  ],
+  "24": [
+   "Investments",
+   "easy",
+   "Ownership through equity shares"
+  ],
+  "25": [
+   "Financial ethics",
+   "easy",
+   "Independence and conflicts of interest"
+  ],
+  "26": [
+   "Financial statements",
+   "medium",
+   "A loan receivable as an asset"
+  ],
+  "27": [
+   "Research sources",
+   "medium",
+   "Project-specific focus group evidence"
+  ],
+  "28": [
+   "Research planning",
+   "easy",
+   "Systematic and timely research"
+  ],
+  "29": [
+   "Marketing data applications",
+   "medium",
+   "Using data for menu decisions"
+  ],
+  "30": [
+   "Research ethics",
+   "medium",
+   "Confidential competitor intelligence"
+  ],
+  "31": [
+   "Data analysis",
+   "easy",
+   "Experience data and operational data"
+  ],
+  "32": [
+   "Research sources",
+   "medium",
+   "Public financial records as secondary data"
+  ],
+  "33": [
+   "Data analysis",
+   "easy",
+   "Calculating statistical range"
+  ],
+  "34": [
+   "Research sources",
+   "easy",
+   "Trade publications as external secondary data"
+  ],
+  "35": [
+   "Research planning",
+   "medium",
+   "Discovery-oriented problem statements"
+  ],
+  "36": [
+   "Pricing ethics",
+   "medium",
+   "Predatory pricing intent"
+  ],
+  "37": [
+   "Sampling and error",
+   "medium",
+   "Convenience sampling at a mall"
+  ],
+  "38": [
+   "Research design",
+   "easy",
+   "Collecting qualitative focus group evidence"
+  ],
+  "39": [
+   "Sampling and error",
+   "medium",
+   "Nonresponse from unreachable participants"
+  ],
+  "40": [
+   "Survey design",
+   "medium",
+   "Loaded wording and response bias"
+  ],
+  "41": [
+   "Survey design",
+   "easy",
+   "Neutral question wording"
+  ],
+  "42": [
+   "Research ethics",
+   "medium",
+   "Selling under the guise of research"
+  ],
+  "43": [
+   "Consumer behavior",
+   "medium",
+   "Situational influences on impulse buying"
+  ],
+  "44": [
+   "Marketing mix",
+   "easy",
+   "Coordinating promotional communication"
+  ],
+  "45": [
+   "Market segmentation",
+   "easy",
+   "Broad reach of mass marketing"
+  ],
+  "46": [
+   "Marketing planning",
+   "easy",
+   "Situation analysis within the marketing plan"
+  ],
+  "47": [
+   "Situation analysis",
+   "easy",
+   "External opportunities and threats"
+  ],
+  "48": [
+   "Sales forecasting",
+   "medium",
+   "Cost of quantitative forecasting"
+  ],
+  "49": [
+   "Information governance",
+   "easy",
+   "Privacy issues in information management"
+  ],
+  "50": [
+   "Source evaluation",
+   "easy",
+   "Author qualifications and credibility"
+  ],
+  "51": [
+   "Collaborative documents",
+   "medium",
+   "Editorial review for a consistent voice"
+  ],
+  "52": [
+   "Asset protection",
+   "medium",
+   "Securing merchandise available for demonstration"
+  ],
+  "53": [
+   "Information security",
+   "easy",
+   "Adversarial versus accidental threats"
+  ],
+  "54": [
+   "Business systems",
+   "easy",
+   "ERP for cross-functional integration"
+  ],
+  "55": [
+   "Project management",
+   "medium",
+   "Aligning project scope with deliverables"
+  ],
+  "56": [
+   "Creativity",
+   "easy",
+   "Uncensored brainstorming"
+  ],
+  "57": [
+   "Marketing careers",
+   "easy",
+   "Product and brand management roles"
+  ],
+  "58": [
+   "Marketing ethics",
+   "easy",
+   "Manipulative promotional claims"
+  ],
+  "59": [
+   "Workplace policies",
+   "easy",
+   "Clarifying handbook policies"
+  ],
+  "60": [
+   "Organizational goals",
+   "easy",
+   "Sharing objectives across organizational levels"
+  ],
+  "61": [
+   "Pricing decisions",
+   "easy",
+   "Criteria for an effective price"
+  ],
+  "62": [
+   "Pricing decisions",
+   "easy",
+   "Prices as a basis for budgeting"
+  ],
+  "63": [
+   "Research design",
+   "medium",
+   "Collecting descriptive customer opinions"
+  ],
+  "64": [
+   "Pricing strategies",
+   "medium",
+   "Loss leaders supported by complementary sales"
+  ],
+  "65": [
+   "Product strategy",
+   "easy",
+   "Product responsibilities in larger firms"
+  ],
+  "66": [
+   "Product mix",
+   "medium",
+   "Trading up to higher-priced offerings"
+  ],
+  "67": [
+   "Product standards",
+   "medium",
+   "Operational indicators of product quality"
+  ],
+  "68": [
+   "Warranties",
+   "easy",
+   "Promotional value of warranties"
+  ],
+  "69": [
+   "Brand management",
+   "medium",
+   "Insistence versus preference"
+  ],
+  "70": [
+   "Product life cycle",
+   "medium",
+   "Recognizing market saturation"
+  ],
+  "71": [
+   "Product technology",
+   "easy",
+   "Digital prototyping"
+  ],
+  "72": [
+   "Product ethics",
+   "medium",
+   "Environmental trade-offs in packaging"
+  ],
+  "73": [
+   "Product mix",
+   "medium",
+   "Pure bundling versus optional packages"
+  ],
+  "74": [
+   "Brand positioning",
+   "medium",
+   "Positioning by product class"
+  ],
+  "75": [
+   "Product development",
+   "medium",
+   "Product adaptations to dietary trends"
+  ],
+  "76": [
+   "Product development",
+   "easy",
+   "Divergent thinking in ideation"
+  ],
+  "77": [
+   "Brand management",
+   "easy",
+   "Recognizable marks and logos"
+  ],
+  "78": [
+   "Customer experience",
+   "easy",
+   "Customer reviews in branding"
+  ],
+  "79": [
+   "Customer experience",
+   "medium",
+   "Postpurchase brand touchpoints"
+  ],
+  "80": [
+   "Promotional mix",
+   "medium",
+   "Reminder promotion for established brands"
+  ],
+  "81": [
+   "Institutional promotion",
+   "easy",
+   "Promotion and corporate image"
+  ],
+  "82": [
+   "Promotional strategies",
+   "medium",
+   "Trade shows in push promotion",
+   "The rationale blurs intermediary promotion and direct-to-consumer promotion."
+  ],
+  "83": [
+   "Advertising media",
+   "easy",
+   "Pricing print advertisements by space"
+  ],
+  "84": [
+   "Advertising design",
+   "easy",
+   "Body copy within an advertisement"
+  ],
+  "85": [
+   "Advertising media",
+   "easy",
+   "Product placement as stealth promotion"
+  ],
+  "86": [
+   "Digital promotion",
+   "easy",
+   "Multiple items in carousel ads"
+  ],
+  "87": [
+   "Word of mouth",
+   "easy",
+   "Credibility of personal recommendations"
+  ],
+  "88": [
+   "Sales promotion",
+   "easy",
+   "Digital coupons"
+  ],
+  "89": [
+   "Public relations",
+   "easy",
+   "Press kits for journalists"
+  ],
+  "90": [
+   "Advertising design",
+   "easy",
+   "White space and readability"
+  ],
+  "91": [
+   "Public relations",
+   "medium",
+   "Community partnerships and social responsibility"
+  ],
+  "92": [
+   "Public relations",
+   "easy",
+   "Employee recognition in internal PR"
+  ],
+  "93": [
+   "Product knowledge",
+   "easy",
+   "Services as intangible products"
+  ],
+  "94": [
+   "Prospecting",
+   "medium",
+   "Purchasing authority when qualifying leads"
+  ],
+  "95": [
+   "Product knowledge",
+   "easy",
+   "Answering objections with product facts"
+  ],
+  "96": [
+   "Selling ethics",
+   "medium",
+   "Misrepresentation of features"
+  ],
+  "97": [
+   "Sales technology",
+   "medium",
+   "Prospecting through customer analytics"
+  ],
+  "98": [
+   "Features and benefits",
+   "medium",
+   "Distinguishing attributes from benefits"
+  ],
+  "99": [
+   "Consumer behavior",
+   "medium",
+   "Gain-seeking and loss-minimizing buying strategies"
+  ],
+  "100": [
+   "Sales process",
+   "easy",
+   "Nonverbal cues in active listening"
+  ]
+ },
+ "test-14": {
+  "1": [
+   "Business ownership",
+   "easy",
+   "Licensing intellectual property"
+  ],
+  "2": [
+   "Distribution strategy",
+   "medium",
+   "Intensive distribution for convenience products"
+  ],
+  "3": [
+   "Channel functions",
+   "easy",
+   "Intermediaries in consumer distribution"
+  ],
+  "4": [
+   "Channel technology",
+   "easy",
+   "Shipment visibility through order tracking"
+  ],
+  "5": [
+   "Channel ethics",
+   "medium",
+   "Coercive bargaining by a dominant retailer"
+  ],
+  "6": [
+   "Channel functions",
+   "easy",
+   "Product placement within the marketing mix"
+  ],
+  "7": [
+   "Channel relationships",
+   "medium",
+   "Horizontal retailer conflict"
+  ],
+  "8": [
+   "Channel partnerships",
+   "medium",
+   "Co-branded affinity partnerships"
+  ],
+  "9": [
+   "Questioning and listening",
+   "easy",
+   "Gathering information by listening"
+  ],
+  "10": [
+   "Presentations",
+   "easy",
+   "Distracting nonverbal gestures"
+  ],
+  "11": [
+   "Visual communication",
+   "medium",
+   "Comparing categories through bar charts"
+  ],
+  "12": [
+   "Customer experience",
+   "easy",
+   "Familiarity as brand awareness"
+  ],
+  "13": [
+   "Economic resources",
+   "easy",
+   "Technology embodied in capital goods"
+  ],
+  "14": [
+   "Business ethics",
+   "medium",
+   "Reputational risk of offshoring"
+  ],
+  "15": [
+   "Economic systems",
+   "medium",
+   "Quality trade-offs in market competition"
+  ],
+  "16": [
+   "Economic indicators",
+   "medium",
+   "Contractionary monetary policy"
+  ],
+  "17": [
+   "Pricing ethics",
+   "easy",
+   "Competitor coordination on prices"
+  ],
+  "18": [
+   "Decision making",
+   "easy",
+   "Making evidence-based judgments"
+  ],
+  "19": [
+   "Feedback",
+   "easy",
+   "Features of constructive criticism"
+  ],
+  "20": [
+   "Workplace relationships",
+   "easy",
+   "Diversity and innovation"
+  ],
+  "21": [
+   "Interpersonal communication",
+   "medium",
+   "Completeness in meeting invitations"
+  ],
+  "22": [
+   "Interpersonal communication",
+   "medium",
+   "Personal relevance in persuasive messages"
+  ],
+  "23": [
+   "Investments",
+   "easy",
+   "Professionally managed mutual funds"
+  ],
+  "24": [
+   "Accounting careers",
+   "easy",
+   "Public accounting for external clients"
+  ],
+  "25": [
+   "Financial statements",
+   "medium",
+   "Deriving assets from liabilities and equity"
+  ],
+  "26": [
+   "Financial ethics",
+   "medium",
+   "Escalation of minor ethical violations"
+  ],
+  "27": [
+   "Marketing data applications",
+   "easy",
+   "Estimates for travel budgets"
+  ],
+  "28": [
+   "Research sources",
+   "medium",
+   "Informal sources of marketing intelligence"
+  ],
+  "29": [
+   "Research ethics",
+   "easy",
+   "Fabrication of research data"
+  ],
+  "30": [
+   "Research technology",
+   "medium",
+   "Blogs as customer feedback channels"
+  ],
+  "31": [
+   "Research design",
+   "medium",
+   "Exploring causes of declining brand interest"
+  ],
+  "32": [
+   "Research sources",
+   "medium",
+   "Outsourcing research to preserve confidentiality"
+  ],
+  "33": [
+   "Research sources",
+   "medium",
+   "Existing internal records as secondary data"
+  ],
+  "34": [
+   "Research design",
+   "easy",
+   "Aligning design with the research objective"
+  ],
+  "35": [
+   "Sampling and error",
+   "easy",
+   "Components of a sampling plan"
+  ],
+  "36": [
+   "Research sources",
+   "easy",
+   "Primary and secondary data"
+  ],
+  "37": [
+   "Research design",
+   "medium",
+   "Methods for collecting numerical observations"
+  ],
+  "38": [
+   "Survey design",
+   "medium",
+   "Leading questions in service research"
+  ],
+  "39": [
+   "Data analysis",
+   "medium",
+   "Thematic coding of qualitative responses"
+  ],
+  "40": [
+   "Research design",
+   "medium",
+   "Basic research to improve understanding"
+  ],
+  "41": [
+   "Survey design",
+   "medium",
+   "Identifying double-barreled questions"
+  ],
+  "42": [
+   "Research planning",
+   "medium",
+   "Combining methods for decision value"
+  ],
+  "43": [
+   "Marketing fundamentals",
+   "easy",
+   "Scope of marketing activity"
+  ],
+  "44": [
+   "Marketing mix",
+   "medium",
+   "Supplier choice as a place decision"
+  ],
+  "45": [
+   "Market segmentation",
+   "medium",
+   "Resource requirements of segmentation"
+  ],
+  "46": [
+   "Marketing planning",
+   "medium",
+   "Time-bound objectives"
+  ],
+  "47": [
+   "Situation analysis",
+   "easy",
+   "Monitoring external conditions"
+  ],
+  "48": [
+   "Sales forecasting",
+   "easy",
+   "Judgment-based forecasts"
+  ],
+  "49": [
+   "Business technology",
+   "medium",
+   "Expert systems for diagnosis"
+  ],
+  "50": [
+   "Business records",
+   "easy",
+   "Historical promotion timing"
+  ],
+  "51": [
+   "Environmental scanning",
+   "medium",
+   "Demographic characteristics of customers"
+  ],
+  "52": [
+   "Inventory management",
+   "medium",
+   "Monitoring inventory condition"
+  ],
+  "53": [
+   "Project management",
+   "medium",
+   "Evaluating actual project spending"
+  ],
+  "54": [
+   "Purchasing",
+   "medium",
+   "Internal production versus supplier purchase"
+  ],
+  "55": [
+   "Expense control",
+   "medium",
+   "Cost base and markup"
+  ],
+  "56": [
+   "Marketing careers",
+   "easy",
+   "Social media in marketing communications"
+  ],
+  "57": [
+   "Marketing ethics",
+   "easy",
+   "Manipulative digital marketing"
+  ],
+  "58": [
+   "Workplace policies",
+   "easy",
+   "Procedures versus broad policies"
+  ],
+  "59": [
+   "Workplace policies",
+   "medium",
+   "Confidentiality in employee conduct"
+  ],
+  "60": [
+   "Marketing careers",
+   "easy",
+   "Public relations occupations"
+  ],
+  "61": [
+   "Pricing decisions",
+   "medium",
+   "Market research spending and price positioning",
+   "Product price alone does not establish the appropriate market research budget."
+  ],
+  "62": [
+   "Workplace relationships",
+   "easy",
+   "Business consequences of discrimination"
+  ],
+  "63": [
+   "Pricing technology",
+   "medium",
+   "Dynamic pricing in capacity-limited markets"
+  ],
+  "64": [
+   "Pricing ethics",
+   "medium",
+   "Agreements on a common price range"
+  ],
+  "65": [
+   "Product mix",
+   "easy",
+   "Discontinuation of weak offerings"
+  ],
+  "66": [
+   "Product life cycle",
+   "easy",
+   "Duration of the maturity stage"
+  ],
+  "67": [
+   "Product life cycle",
+   "medium",
+   "Technological substitution and decline"
+  ],
+  "68": [
+   "Product standards",
+   "easy",
+   "Purposes of packaging and labeling"
+  ],
+  "69": [
+   "Product development",
+   "medium",
+   "Substitute services and customer needs"
+  ],
+  "70": [
+   "Product standards",
+   "medium",
+   "Delivery time standards"
+  ],
+  "71": [
+   "Warranties",
+   "medium",
+   "Identifying an express warranty"
+  ],
+  "72": [
+   "Consumer protection",
+   "easy",
+   "Food safety agency responsibilities"
+  ],
+  "73": [
+   "Product mix",
+   "easy",
+   "Expansion to offer greater variety"
+  ],
+  "74": [
+   "Brand positioning",
+   "medium",
+   "Differentiation through delivery speed"
+  ],
+  "75": [
+   "Brand management",
+   "medium",
+   "Sharing promotion across a family brand"
+  ],
+  "76": [
+   "Brand management",
+   "medium",
+   "Matching brand voice to positioning"
+  ],
+  "77": [
+   "Brand management",
+   "easy",
+   "Visual elements of brand identity"
+  ],
+  "78": [
+   "Brand positioning",
+   "medium",
+   "Positioning through convenience"
+  ],
+  "79": [
+   "Customer experience",
+   "medium",
+   "Prepurchase touchpoints"
+  ],
+  "80": [
+   "Promotional mix",
+   "easy",
+   "Awareness as a promotional effect"
+  ],
+  "81": [
+   "Institutional promotion",
+   "medium",
+   "Specific product promotion versus image promotion"
+  ],
+  "82": [
+   "Promotional strategies",
+   "medium",
+   "Specialty products and consumer search effort"
+  ],
+  "83": [
+   "Advertising ethics",
+   "medium",
+   "Disclosure of gifted products"
+  ],
+  "84": [
+   "Advertising regulation",
+   "medium",
+   "Child privacy and parental consent"
+  ],
+  "85": [
+   "Advertising media",
+   "easy",
+   "Brand appearances in entertainment"
+  ],
+  "86": [
+   "Word of mouth",
+   "easy",
+   "Developing advocates for evangelist marketing"
+  ],
+  "87": [
+   "Direct marketing",
+   "medium",
+   "Individual delivery of promotional coupons"
+  ],
+  "88": [
+   "Promotional strategies",
+   "medium",
+   "Organic search as a pull tactic"
+  ],
+  "89": [
+   "Advertising design",
+   "easy",
+   "Purpose of a call to action"
+  ],
+  "90": [
+   "Advertising design",
+   "medium",
+   "Reducing visual clutter with white space"
+  ],
+  "91": [
+   "Public relations",
+   "medium",
+   "Securing local support through community relations"
+  ],
+  "92": [
+   "Product knowledge",
+   "easy",
+   "Tangible versus intangible offerings"
+  ],
+  "93": [
+   "Customer relationships",
+   "medium",
+   "Adapting service to individual needs"
+  ],
+  "94": [
+   "Sales process",
+   "easy",
+   "Postpurchase assurance and loyalty"
+  ],
+  "95": [
+   "Selling policies",
+   "easy",
+   "Organizational goals as policy inputs"
+  ],
+  "96": [
+   "Selling ethics",
+   "easy",
+   "Sales laws and buyer confidence"
+  ],
+  "97": [
+   "Product knowledge",
+   "easy",
+   "Knowledge of available styles and variants"
+  ],
+  "98": [
+   "Features and benefits",
+   "medium",
+   "Hidden benefits in a sales presentation"
+  ],
+  "99": [
+   "Sales process",
+   "medium",
+   "Needs identification and sales efficiency"
+  ],
+  "100": [
+   "Consumer behavior",
+   "medium",
+   "Comfort and convenience buying motives"
+  ]
+ }
+}

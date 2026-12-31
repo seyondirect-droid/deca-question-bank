@@ -1,0 +1,1541 @@
+[
+  {
+    "id": "o-fi-01",
+    "pi": "FI:062",
+    "difficulty": "medium",
+    "concept": "Effective annual growth",
+    "stem": "How much interest does the account earn in the second year alone?",
+    "scenario": "An account earns 5% annually, credited each December. Its opening balance is $800 and no deposits or withdrawals occur.",
+    "choices": [
+      "$82",
+      "$84",
+      "$42",
+      "$40"
+    ],
+    "answer": 2,
+    "why": [
+      "This combines the $40 earned in year one with the $42 earned in year two.",
+      "This doubles the second year's interest even though only one interest period is requested.",
+      "The second year begins with $840. Five percent of $840 is $42.",
+      "This uses only the original principal. The first year's interest also earns interest."
+    ],
+    "tags": [
+      "compound interest",
+      "interest on interest"
+    ]
+  },
+  {
+    "id": "o-fi-02",
+    "pi": "FI:066",
+    "difficulty": "medium",
+    "concept": "Budgeting for irregular expenses",
+    "stem": "How much monthly income remains for other uses if she saves evenly for the bill?",
+    "scenario": "A photographer receives $2,450 every month after taxes. Her monthly essentials are $1,730, and her annual software bill of $360 is due in twelve months.",
+    "choices": [
+      "$690",
+      "$720",
+      "$360",
+      "$750"
+    ],
+    "answer": 0,
+    "why": [
+      "Setting aside $360 ÷ 12 = $30 each month leaves $2,450 − $1,730 − $30 = $690.",
+      "This covers the monthly essentials but makes no allowance for software.",
+      "This subtracts the entire annual software bill from a single month's available income.",
+      "The $30 set-aside reduces available income. Adding it reverses the cash effect."
+    ],
+    "tags": [
+      "sinking fund",
+      "budget"
+    ]
+  },
+  {
+    "id": "o-fi-03",
+    "pi": "FI:081",
+    "difficulty": "easy",
+    "concept": "Insurance deductibles",
+    "stem": "How much of the loss will the insurer pay?",
+    "scenario": "A tailor's policy covers a $1,700 equipment loss, subject to a $400 deductible and no other limits.",
+    "choices": [
+      "$400",
+      "$1,700",
+      "$2,100",
+      "$1,300"
+    ],
+    "answer": 3,
+    "why": [
+      "This is the amount the tailor absorbs.",
+      "Payment of the full loss would ignore the deductible.",
+      "Adding the deductible would pay the tailor more than the covered loss.",
+      "The business bears the $400 deductible. The insurer covers the remaining $1,300."
+    ],
+    "tags": [
+      "deductible",
+      "insurance coverage"
+    ]
+  },
+  {
+    "id": "o-fi-04",
+    "pi": "FI:091",
+    "difficulty": "hard",
+    "concept": "Cash receipts versus recognized revenue",
+    "stem": "What cash balance should the studio report on June 30?",
+    "scenario": "A studio starts June with $24,000 in cash. It earns $45,000 in June sales, collecting $27,000 immediately. It also collects $8,000 on May invoices and pays $30,000 in cash expenses. These are its only June transactions.",
+    "choices": [
+      "$47,000",
+      "$29,000",
+      "$39,000",
+      "$21,000"
+    ],
+    "answer": 1,
+    "why": [
+      "This counts $18,000 of unpaid June sales as cash on hand.",
+      "Add the two June cash receipts to opening cash and subtract payments. $24,000 + $27,000 + $8,000 − $30,000 = $29,000.",
+      "This uses all June revenue as cash and misses collections from May.",
+      "This ignores the $8,000 received from earlier invoices."
+    ],
+    "tags": [
+      "accounts receivable",
+      "cash flow",
+      "accrual accounting"
+    ]
+  },
+  {
+    "id": "o-fi-05",
+    "pi": "FI:351",
+    "difficulty": "medium",
+    "concept": "Timing recognition of sales",
+    "stem": "What should the accountant do?",
+    "scenario": "A shop's policy recognizes revenue at delivery. On December 31 a supervisor asks an accountant to record January deliveries as December sales to reach a bonus target.",
+    "choices": [
+      "Record the entries now and reverse them in January.",
+      "Record only the amount needed for the bonus.",
+      "Move related expenses to January as an offset.",
+      "Keep the entries in January and document the request."
+    ],
+    "answer": 3,
+    "why": [
+      "A later reversal still leaves December's results overstated.",
+      "Reducing the adjustment does not make the recognition date accurate.",
+      "Deferring expenses would further inflate December income.",
+      "The delivery policy determines the accounting period. Documenting the request preserves an audit trail."
+    ],
+    "tags": [
+      "revenue recognition",
+      "accounting ethics"
+    ]
+  },
+  {
+    "id": "o-fi-06",
+    "pi": "FI:094",
+    "difficulty": "medium",
+    "concept": "Gross profit versus operating income",
+    "stem": "Which pair correctly gives gross profit followed by operating income?",
+    "scenario": "A kiosk reports $32,000 in sales, $11,000 in cost of goods sold, and $8,000 in operating expenses. It has no other income or expenses.",
+    "choices": [
+      "$24,000 and $13,000",
+      "$32,000 and $21,000",
+      "$21,000 and $13,000",
+      "$13,000 and $21,000"
+    ],
+    "answer": 2,
+    "why": [
+      "The first amount subtracts operating expenses instead of cost of goods sold.",
+      "Sales precede cost deductions. Neither amount reflects operating expenses.",
+      "Gross profit is sales less cost of goods sold. Subtracting operating expenses from $21,000 leaves $13,000.",
+      "These amounts are reversed. Operating expenses reduce income after gross profit."
+    ],
+    "tags": [
+      "gross profit",
+      "operating income"
+    ]
+  },
+  {
+    "id": "o-fi-07",
+    "pi": "FI:060",
+    "difficulty": "easy",
+    "concept": "Money as a unit of account",
+    "stem": "Which function of money makes this comparison possible?",
+    "scenario": "A shopper compares a bicycle listed at $360 with six months of bus passes totaling $300.",
+    "choices": [
+      "Unit of account",
+      "Medium of exchange",
+      "Store of value",
+      "Deferred payment standard"
+    ],
+    "answer": 0,
+    "why": [
+      "Dollar prices express two different alternatives in a common measure.",
+      "That function describes settling a purchase. The shopper is comparing alternatives before buying.",
+      "That function concerns carrying purchasing power into the future.",
+      "That function describes stating a future obligation in monetary terms."
+    ],
+    "tags": [
+      "unit of account",
+      "relative price"
+    ]
+  },
+  {
+    "id": "o-fi-08",
+    "pi": "FI:562",
+    "difficulty": "hard",
+    "concept": "Effects of debt repayment on net worth",
+    "stem": "What is her net worth immediately afterward?",
+    "scenario": "Maya has $12,000 in assets, including cash, and $5,000 in debt. She pays $600 of loan principal and a $40 interest charge from her cash.",
+    "choices": [
+      "$7,000",
+      "$6,960",
+      "$6,360",
+      "$7,560"
+    ],
+    "answer": 1,
+    "why": [
+      "Principal repayment alone leaves net worth unchanged. Interest reduces it by $40.",
+      "Assets fall $640 and debt falls $600. Net worth falls only by the $40 interest charge from $7,000 to $6,960.",
+      "This reduces assets for the payment but fails to reduce the principal owed.",
+      "This counts the reduction in debt without deducting the cash used for principal."
+    ],
+    "tags": [
+      "net worth",
+      "liabilities",
+      "assets"
+    ]
+  },
+  {
+    "id": "o-fi-09",
+    "pi": "FI:352",
+    "difficulty": "medium",
+    "concept": "Automated accounting exceptions",
+    "stem": "Which control best preserves the accuracy of the payable balances?",
+    "scenario": "Accounting software imports a $725 bank payment. The ledger has two open invoices for $725 from the same supplier, and the bank feed provides no invoice reference.",
+    "choices": [
+      "Apply it to both invoices and wait for the monthly statement.",
+      "Delete the payment because its destination is uncertain.",
+      "Route the payment for review against remittance details.",
+      "Apply it to the newest invoice by default."
+    ],
+    "answer": 2,
+    "why": [
+      "One payment cannot settle both liabilities in full.",
+      "The payment occurred and needs to be reconciled even while its allocation is investigated.",
+      "The amount alone cannot identify the invoice. Remittance advice can establish the correct match.",
+      "The newest invoice need not be the one the payment settles."
+    ],
+    "tags": [
+      "bank reconciliation",
+      "exception reporting"
+    ]
+  },
+  {
+    "id": "o-hr-01",
+    "pi": "HR:360",
+    "difficulty": "easy",
+    "concept": "Onboarding responsibility",
+    "stem": "Which action would most directly close this gap?",
+    "scenario": "A new associate knows the store's return policy but cannot locate the team schedule or identify the supervisor on duty.",
+    "choices": [
+      "Ask the associate to draft a staffing budget.",
+      "Walk through the shift resources with an assigned coworker.",
+      "Repeat the return-policy quiz.",
+      "Wait for the first performance appraisal."
+    ],
+    "answer": 1,
+    "why": [
+      "Budget planning does not teach how to locate a schedule or supervisor.",
+      "A guided orientation connects the employee to the people and resources needed for daily work.",
+      "The quiz covers a policy the associate already understands.",
+      "An appraisal occurs too late to support the associate's immediate work."
+    ],
+    "tags": [
+      "orientation",
+      "mentoring"
+    ]
+  },
+  {
+    "id": "o-hr-02",
+    "pi": "HR:411",
+    "difficulty": "medium",
+    "concept": "Conflicts in employee investigations",
+    "stem": "What should the investigator do first?",
+    "scenario": "An employee reports that a supervisor allocated overtime unfairly. The HR investigator assigned to the matter is the supervisor's business partner outside work.",
+    "choices": [
+      "Disclose the relationship and request an independent investigator.",
+      "Interview only employees who received overtime.",
+      "Dismiss the complaint because no pay error was alleged.",
+      "Publish the complaint so employees can vote on its merits."
+    ],
+    "answer": 0,
+    "why": [
+      "Disclosure and reassignment protect impartial fact-finding.",
+      "That sample excludes people who may have experienced the alleged disadvantage.",
+      "Allocation fairness can warrant review even when payroll calculations are correct.",
+      "A vote neither establishes facts nor protects the people involved."
+    ],
+    "tags": [
+      "conflict of interest",
+      "impartiality"
+    ]
+  },
+  {
+    "id": "o-hr-03",
+    "pi": "HR:410",
+    "difficulty": "medium",
+    "concept": "Job-related selection criteria",
+    "stem": "Which selection method gives the most direct evidence of readiness for those tasks?",
+    "scenario": "A fulfillment clerk must accurately match product codes and pack orders under a time limit.",
+    "choices": [
+      "Rank applicants by the number of past employers.",
+      "Compare each applicant's favorite brands with those stocked.",
+      "Rate applicants by how polished their cover-letter designs look.",
+      "Use the same representative packing exercise and scoring rubric for each applicant."
+    ],
+    "answer": 3,
+    "why": [
+      "Employer count does not demonstrate packing accuracy or speed.",
+      "Brand preference has little connection to fulfillment performance.",
+      "Design skills are incidental to the stated duties.",
+      "A standardized job sample measures accuracy and pace on the actual type of work."
+    ],
+    "tags": [
+      "selection criteria",
+      "job analysis"
+    ]
+  },
+  {
+    "id": "o-hr-04",
+    "pi": "HR:360",
+    "difficulty": "hard",
+    "concept": "Evaluating onboarding outcomes",
+    "stem": "Which next step provides the strongest evidence?",
+    "scenario": "A retailer introduced a new onboarding course while also shortening shifts at the two pilot stores. New-hire error rates fell. Management wants to know whether the course caused the decrease.",
+    "choices": [
+      "Attribute the full reduction to the course because it came first.",
+      "Compare pilot new hires with veteran supervisors.",
+      "Compare total errors without recording hours worked.",
+      "Compare concurrent new-hire groups with the same shifts and tasks, randomly assigning course access where feasible."
+    ],
+    "answer": 3,
+    "why": [
+      "The shift change happened at the same time and could explain part of the decline.",
+      "Experience and responsibilities would differ substantially.",
+      "Fewer hours alone can reduce total errors without improving performance.",
+      "Comparable work conditions and allocation isolate the course from shift effects and other differences."
+    ],
+    "tags": [
+      "onboarding",
+      "confounding",
+      "cohort"
+    ]
+  },
+  {
+    "id": "o-hr-05",
+    "pi": "HR:411",
+    "difficulty": "easy",
+    "concept": "Need-to-know confidentiality",
+    "stem": "What information should HR provide for scheduling?",
+    "scenario": "A department manager preparing next week's schedule requests a worker's medical diagnosis. HR has already verified the worker's approved schedule restriction.",
+    "choices": [
+      "The approved restriction and relevant dates.",
+      "The worker's complete medical file.",
+      "A summary of every worker's medical history.",
+      "An estimate of what condition caused the restriction."
+    ],
+    "answer": 0,
+    "why": [
+      "The manager needs the scheduling constraint to assign hours. The diagnosis is unnecessary for that task.",
+      "The full file exposes information unrelated to scheduling.",
+      "Other workers' information has no bearing on the assignment.",
+      "Speculation is neither verified nor necessary to implement the schedule."
+    ],
+    "tags": [
+      "personnel records",
+      "confidentiality"
+    ]
+  },
+  {
+    "id": "o-hr-06",
+    "pi": "HR:410",
+    "difficulty": "hard",
+    "concept": "Selecting a recruiting source",
+    "stem": "Which conclusion follows if the metric is recruiting cost per six-month retained hire?",
+    "scenario": "A small manufacturer compares recruitment sources for the same job. Referrals cost $2,400 and produced eight hires, six still employed after six months. A job board cost $3,600 and produced twelve hires, eight still employed after six months.",
+    "choices": [
+      "Referrals cost $1,200 per retained hire because two hires left.",
+      "Referrals cost $400 per retained hire, below the board's $450.",
+      "Both sources cost $300 per retained hire.",
+      "The board costs less because it retained two more people."
+    ],
+    "answer": 1,
+    "why": [
+      "Dividing spending by departures measures a different quantity.",
+      "Divide recruiting spend by hires retained at six months. $2,400 ÷ 6 = $400 and $3,600 ÷ 8 = $450.",
+      "Those figures divide by initial hires, ignoring retention.",
+      "A larger retained count need not imply a smaller cost per retained hire."
+    ],
+    "tags": [
+      "recruitment yield",
+      "retention",
+      "cost per hire"
+    ]
+  },
+  {
+    "id": "o-hr-07",
+    "pi": "HR:360",
+    "difficulty": "medium",
+    "concept": "Demonstrating readiness after orientation",
+    "stem": "What should the trainer do next?",
+    "scenario": "A new cashier watches a trainer demonstrate the refund workflow. The trainer needs evidence that the cashier can follow it without assistance.",
+    "choices": [
+      "Count how many training slides the cashier viewed.",
+      "Provide the same presentation to a second shift.",
+      "Observe the cashier complete a sample refund using the checklist.",
+      "Ask whether the presentation was interesting."
+    ],
+    "answer": 2,
+    "why": [
+      "Exposure to material does not demonstrate independent execution.",
+      "Training other staff provides no new evidence about this cashier.",
+      "A supervised demonstration reveals whether the cashier can execute each step.",
+      "Enjoyment does not measure task performance."
+    ],
+    "tags": [
+      "onboarding",
+      "teach-back"
+    ]
+  },
+  {
+    "id": "o-hr-08",
+    "pi": "HR:411",
+    "difficulty": "hard",
+    "concept": "Comparable performance decisions",
+    "stem": "Which review best follows the stated standard?",
+    "scenario": "Two agents missed the same call quota. One worked a full month, while the other's approved training assignment removed half the available calling time. Standards specify a target per scheduled calling hour.",
+    "choices": [
+      "Give the trainee the higher rating without reviewing any calls.",
+      "Exclude all months containing training from every review.",
+      "Calculate each agent's calls per scheduled calling hour and document the comparison.",
+      "Give both agents the same rating because their monthly totals match."
+    ],
+    "answer": 2,
+    "why": [
+      "Training participation alone does not establish productivity against the standard.",
+      "Available calling hours can still provide relevant, comparable evidence.",
+      "This applies the same stated denominator to both employees and accounts for assigned duties.",
+      "Monthly totals ignore the different number of hours available for calls."
+    ],
+    "tags": [
+      "procedural fairness",
+      "performance evaluation"
+    ]
+  },
+  {
+    "id": "o-hr-09",
+    "pi": "HR:410",
+    "difficulty": "easy",
+    "concept": "HR responsibility for staffing",
+    "stem": "Which responsibility belongs most directly to human resources?",
+    "scenario": "A growing warehouse will add an evening shift in eight weeks.",
+    "choices": [
+      "Identify staffing needs and organize recruitment for the shift.",
+      "Choose the conveyor's motor specification.",
+      "Set the selling price of each warehouse product.",
+      "Redesign the carton used to ship fragile goods."
+    ],
+    "answer": 0,
+    "why": [
+      "Human resources helps obtain the people needed to perform the work.",
+      "Equipment specifications are an engineering or operations responsibility.",
+      "Pricing belongs to the business's pricing decision-makers.",
+      "Packaging design addresses the physical product and distribution process."
+    ],
+    "tags": [
+      "workforce planning",
+      "staffing"
+    ]
+  },
+  {
+    "id": "o-nf-01",
+    "pi": "NF:079",
+    "difficulty": "medium",
+    "concept": "Fit of secondary information",
+    "stem": "Which comparison matters most for this decision?",
+    "scenario": "A store is deciding when to staff its downtown counter. It has a national annual retail-sales survey and a recent local hourly pedestrian count taken at its entrance.",
+    "choices": [
+      "Which document has more pages.",
+      "Whether the report was released by the larger organization.",
+      "Which source uses more decimal places.",
+      "Whether the source covers the location and time intervals being staffed."
+    ],
+    "answer": 3,
+    "why": [
+      "Length does not establish geographic or time-of-day relevance.",
+      "An authoritative national report may still be too broad for shift scheduling.",
+      "Precision in reporting cannot repair a mismatch in coverage.",
+      "The decision concerns hourly local demand. A source matching that scope is more actionable, although conversion should also be checked."
+    ],
+    "tags": [
+      "source evaluation",
+      "coverage"
+    ]
+  },
+  {
+    "id": "o-nf-02",
+    "pi": "NF:009",
+    "difficulty": "easy",
+    "concept": "Unique database identifiers",
+    "stem": "Which field should link each new service record to its customer?",
+    "scenario": "Two customers at a repair shop share a name and a street address. The shop needs to keep their service histories distinct.",
+    "choices": [
+      "Most recent service date",
+      "A unique, stable customer ID",
+      "Last name",
+      "Street address"
+    ],
+    "answer": 1,
+    "why": [
+      "Several customers may receive service on the same day.",
+      "A stable identifier distinguishes records even when personal details coincide or change.",
+      "Different customers can share a last name.",
+      "Household members can share an address and customers can move."
+    ],
+    "tags": [
+      "primary key",
+      "customer records"
+    ]
+  },
+  {
+    "id": "o-nf-03",
+    "pi": "NF:015",
+    "difficulty": "medium",
+    "concept": "External forces in environmental scans",
+    "stem": "Which item belongs in the external portion of a situation scan?",
+    "scenario": "A neighborhood store tracks a proposed bus route, its own checkout errors, its cash balance, and staff vacation requests.",
+    "choices": [
+      "Checkout errors",
+      "Cash balance",
+      "Vacation requests",
+      "The proposed bus route"
+    ],
+    "answer": 3,
+    "why": [
+      "These describe the performance of an internal operating process.",
+      "This is the firm's internal financial position.",
+      "These are internal staffing records.",
+      "Transportation changes arise outside the business and may alter customer access."
+    ],
+    "tags": [
+      "environmental scanning",
+      "external factors"
+    ]
+  },
+  {
+    "id": "o-nf-04",
+    "pi": "NF:111",
+    "difficulty": "medium",
+    "concept": "Minimum disclosure in reporting",
+    "stem": "Which report best meets the board's need while limiting disclosure?",
+    "scenario": "A board wants to see whether late deliveries cluster by neighborhood. An analyst has customers' names, addresses, phone numbers, and delivery outcomes.",
+    "choices": [
+      "Publish customer telephone numbers with late-delivery percentages.",
+      "Remove all geography and report only names of delayed customers.",
+      "Aggregate late-delivery rates by sufficiently large neighborhood groups.",
+      "Email the complete customer file and ask directors to ignore names."
+    ],
+    "answer": 2,
+    "why": [
+      "Phone numbers identify people without improving the neighborhood comparison.",
+      "This discloses identities while removing the location dimension needed.",
+      "Grouped outcomes answer the geographic question while reducing exposure of individual details.",
+      "Distributing the file exposes fields the decision does not require."
+    ],
+    "tags": [
+      "data minimization",
+      "access control"
+    ]
+  },
+  {
+    "id": "o-nf-05",
+    "pi": "NF:093",
+    "difficulty": "hard",
+    "concept": "Weighted rates across groups",
+    "stem": "What share of all tickets closed on time?",
+    "scenario": "A service desk closed 90 of 100 standard tickets on time and 9 of 20 priority tickets on time.",
+    "choices": [
+      "82.5%",
+      "67.5%",
+      "90%",
+      "45%"
+    ],
+    "answer": 0,
+    "why": [
+      "Combine successes and denominators. (90 + 9) ÷ (100 + 20) = 99/120 = 82.5%.",
+      "This averages the two rates equally despite the groups having different numbers of tickets.",
+      "This uses the standard-ticket rate for both groups.",
+      "This reports the priority-ticket rate alone."
+    ],
+    "tags": [
+      "weighted average",
+      "denominator"
+    ]
+  },
+  {
+    "id": "o-nf-06",
+    "pi": "NF:014",
+    "difficulty": "easy",
+    "concept": "Linking records to operational questions",
+    "stem": "Which record is most directly relevant?",
+    "scenario": "A manager wants to know which sizes of a boot were unavailable last Saturday.",
+    "choices": [
+      "The current list price of each boot",
+      "Time-stamped inventory balances by size",
+      "The store's annual payroll total",
+      "A supplier's national advertising schedule"
+    ],
+    "answer": 1,
+    "why": [
+      "Prices alone cannot show whether stock was available on a past date.",
+      "These records show whether a specific size reached zero during that day.",
+      "Payroll totals describe labor expenses rather than stock availability.",
+      "Ad placement does not establish local stock levels."
+    ],
+    "tags": [
+      "internal records",
+      "inventory"
+    ]
+  },
+  {
+    "id": "o-nf-07",
+    "pi": "NF:011",
+    "difficulty": "medium",
+    "concept": "Version control in collaboration",
+    "stem": "Which change best addresses the problem?",
+    "scenario": "Four coordinators are revising one supplier handbook. Conflicting edits keep appearing because each person emails a separate attachment.",
+    "choices": [
+      "Ask each editor to keep changes private until publication.",
+      "Convert the current draft to a noneditable image.",
+      "Use one shared document with named editors and a revision history.",
+      "Give every attachment the same filename."
+    ],
+    "answer": 2,
+    "why": [
+      "Delayed reconciliation increases the risk of conflicting revisions.",
+      "This prevents routine collaboration instead of coordinating it.",
+      "A common working copy and change history resolve competing versions and support accountability.",
+      "Identical names make separate copies harder to distinguish."
+    ],
+    "tags": [
+      "collaborative editing",
+      "version history"
+    ]
+  },
+  {
+    "id": "o-nf-08",
+    "pi": "NF:216",
+    "difficulty": "hard",
+    "concept": "Interpreting data before recommending action",
+    "stem": "Which recommendation best follows from the evidence?",
+    "scenario": "A retailer's app users spend $76 per visit on average. Other shoppers spend $48. App enrollment is voluntary, and the highest-spending customers received the first invitations.",
+    "choices": [
+      "Report that every app user spent $28 more after enrolling.",
+      "Test invitations with comparable customer groups before attributing extra spending to the app.",
+      "Multiply $28 by every customer to forecast guaranteed incremental revenue.",
+      "Remove the app because high spenders would shop anyway."
+    ],
+    "answer": 1,
+    "why": [
+      "The figures compare group means, not individual spending before and after enrollment.",
+      "The selected early users may already have spent more. Comparable groups help distinguish adoption effects from preexisting behavior.",
+      "The difference between groups is not an established causal lift.",
+      "The data also do not prove the app has no effect."
+    ],
+    "tags": [
+      "selection bias",
+      "recommendation"
+    ]
+  },
+  {
+    "id": "o-mp-01",
+    "pi": "MP:001",
+    "difficulty": "easy",
+    "concept": "Marketing strategies versus objectives",
+    "stem": "Which proposal is a strategy for reaching that objective?",
+    "scenario": "A small orchestra sets an objective to increase student ticket sales by 15%.",
+    "choices": [
+      "Partner with campus clubs to offer student group bookings.",
+      "Record ticket sales every Monday.",
+      "Raise the student sales objective to 20%.",
+      "Report last season's ticket revenue."
+    ],
+    "answer": 0,
+    "why": [
+      "This describes an approach to reaching the target audience and achieving the sales objective.",
+      "Measurement tracks progress but does not itself attract student buyers.",
+      "Changing the target does not identify how to reach it.",
+      "Historical reporting describes past performance."
+    ],
+    "tags": [
+      "strategy",
+      "objective"
+    ]
+  },
+  {
+    "id": "o-mp-02",
+    "pi": "MP:003",
+    "difficulty": "medium",
+    "concept": "Behavioral segmentation",
+    "stem": "Which segmentation basis is the service using?",
+    "scenario": "A meal service groups buyers into occasional holiday hosts, weekly household subscribers, and one-time gift purchasers.",
+    "choices": [
+      "Geographic location",
+      "Income level",
+      "Household age profile",
+      "Buying occasions and usage behavior"
+    ],
+    "answer": 3,
+    "why": [
+      "The group definitions contain no location boundaries.",
+      "Spending capacity is not specified by these categories.",
+      "A person of any age could fall into any of the buying groups.",
+      "The groups describe when and how customers use the service."
+    ],
+    "tags": [
+      "behavioral segmentation",
+      "usage rate"
+    ]
+  },
+  {
+    "id": "o-mp-03",
+    "pi": "MP:008",
+    "difficulty": "medium",
+    "concept": "Internal weaknesses versus external threats",
+    "stem": "Which finding is an internal weakness?",
+    "scenario": "A rental shop has only one mechanic. A new competitor is opening, bicycle tourism is rising, and a local grant for repair training has been announced.",
+    "choices": [
+      "The new competing shop",
+      "Growing bicycle tourism",
+      "Availability of the training grant",
+      "Dependence on one mechanic"
+    ],
+    "answer": 3,
+    "why": [
+      "A rival's entry is an external threat.",
+      "A favorable external demand trend is an opportunity.",
+      "Outside funding provides an opportunity the shop could pursue.",
+      "The shop's own staffing arrangement creates a vulnerability within the business."
+    ],
+    "tags": [
+      "SWOT",
+      "situation analysis"
+    ]
+  },
+  {
+    "id": "o-mp-04",
+    "pi": "MP:013",
+    "difficulty": "hard",
+    "concept": "Forecasting units with seasonality",
+    "stem": "What October forecast uses both pieces of information correctly?",
+    "scenario": "A stable product averages 800 units per month over a year. October normally sells 1.25 times an average month. A signed agreement adds 90 units specifically in October, beyond the normal seasonal forecast.",
+    "choices": [
+      "1,090 units",
+      "1,112.5 units",
+      "890 units",
+      "1,000 units"
+    ],
+    "answer": 0,
+    "why": [
+      "Apply the seasonal index to baseline demand, then add the fixed agreement. 800 × 1.25 + 90 = 1,090.",
+      "This applies seasonality to the contracted 90 units even though they are stated as a fixed October increment.",
+      "This adds the agreement but omits the usual seasonal increase.",
+      "This captures seasonal demand but omits the additional contracted units."
+    ],
+    "tags": [
+      "seasonality",
+      "sales forecast"
+    ]
+  },
+  {
+    "id": "o-mp-05",
+    "pi": "MP:007",
+    "difficulty": "medium",
+    "concept": "Marketing plan controls",
+    "stem": "What addition would most improve the plan's control section?",
+    "scenario": "A coffee cart's plan names target office buildings, launch dates, and a sampling budget. Eight weeks later, the owner cannot decide whether to continue sampling.",
+    "choices": [
+      "An expanded history of the business",
+      "A target conversion rate, measurement interval, and review owner",
+      "A longer description of the cart's logo",
+      "A list of additional drink flavors"
+    ],
+    "answer": 1,
+    "why": [
+      "Historical context cannot substitute for evaluation criteria.",
+      "These define success, when to check it, and who makes the decision.",
+      "Visual detail does not establish whether sampling worked.",
+      "New products do not measure the current campaign's outcome."
+    ],
+    "tags": [
+      "marketing plan",
+      "corrective action"
+    ]
+  },
+  {
+    "id": "o-mp-06",
+    "pi": "MP:003",
+    "difficulty": "hard",
+    "concept": "Prioritizing target segments under constraints",
+    "stem": "Which choice maximizes expected contribution?",
+    "scenario": "A brand can target one segment. Segment A has 2,000 reachable buyers, 10% expected adoption, and $30 unit contribution. Segment B has 800 reachable buyers, 25% adoption, and $38 contribution. Each adopter buys once; campaign costs are equal.",
+    "choices": [
+      "Either segment, because each produces 200 sales.",
+      "Segment B, by $8 per campaign.",
+      "Segment B, by $1,600",
+      "Segment A, because its reachable population is larger."
+    ],
+    "answer": 2,
+    "why": [
+      "Equal projected units do not imply equal contribution.",
+      "Eight dollars is the difference per adopter. Across 200 adopters the difference is $1,600.",
+      "Both segments yield 200 adopters. Expected contribution is $7,600 for B and $6,000 for A.",
+      "Reach must be multiplied by adoption and contribution per sale."
+    ],
+    "tags": [
+      "segment attractiveness",
+      "contribution"
+    ]
+  },
+  {
+    "id": "o-mp-07",
+    "pi": "MP:013",
+    "difficulty": "medium",
+    "concept": "Updating forecasts for one-time orders",
+    "stem": "What is the next month's baseline forecast?",
+    "scenario": "A supplier sold 420 chairs last month, including a one-time order of 120 for a festival. Recurring demand is expected to grow 10%, and the festival will not recur.",
+    "choices": [
+      "300 chairs",
+      "342 chairs",
+      "330 chairs",
+      "462 chairs"
+    ],
+    "answer": 2,
+    "why": [
+      "This removes the special order but omits expected growth.",
+      "This increases all 420 sales by 10% before subtracting the special order, incorrectly retaining growth on it.",
+      "Remove the one-time order before applying growth. (420 − 120) × 1.10 = 330.",
+      "This assumes the festival volume recurs and grows with normal sales."
+    ],
+    "tags": [
+      "baseline demand",
+      "one-time sales"
+    ]
+  },
+  {
+    "id": "o-mp-08",
+    "pi": "MP:006",
+    "difficulty": "easy",
+    "concept": "Setting a measurable marketing objective",
+    "stem": "Which objective would let a shop evaluate its loyalty-card campaign at the end of the quarter?",
+    "scenario": "",
+    "choices": [
+      "Increase repeat purchases by members from 300 to 360 per quarter.",
+      "Become the most memorable shop in town.",
+      "Treat loyal customers well.",
+      "Think about more ways to reward members."
+    ],
+    "answer": 0,
+    "why": [
+      "A baseline, target, defined group, and deadline make progress measurable.",
+      "Without a defined measure and deadline, results cannot be assessed consistently.",
+      "This expresses a value but gives no target outcome.",
+      "This calls for exploration rather than a measurable campaign result."
+    ],
+    "tags": [
+      "marketing planning",
+      "measurable objective"
+    ]
+  },
+  {
+    "id": "o-mp-09",
+    "pi": "MP:008",
+    "difficulty": "hard",
+    "concept": "Comparing market opportunity with capacity",
+    "stem": "Which planning conclusion follows from both findings?",
+    "scenario": "A small bakery's situation analysis finds demand for 600 more weekend boxes per month. Its current oven schedule can accommodate only 200 additional boxes. A second oven requires financing that has not been arranged.",
+    "choices": [
+      "Promise all 600 extra boxes because unmet demand is documented.",
+      "Discard the opportunity because it exceeds current capacity.",
+      "Record the second oven as a current strength.",
+      "Set the initial offer within spare capacity while evaluating how to expand."
+    ],
+    "answer": 3,
+    "why": [
+      "Customer interest does not create oven capacity.",
+      "The business can serve part of the demand and examine expansion options.",
+      "Unfinanced equipment is not an existing resource.",
+      "Demand presents an opportunity, but the production constraint limits what the current plan can deliver."
+    ],
+    "tags": [
+      "capacity",
+      "SWOT",
+      "operational constraint"
+    ]
+  },
+  {
+    "id": "o-mk-01",
+    "pi": "MK:002",
+    "difficulty": "easy",
+    "concept": "Marketing-information management",
+    "stem": "Which marketing function does the recording and summarizing represent?",
+    "scenario": "A bookstore records which requested titles customers cannot find, then summarizes the requests for its buyer.",
+    "choices": [
+      "Channel management",
+      "Marketing-information management",
+      "Pricing",
+      "Selling"
+    ],
+    "answer": 1,
+    "why": [
+      "The store has not changed how books reach customers.",
+      "The store is collecting and interpreting customer demand information.",
+      "No selling price is being set or changed.",
+      "The activity produces information rather than closing an individual transaction."
+    ],
+    "tags": [
+      "marketing functions",
+      "market information"
+    ]
+  },
+  {
+    "id": "o-mk-02",
+    "pi": "MK:014",
+    "difficulty": "medium",
+    "concept": "Organizational buying criteria",
+    "stem": "What does this behavior suggest?",
+    "scenario": "A print shop compares two leased copiers. Its purchasing team asks for toner costs, downtime records, and service response times alongside monthly rent.",
+    "choices": [
+      "The team is considering only the initial monthly payment.",
+      "The team has already chosen the newest machine.",
+      "The decision is based entirely on impulse.",
+      "The team evaluates operating cost and reliability over the lease term."
+    ],
+    "answer": 3,
+    "why": [
+      "Its requests explicitly extend beyond rent.",
+      "The information sought compares performance and costs rather than age alone.",
+      "The structured comparison indicates deliberation.",
+      "Consumables and downtime affect the business's cost and ability to serve clients."
+    ],
+    "tags": [
+      "total cost of ownership",
+      "business buying"
+    ]
+  },
+  {
+    "id": "o-mk-03",
+    "pi": "MK:019",
+    "difficulty": "hard",
+    "concept": "Conversion effects versus profit effects",
+    "stem": "Which statement correctly connects the offer-period results?",
+    "scenario": "An online merchant previously had 1,000 visits, 100 orders, and $10 contribution per order after variable costs. After a free-gift offer, the same number of visits produced 120 orders at $8 contribution each, including the cost of the gifts.",
+    "choices": [
+      "Total contribution increased by $200 because orders rose by 20.",
+      "The business broke even because traffic was unchanged.",
+      "Conversion increased, while total contribution fell by $40.",
+      "Conversion fell because contribution per order declined."
+    ],
+    "answer": 2,
+    "why": [
+      "The new orders and existing orders now each contribute $8, not $10.",
+      "Equal traffic does not imply equal contribution or zero profit.",
+      "Conversion rose from 10% to 12%. Contribution fell from $1,000 to $960.",
+      "Conversion depends on orders divided by visits, not margin per order."
+    ],
+    "tags": [
+      "conversion rate",
+      "contribution",
+      "customer behavior"
+    ]
+  },
+  {
+    "id": "o-mk-04",
+    "pi": "MK:001",
+    "difficulty": "medium",
+    "concept": "Customer value across markets",
+    "stem": "Which action best applies a customer-oriented marketing approach?",
+    "scenario": "A lamp maker discovers that customers in its new market often move between rented rooms and cannot permanently mount fixtures.",
+    "choices": [
+      "Test a portable, freestanding design with these customers.",
+      "Keep the fixture unchanged and explain that permanent mounting is better.",
+      "Increase output before investigating local demand.",
+      "Judge success only by units shipped to distributors."
+    ],
+    "answer": 0,
+    "why": [
+      "Adapting the offering to observed needs can create value in the new market.",
+      "Insisting on the original design ignores the customers' housing constraint.",
+      "Output alone does not establish that the product solves the customer's problem.",
+      "Shipments do not reveal whether end users value or buy the product."
+    ],
+    "tags": [
+      "market orientation",
+      "customer value"
+    ]
+  },
+  {
+    "id": "o-mk-05",
+    "pi": "MK:014",
+    "difficulty": "easy",
+    "concept": "Social influences on purchase",
+    "stem": "Which influence is most directly illustrated?",
+    "scenario": "A teen chooses a musical instrument after seeing several members of her jazz club play it.",
+    "choices": [
+      "A seasonal weather effect",
+      "A reference group",
+      "A change in disposable income",
+      "A legal buying requirement"
+    ],
+    "answer": 1,
+    "why": [
+      "Weather is unrelated to the decision described.",
+      "The club members provide a social point of comparison for the choice.",
+      "The example gives no indication that the teen's income changed.",
+      "There is no rule requiring the instrument."
+    ],
+    "tags": [
+      "reference group",
+      "consumer behavior"
+    ]
+  },
+  {
+    "id": "o-mk-06",
+    "pi": "MK:002",
+    "difficulty": "medium",
+    "concept": "Coordinating product and channel decisions",
+    "stem": "Which marketing function owns this next decision?",
+    "scenario": "A ceramics studio has redesigned its mugs to resist shipping damage. It now must choose between selling through independent gift shops and shipping orders directly to customers.",
+    "choices": [
+      "Promotion",
+      "Pricing",
+      "Channel management",
+      "Product management"
+    ],
+    "answer": 2,
+    "why": [
+      "The question does not ask which communication message or medium to use.",
+      "Choosing a retail price is different from choosing direct or intermediary distribution.",
+      "The alternatives are routes through which the product reaches its buyer.",
+      "The redesign was a product decision, but the current choice concerns the route to market."
+    ],
+    "tags": [
+      "channel management",
+      "product management"
+    ]
+  },
+  {
+    "id": "o-mk-07",
+    "pi": "MK:019",
+    "difficulty": "medium",
+    "concept": "Market share from units sold",
+    "stem": "How did its unit market share change?",
+    "scenario": "A refill brand grows from 4,000 to 4,400 bottles sold. Over the same period its category grows from 20,000 to 25,000 bottles.",
+    "choices": [
+      "It stayed at 20% because brand sales increased.",
+      "It fell from 20% to 17.6%.",
+      "It rose by 10 percentage points.",
+      "It rose from 20% to 22%."
+    ],
+    "answer": 1,
+    "why": [
+      "Category sales grew faster than the brand, so share declined.",
+      "Share compares the brand with its category in the same period. 4,000/20,000 = 20% and 4,400/25,000 = 17.6%.",
+      "Ten percent is the growth rate of the brand's unit sales, not a change in market share.",
+      "The 22% calculation holds the category at its old size."
+    ],
+    "tags": [
+      "market share",
+      "market growth"
+    ]
+  },
+  {
+    "id": "o-mk-08",
+    "pi": "MK:014",
+    "difficulty": "hard",
+    "concept": "Roles in a business purchase",
+    "stem": "Who is primarily the technical influencer in this decision?",
+    "scenario": "A hospital software committee includes nurses who will use the system, a security specialist who specifies required controls, and a purchasing officer who negotiates the contract. The finance director alone authorizes payment.",
+    "choices": [
+      "The security specialist",
+      "The purchasing officer",
+      "The finance director",
+      "The nurses"
+    ],
+    "answer": 0,
+    "why": [
+      "Specifying the technical criteria shapes which systems qualify without granting purchasing authority.",
+      "Negotiating terms is the buyer's role rather than setting technical requirements here.",
+      "The director approves the expenditure but is not described as setting technical controls.",
+      "Nurses are identified as users. Nothing in the scenario assigns them the security specification."
+    ],
+    "tags": [
+      "buying center",
+      "user",
+      "buyer",
+      "influencer"
+    ]
+  },
+  {
+    "id": "o-im-01",
+    "pi": "IM:284",
+    "difficulty": "medium",
+    "concept": "Causal research design",
+    "stem": "Which study best tests that causal question?",
+    "scenario": "An online shop wants to determine whether clearer sizing instructions reduce returns, with price and product unchanged.",
+    "choices": [
+      "Interview shoppers who returned products and ask if they liked the old instructions.",
+      "Count visits to the new sizing page after rollout.",
+      "Compare this year's returns with last year's across all products.",
+      "Randomly show shoppers the old or revised instructions and compare returns for their orders."
+    ],
+    "answer": 3,
+    "why": [
+      "Interviews can identify issues but do not establish what would happen with the new instructions.",
+      "Page views do not measure the return outcome or provide a comparison group.",
+      "Other changes between years could account for a difference.",
+      "Random assignment and consistent conditions support attributing a difference to the instructions."
+    ],
+    "tags": [
+      "random assignment",
+      "causal research"
+    ]
+  },
+  {
+    "id": "o-im-02",
+    "pi": "IM:281",
+    "difficulty": "easy",
+    "concept": "Primary versus secondary research",
+    "stem": "What kind of information do the interview responses provide to that company?",
+    "scenario": "A shoe company commissions interviews specifically to learn how delivery workers use its insoles.",
+    "choices": [
+      "Secondary data",
+      "A sales forecast",
+      "An inventory record",
+      "Primary data"
+    ],
+    "answer": 3,
+    "why": [
+      "Secondary data were originally collected for another purpose.",
+      "Responses may inform a forecast, but they do not themselves predict unit sales.",
+      "Inventory records describe stock levels and movements.",
+      "The responses were gathered firsthand for the company's current question."
+    ],
+    "tags": [
+      "primary research",
+      "secondary data"
+    ]
+  },
+  {
+    "id": "o-im-03",
+    "pi": "IM:285",
+    "difficulty": "hard",
+    "concept": "Stratified sampling with proportional allocation",
+    "stem": "How should the theater select the sample?",
+    "scenario": "A theater's 5,000 subscribers include 3,000 weekday-only, 1,500 weekend-only, and 500 flexible subscribers. It wants a proportional stratified random sample of 200.",
+    "choices": [
+      "Randomly select 120 weekday, 60 weekend, and 20 flexible subscribers.",
+      "Randomly select about 67 per group.",
+      "Invite the first 200 subscribers who renew.",
+      "Randomly select 200 names without identifying subscription types."
+    ],
+    "answer": 0,
+    "why": [
+      "The population proportions are 60%, 30%, and 10%. Applying them to 200 gives 120, 60, and 20.",
+      "Equal allocation overrepresents the smallest group relative to the stated goal.",
+      "Early renewers are a convenience group and may differ from later renewers.",
+      "Simple random sampling does not guarantee the requested proportional allocation in the realized sample."
+    ],
+    "tags": [
+      "stratified sampling",
+      "proportional allocation"
+    ]
+  },
+  {
+    "id": "o-im-04",
+    "pi": "IM:293",
+    "difficulty": "medium",
+    "concept": "Separating double-barreled survey items",
+    "stem": "Which revision produces the most interpretable data?",
+    "scenario": "A survey asks shoppers to rate their satisfaction with the store's prices and checkout speed in a single response.",
+    "choices": [
+      "Make the combined item mandatory.",
+      "Ask one rating question about price and a separate one about checkout speed.",
+      "Replace the five-point scale with a ten-point scale.",
+      "Add the word “excellent” before both attributes."
+    ],
+    "answer": 1,
+    "why": [
+      "Requiring a response does not clarify which attribute a rating represents.",
+      "Separate answers reveal which attribute drives satisfaction or dissatisfaction.",
+      "More scale points cannot separate the two judgments.",
+      "Leading language would add bias while preserving the double question."
+    ],
+    "tags": [
+      "double-barreled question",
+      "questionnaire"
+    ]
+  },
+  {
+    "id": "o-im-05",
+    "pi": "IM:191",
+    "difficulty": "medium",
+    "concept": "Robust measures of central tendency",
+    "stem": "Which statistic best fits that purpose?",
+    "scenario": "Five customer orders contain 2, 3, 3, 4, and 38 items. The analyst wants a typical order size that resists distortion from the large order.",
+    "choices": [
+      "Range of 36",
+      "Maximum of 38",
+      "Median of 3",
+      "Mean of 10"
+    ],
+    "answer": 2,
+    "why": [
+      "Range measures spread between extremes rather than a typical order.",
+      "The maximum describes the extreme order itself.",
+      "The middle of the ordered values is 3 and is insensitive to the magnitude of the largest value.",
+      "The arithmetic mean is 10, but the 38-item order pulls it upward."
+    ],
+    "tags": [
+      "median",
+      "outlier",
+      "descriptive statistics"
+    ]
+  },
+  {
+    "id": "o-im-06",
+    "pi": "IM:025",
+    "difficulty": "easy",
+    "concept": "Informed participation",
+    "stem": "What should the moderator do before recording?",
+    "scenario": "A gym plans to record focus-group audio to help transcribe customer comments.",
+    "choices": [
+      "Ask only the first person who enters.",
+      "Describe the recording only after publishing the transcript.",
+      "Explain what will be recorded and how it will be used, then obtain participant agreement.",
+      "Record silently to keep comments natural."
+    ],
+    "answer": 2,
+    "why": [
+      "One participant cannot consent on behalf of the entire group.",
+      "Disclosure after publication comes too late for meaningful consent.",
+      "Informed agreement lets participants decide whether to take part under those conditions.",
+      "Concealed recording prevents participants from making an informed choice."
+    ],
+    "tags": [
+      "research ethics",
+      "consent"
+    ]
+  },
+  {
+    "id": "o-im-07",
+    "pi": "IM:292",
+    "difficulty": "hard",
+    "concept": "Nonresponse bias and response rate",
+    "stem": "What most directly threatens the satisfaction estimate?",
+    "scenario": "A clinic emails a survey to a random sample of 1,000 customers. It receives 200 replies. Delivery records show customers who experienced long delays were much less likely to reply.",
+    "choices": [
+      "Systematic differences between responders and nonresponders",
+      "Too many possible answers on the satisfaction scale",
+      "An absence of random selection at the invitation stage",
+      "A 20% response rate proving exactly 80% of ratings are wrong"
+    ],
+    "answer": 0,
+    "why": [
+      "If customers with a negative experience respond less often, the resulting satisfaction estimate can be too high despite the original random draw.",
+      "The scenario identifies a response-pattern problem, not a scale-length problem.",
+      "The invitations did use random selection. Response behavior can still introduce bias.",
+      "A response rate does not specify the magnitude of bias or invalidate individual ratings."
+    ],
+    "tags": [
+      "nonresponse bias",
+      "response rate"
+    ]
+  },
+  {
+    "id": "o-im-08",
+    "pi": "IM:062",
+    "difficulty": "medium",
+    "concept": "Coding missing survey responses",
+    "stem": "Which correction best preserves the meaning of the average?",
+    "scenario": "A product survey uses a scale from 1 to 5. Fifty customers skip one item. The analyst enters zero for every blank and averages all rows.",
+    "choices": [
+      "Change every missing answer to 1.",
+      "Change every missing answer to 3.",
+      "Leave zero in place but round the final average.",
+      "Code skipped items as missing, report their count, and average valid responses."
+    ],
+    "answer": 3,
+    "why": [
+      "This treats silence as the least favorable rating without evidence.",
+      "A neutral rating is a substantive response, not a substitute for missing information.",
+      "Rounding does not remove the downward bias introduced by the zeros.",
+      "Zero lies outside the scale and is not an observed opinion. Reporting missingness also helps assess possible response bias."
+    ],
+    "tags": [
+      "missing data",
+      "coding",
+      "tabulation"
+    ]
+  },
+  {
+    "id": "o-im-09",
+    "pi": "IM:289",
+    "difficulty": "medium",
+    "concept": "Observing behavior versus asking motives",
+    "stem": "Which pairing best matches the two information needs?",
+    "scenario": "A museum wants to learn where visitors stop in an exhibit and why they skip the final room.",
+    "choices": [
+      "Measure the length of each room and infer all visitor preferences from it.",
+      "Observe visitor paths, then interview a sample about their reasons.",
+      "Record only total daily admission counts.",
+      "Interview only staff about visitors' reasons and omit path measurement."
+    ],
+    "answer": 1,
+    "why": [
+      "Physical dimensions alone do not establish actual behavior or motives.",
+      "Observation documents behavior, and follow-up questions explore motivations that paths alone cannot reveal.",
+      "Attendance totals show neither movement within the exhibit nor motives.",
+      "Staff impressions are indirect and give no systematic measure of visitor routes."
+    ],
+    "tags": [
+      "observation",
+      "interviews"
+    ]
+  },
+  {
+    "id": "o-op-01",
+    "pi": "OP:230",
+    "difficulty": "hard",
+    "concept": "Critical dependencies in a project",
+    "stem": "What is the earliest completion time from the start of work?",
+    "scenario": "Opening a pop-up shop requires two tasks that can start together. Delivering fixtures takes four days; approving signage takes six days. Installation takes two days and can start only when both tasks finish.",
+    "choices": [
+      "Twelve days",
+      "Six days",
+      "Ten days",
+      "Eight days"
+    ],
+    "answer": 3,
+    "why": [
+      "Adding all durations treats the parallel prerequisite tasks as sequential.",
+      "This omits installation after the prerequisites finish.",
+      "This includes time beyond the longest prerequisite plus installation.",
+      "The longer prerequisite takes six days. The two-day installation follows it, giving eight days total."
+    ],
+    "tags": [
+      "dependency",
+      "critical path",
+      "parallel activities"
+    ]
+  },
+  {
+    "id": "o-op-02",
+    "pi": "OP:007",
+    "difficulty": "easy",
+    "concept": "Controlling access to a hazard",
+    "stem": "What should the floor lead do first?",
+    "scenario": "A shelf has become unstable in an aisle used by customers. Staff can close the aisle immediately and a trained maintenance team is available.",
+    "choices": [
+      "Add more stock to the shelf to test its stability.",
+      "Move only the price sign so the shelf looks temporarily unavailable.",
+      "Keep people out of the aisle and arrange trained repair.",
+      "Wait until closing so shoppers can finish browsing."
+    ],
+    "answer": 2,
+    "why": [
+      "A test load can make the hazard worse.",
+      "A missing sign does not reliably keep people clear of the hazard.",
+      "Restricting access limits exposure while the hazard is addressed.",
+      "Continuing normal use leaves people exposed to the unstable shelf."
+    ],
+    "tags": [
+      "workplace safety",
+      "hazard reporting"
+    ]
+  },
+  {
+    "id": "o-op-03",
+    "pi": "OP:161",
+    "difficulty": "hard",
+    "concept": "Evaluating total purchasing cost",
+    "stem": "Which supplier meets the requirement at the lower guaranteed delivered lot cost?",
+    "scenario": "A shop needs 100 usable jars. Vendor A offers a lot of 100 for $200 with free delivery and guarantees all 100 are usable. Vendor B offers a lot of 110 for $187 plus $18 delivery and guarantees at least 100 usable. Extra jars have no value to the shop.",
+    "choices": [
+      "A, by $5",
+      "B, by $13",
+      "B, because it ships more jars.",
+      "A, by $18"
+    ],
+    "answer": 0,
+    "why": [
+      "Both lots guarantee 100 usable jars. A costs $200 delivered and B costs $187 + $18 = $205.",
+      "The sticker-price comparison omits B's delivery fee.",
+      "The buyer places no value on extras, and the required usable quantity is guaranteed by both.",
+      "The delivery fee alone is not the net difference because B's lot price is lower."
+    ],
+    "tags": [
+      "vendor selection",
+      "total cost",
+      "defect rate"
+    ]
+  },
+  {
+    "id": "o-op-04",
+    "pi": "OP:163",
+    "difficulty": "medium",
+    "concept": "Monitoring quality during production",
+    "stem": "What is the main operational advantage?",
+    "scenario": "A bakery checks the weight of every twentieth dough portion before baking instead of waiting until finished loaves are packaged.",
+    "choices": [
+      "The bakery can calculate customer demand from the measurements.",
+      "The team can correct a filling error before more batches are baked.",
+      "All loaves are now guaranteed to meet the standard.",
+      "The bakery no longer needs a target weight."
+    ],
+    "answer": 1,
+    "why": [
+      "Portion weights concern quality rather than demand.",
+      "Monitoring the process enables intervention while additional defects can still be prevented.",
+      "Sampling helps detect problems but cannot guarantee every individual unit.",
+      "Inspection requires a standard against which measurements are assessed."
+    ],
+    "tags": [
+      "in-process inspection",
+      "quality control"
+    ]
+  },
+  {
+    "id": "o-op-05",
+    "pi": "OP:024",
+    "difficulty": "easy",
+    "concept": "Fixed operating costs",
+    "stem": "How should the studio classify rent within that operating range?",
+    "scenario": "A studio pays $900 in rent each month regardless of how many portraits it delivers.",
+    "choices": [
+      "Sales revenue",
+      "A customer deposit",
+      "A fixed operating cost",
+      "A variable cost per portrait"
+    ],
+    "answer": 2,
+    "why": [
+      "Rent is an expense paid by the studio, not income from customers.",
+      "A deposit would be an amount received from a customer.",
+      "The total monthly cost remains constant as portrait volume changes.",
+      "Total rent does not rise with each additional portrait."
+    ],
+    "tags": [
+      "fixed cost",
+      "overhead"
+    ]
+  },
+  {
+    "id": "o-op-06",
+    "pi": "OP:016",
+    "difficulty": "medium",
+    "concept": "Computing a reorder point",
+    "stem": "At what inventory position should the buyer reorder?",
+    "scenario": "A café uses 12 cartons of oat milk each day. Deliveries take four days, and the buyer wants eight cartons of safety stock.",
+    "choices": [
+      "20 cartons",
+      "56 cartons",
+      "48 cartons",
+      "40 cartons"
+    ],
+    "answer": 1,
+    "why": [
+      "This adds one day of demand to the buffer instead of covering the full lead time.",
+      "Lead-time demand is 12 × 4 = 48 cartons. Adding eight cartons of safety stock gives 56.",
+      "This covers expected lead-time demand but omits the safety stock.",
+      "Safety stock should be added to lead-time demand rather than subtracted."
+    ],
+    "tags": [
+      "reorder point",
+      "safety stock",
+      "lead time"
+    ]
+  },
+  {
+    "id": "o-op-07",
+    "pi": "OP:025",
+    "difficulty": "hard",
+    "concept": "Comparing avoidable operating costs",
+    "stem": "What is the weekly change in operating cost?",
+    "scenario": "A repair depot can combine two weekly collection runs. Doing so saves $75 in fuel per week and adds 2.5 paid labor hours at $20 per hour. Vehicle rent stays $300 per week either way; service quality is unchanged.",
+    "choices": [
+      "A $25 decrease",
+      "A $125 decrease",
+      "A $275 increase",
+      "A $75 decrease"
+    ],
+    "answer": 0,
+    "why": [
+      "The depot saves $75 fuel and adds $50 labor. The unchanged rent cancels, leaving $25 in net savings.",
+      "The labor is an added cost, not a second saving.",
+      "Including the $300 rent as new cost incorrectly counts an amount payable under either choice.",
+      "This omits the incremental paid labor needed for consolidation."
+    ],
+    "tags": [
+      "expense control",
+      "avoidable cost",
+      "incremental cost"
+    ]
+  },
+  {
+    "id": "o-op-08",
+    "pi": "OP:159",
+    "difficulty": "medium",
+    "concept": "Evaluating project outcomes",
+    "stem": "Which measure is still needed to evaluate the project's stated result?",
+    "scenario": "A warehouse software project finishes on schedule and under budget. Its acceptance target was to cut average packing errors from 12 to 6 per week at a similar order volume.",
+    "choices": [
+      "The number of project meetings held",
+      "The purchase price of the warehouse building",
+      "The number of tasks originally listed in the plan",
+      "The post-launch weekly packing-error rate at comparable volume"
+    ],
+    "answer": 3,
+    "why": [
+      "Meeting frequency measures activity rather than the targeted operational result.",
+      "The property's price is unrelated to the software's error-reduction goal.",
+      "Plan size does not show whether packing accuracy improved.",
+      "The target concerns operating errors. Cost and schedule performance alone do not establish that outcome."
+    ],
+    "tags": [
+      "acceptance criteria",
+      "project evaluation"
+    ]
+  },
+  {
+    "id": "o-op-09",
+    "pi": "OP:444",
+    "difficulty": "medium",
+    "concept": "Coordinating suppliers with demand",
+    "stem": "Which practice best addresses the underlying coordination problem?",
+    "scenario": "A soap maker runs a holiday promotion without warning its carton supplier. Soap is ready, but cartons arrive late.",
+    "choices": [
+      "Wait for cartons to run out before placing every order.",
+      "Cut all soap prices after cartons run out.",
+      "Ask the sales team to stop recording advance orders.",
+      "Share launch timing and expected packaging demand with the supplier before the promotion."
+    ],
+    "answer": 3,
+    "why": [
+      "Waiting reduces lead time available to respond to campaign demand.",
+      "A price cut changes demand but cannot produce missing cartons.",
+      "Removing demand information makes coordination more difficult.",
+      "Advance demand information lets the supplier align material and capacity decisions with production."
+    ],
+    "tags": [
+      "supply chain collaboration",
+      "forecast sharing"
+    ]
+  }
+]

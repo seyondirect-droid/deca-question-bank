@@ -1,0 +1,313 @@
+[
+  {
+    "id": "o-case-01",
+    "pi": "PI:002",
+    "difficulty": "hard",
+    "concept": "Elasticity and revenue",
+    "scenario": "At a test price 10% above the usual price, a retailer sells 4% fewer units. The comparison uses otherwise similar weeks.",
+    "stem": "Which conclusion follows from these observations?",
+    "choices": [
+      "Revenue falls because any loss of units reduces revenue.",
+      "Observed demand is inelastic over the test range, and revenue rises.",
+      "Observed demand is elastic because quantity moved in the opposite direction.",
+      "Profit must rise by 6%."
+    ],
+    "answer": 1,
+    "why": [
+      "Revenue depends on both price and quantity.",
+      "Quantity changed less proportionally than price. Revenue becomes 1.10 × 0.96 = 1.056 times the original level.",
+      "An inverse relationship alone does not establish elasticity. The relative magnitudes matter.",
+      "The test concerns revenue. Profit also depends on costs, and the revenue gain is 5.6%."
+    ],
+    "tags": [
+      "price elasticity",
+      "revenue",
+      "demand"
+    ]
+  },
+  {
+    "id": "o-case-02",
+    "pi": "PI:002",
+    "difficulty": "medium",
+    "concept": "Break-even pricing",
+    "scenario": "A batch of 100 notebooks costs $3 per unit. The artist pays a $120 stall fee and expects to sell the whole batch.",
+    "stem": "What unit price would exactly cover those costs?",
+    "choices": [
+      "$3.00",
+      "$1.20",
+      "$4.20",
+      "$5.20"
+    ],
+    "answer": 2,
+    "why": [
+      "$3 covers production alone.",
+      "$1.20 covers each notebook’s share of the stall fee alone.",
+      "Each notebook must cover $3 of production and $120 ÷ 100 = $1.20 of stall costs.",
+      "At $5.20 the batch would earn $100 beyond its total costs."
+    ],
+    "tags": [
+      "break-even",
+      "fixed costs",
+      "unit cost"
+    ]
+  },
+  {
+    "id": "o-case-03",
+    "pi": "PI:002",
+    "difficulty": "easy",
+    "concept": "Cost-based pricing",
+    "scenario": "",
+    "stem": "A shop sets its price by adding a standard percentage to each item's purchase cost. Which pricing approach is it using?",
+    "choices": [
+      "Markup pricing",
+      "Auction pricing",
+      "Value-based pricing",
+      "Competitive matching"
+    ],
+    "answer": 0,
+    "why": [
+      "A markup adds an amount calculated from the purchase cost.",
+      "An auction lets bids determine the sale price.",
+      "Value-based pricing starts with the buyer’s perceived benefit.",
+      "Competitive matching uses rival prices as the reference."
+    ],
+    "tags": [
+      "markup",
+      "cost-based pricing"
+    ]
+  },
+  {
+    "id": "o-case-04",
+    "pi": "IM:191",
+    "difficulty": "medium",
+    "concept": "Comparing category shares",
+    "scenario": "A shop sold 300 drinks on Monday and 500 on Friday. Tea represented 30% of Monday sales and 20% of Friday sales.",
+    "stem": "Which statement accurately compares tea sales?",
+    "choices": [
+      "Tea lost share and sold 10 fewer cups.",
+      "Tea gained share and sold 10 more cups.",
+      "Tea sold 50 fewer cups because its share fell ten points.",
+      "Tea lost share and sold 10 more cups."
+    ],
+    "answer": 3,
+    "why": [
+      "Monday had 90 tea sales and Friday had 100, so unit sales increased.",
+      "Unit sales rose, but the share fell from 30% to 20%.",
+      "Applying the share difference to Friday’s total ignores the different daily totals.",
+      "Monday tea sales were 0.30 × 300 = 90. Friday tea sales were 0.20 × 500 = 100. A smaller share of a larger total can produce more sales."
+    ],
+    "tags": [
+      "proportions",
+      "descriptive statistics",
+      "denominator"
+    ]
+  },
+  {
+    "id": "o-case-05",
+    "pi": "MP:013",
+    "difficulty": "hard",
+    "concept": "Forecast with a capacity constraint",
+    "scenario": "A bakery expects 240 weekly orders before a promotion. The promotion should lift orders by 25%. Each order uses one tray. Weekly capacity is 280 trays with no backorders.",
+    "stem": "Which figures belong in the demand forecast and the achievable sales forecast, respectively?",
+    "choices": [
+      "280 and 300",
+      "300 and 280",
+      "300 and 300",
+      "265 and 265"
+    ],
+    "answer": 1,
+    "why": [
+      "This reverses projected requests and the production limit.",
+      "Projected demand is 240 × 1.25 = 300. The bakery can fill at most 280 orders.",
+      "Producing 300 orders would exceed the stated tray capacity.",
+      "A 25% increase is 60 orders, not 25 orders."
+    ],
+    "tags": [
+      "sales forecast",
+      "capacity",
+      "demand"
+    ]
+  },
+  {
+    "id": "o-case-06",
+    "pi": "OP:162",
+    "difficulty": "hard",
+    "concept": "Total cost of qualified vendors",
+    "scenario": "A café needs 1,000 cups that meet its compostability standard. Supplier A charges 9¢ each plus $30 freight and meets the standard. B charges 11¢ delivered and meets it. C charges 8¢ delivered but fails the standard.",
+    "stem": "Which purchase follows both the requirement and the lowest delivered-cost rule?",
+    "choices": [
+      "Order from A because its printed unit price is lower than B’s.",
+      "Order from C because its shipment costs $80.",
+      "Order from B because the eligible shipment costs $110.",
+      "Split the order equally between A and C."
+    ],
+    "answer": 2,
+    "why": [
+      "A costs $90 plus $30, for $120 delivered.",
+      "C fails a required specification.",
+      "B qualifies and costs $110, compared with A’s $120.",
+      "Half the shipment would fail the standard, regardless of its average cost."
+    ],
+    "tags": [
+      "supplier evaluation",
+      "landed cost",
+      "procurement"
+    ]
+  },
+  {
+    "id": "o-case-07",
+    "pi": "EN:039",
+    "difficulty": "medium",
+    "concept": "Testing a venture assumption",
+    "scenario": "",
+    "stem": "A founder thinks commuters will pay for bike tune-ups at their office. Which early test gives the clearest evidence of willingness to pay?",
+    "choices": [
+      "Collect likes on an illustration of the van.",
+      "Ask friends to list bicycle brands.",
+      "Compare the prices of commercial vans.",
+      "Offer paid bookings for one pilot service day."
+    ],
+    "answer": 3,
+    "why": [
+      "Likes measure interest without a purchase commitment.",
+      "Brand recall does not measure demand for the service.",
+      "Equipment prices inform cost estimates.",
+      "Paid bookings directly test whether the intended customers will exchange money for the proposed service."
+    ],
+    "tags": [
+      "entrepreneurship",
+      "pilot",
+      "willingness to pay"
+    ]
+  },
+  {
+    "id": "o-case-08",
+    "pi": "EN:044",
+    "difficulty": "hard",
+    "concept": "Founder disclosure",
+    "scenario": "A prototype worked in eight of ten trials under controlled conditions. A prospective partner asks whether it will work reliably outdoors. No outdoor trials have occurred.",
+    "stem": "Which response gives the partner the best basis for a decision?",
+    "choices": [
+      "Report the controlled results, explain the untested conditions, and offer an outdoor pilot.",
+      "Quote an 80% outdoor success rate from the existing tests.",
+      "Describe the eight successes and omit how many tests were run.",
+      "Guarantee reliability in exchange for a smaller initial order."
+    ],
+    "answer": 0,
+    "why": [
+      "The partner can distinguish observed performance from the unresolved outdoor risk.",
+      "The trial conditions do not establish outdoor reliability.",
+      "Omitting the denominator hides the failure rate.",
+      "Order size changes the financial exposure but supplies no evidence of performance."
+    ],
+    "tags": [
+      "disclosure",
+      "entrepreneurial ethics",
+      "evidence"
+    ]
+  },
+  {
+    "id": "o-case-09",
+    "pi": "HR:360",
+    "difficulty": "easy",
+    "concept": "Orientation priorities",
+    "scenario": "",
+    "stem": "Which activity belongs in the first-shift orientation for a new fulfillment worker?",
+    "choices": [
+      "Set the company’s five-year revenue target.",
+      "Walk through the station and practice the stop-and-report procedure.",
+      "Negotiate the retailer’s next freight contract.",
+      "Evaluate the worker’s yearly promotion record."
+    ],
+    "answer": 1,
+    "why": [
+      "Long-term revenue targets are an organizational planning decision.",
+      "Orientation prepares the employee to perform immediate duties and get help safely.",
+      "Freight negotiations belong to purchasing or logistics responsibilities.",
+      "An annual performance history does not yet exist for a new hire."
+    ],
+    "tags": [
+      "orientation",
+      "onboarding",
+      "work procedures"
+    ]
+  },
+  {
+    "id": "o-case-10",
+    "pi": "HR:410",
+    "difficulty": "hard",
+    "concept": "Staffing from service demand",
+    "scenario": "A desk expects 72 requests per hour for a two-hour rush. One trained employee can complete 18 requests per hour. Two trained employees are already assigned. Service capacity must cover forecast demand without overtime.",
+    "stem": "What is the smallest additional assignment that meets the requirement?",
+    "choices": [
+      "One trained employee for both hours",
+      "Two employees for one hour each",
+      "Four additional employees for both hours",
+      "Two additional trained employees for both hours"
+    ],
+    "answer": 3,
+    "why": [
+      "Three staff provide 54 requests per hour, below 72.",
+      "The desk needs two additional people during each of the two hours.",
+      "Six staff would exceed the minimum required.",
+      "72 ÷ 18 = four employees per hour. With two already assigned, two more are needed throughout the rush."
+    ],
+    "tags": [
+      "workforce planning",
+      "capacity",
+      "staffing"
+    ]
+  },
+  {
+    "id": "o-case-11",
+    "pi": "SM:076",
+    "difficulty": "hard",
+    "concept": "Risk treatment under a budget",
+    "scenario": "Without mitigation, a fair has a 20% chance of a $10,000 loss. A $600 canopy lowers the chance to 5% with the same loss size. Cancellation guarantees a $1,500 loss. Management wants the lowest expected total cost.",
+    "stem": "Which option meets management’s objective?",
+    "choices": [
+      "Proceed uncovered for an expected cost of $200.",
+      "Cancel for an expected cost of $1,500.",
+      "Rent the canopy for an expected cost of $1,100.",
+      "Rent the canopy for an expected cost of $500."
+    ],
+    "answer": 2,
+    "why": [
+      "The uncovered expected loss is 0.20 × $10,000 = $2,000.",
+      "Cancellation costs more than the $1,100 expected cost with the canopy.",
+      "The canopy costs $600 plus a 0.05 × $10,000 expected loss, totaling $1,100.",
+      "$500 omits the certain rental cost."
+    ],
+    "tags": [
+      "risk assessment",
+      "expected loss",
+      "mitigation"
+    ]
+  },
+  {
+    "id": "o-case-12",
+    "pi": "SE:109",
+    "difficulty": "easy",
+    "concept": "Translating features into benefits",
+    "scenario": "",
+    "stem": "A buyer travels by train and wants a bag that fits under a narrow seat. Which statement connects a product feature to that need?",
+    "choices": [
+      "The exterior depth is six inches, so it fits in the eight-inch space you measured.",
+      "This bag comes in three colors.",
+      "Our store stocks fourteen commuter models.",
+      "The catalog lists the fabric weight."
+    ],
+    "answer": 0,
+    "why": [
+      "The salesperson explains exactly how a measurable dimension solves the buyer’s fit problem.",
+      "Color selection addresses appearance rather than the stated constraint.",
+      "Assortment size does not establish whether this model fits.",
+      "Fabric weight alone does not determine the bag’s depth."
+    ],
+    "tags": [
+      "feature",
+      "customer benefit",
+      "needs assessment"
+    ]
+  }
+]

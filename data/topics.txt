@@ -1,0 +1,106 @@
+BL
+Contracts and agency | 002 072
+Business structures | 003
+Liability and legal process | 069 070 071
+Intellectual property | 051
+Regulation and trade law | 001 073 126 145 163
+CM
+Distribution channels | 001 003
+Distribution technology | 004
+Channel law and ethics | 005 006
+Channel coordination | 007 008 021
+CO
+Speaking and listening | 017 025 058 059 061 082 083 084 114 119 147
+Workplace collaboration | 014 053 063 067 201
+Reading and note-taking | 054 055 057 085 086
+Business writing | 016 031 039 089 090 091 094 203
+Visual and digital communication | 087 205 206
+CR
+Service communication | 004 005 006 007 019
+Service recovery | 002 009 010
+Customer relationships and brand promise | 001 003 016 017
+EC
+Resources and utility | 001 002 003 004
+Supply, demand and prices | 005 006
+Markets and enterprise | 007 008 009 010 011 070 071 103 105 106 107 138
+Productivity and labor | 013 014 015 023
+Economic indicators | 016 017 018 082 083 084
+International trade | 045 100 104 111 112 116 140
+EI
+Self-awareness and growth | 002 003 016 018 019 020 024 027 063 126
+Adaptability and stress | 005 006 025 026 028 092
+Teamwork and leadership | 007 009 014 034 037 041 045 059 060 061 064 104 131 133 135
+Negotiation and conflict | 008 011 012 015 062 108 129 136
+Empathy and inclusion | 017 030 033 036 127
+Integrity and accountability | 021 022 029 038 075 077 091 123 124 137
+EN
+Entrepreneurial roles | 039 040 041
+Entrepreneurial ethics | 044
+FI
+Money, credit and banking | 002 059 060 061 062 063 075 560
+Personal budgeting and taxes | 065 066 067 068 069 074 562 567
+Investing and risk | 073 077 081 270 569 571
+Financial statements and budgets | 085 091 093 094 106 579
+Accounting practice and ethics | 351 352 353 355
+HR
+Recruitment and orientation | 360 410
+Personnel ethics | 411
+NF
+Business records and research | 001 002 014 077 079 080 081
+Workplace technology | 003 005 007 008 009 011 042 083 084 085 215
+Trends and environmental scanning | 013 015
+Information governance | 076 110 111
+Data analysis | 093 139 140 148 152 216 278
+MP
+Marketing strategy | 001 006 007
+Segmentation and targeting | 003
+Situation analysis | 008
+Sales forecasting | 013
+MK
+Marketing functions | 001 002
+Buying behavior | 014 015 019
+IM
+Research planning and design | 001 010 282 284 428
+Data sources and collection | 012 183 184 281 289 469
+Sampling and research error | 285 292
+Questionnaire design | 293 418
+Data processing and statistics | 062 191
+Research ethics and regulation | 025 419
+OP
+Project management | 001 002 003 158 159 230 519 520 521
+Workplace safety and security | 004 005 007 008 009 010 013 064 152 441 442
+Purchasing and supply chains | 015 016 161 162 246 443 444
+Production and quality | 017 019 163 189 190 191 355
+Operating costs | 024 025
+PI
+Pricing decisions | 001 002
+Pricing ethics and regulation | 015 017
+Pricing technology | 016
+PM
+Product lines and life cycles | 001 003 024
+Consumer protection and standards | 017 019 020 040
+Branding and positioning | 021 042 206 207 276 277
+Product bundling | 041
+Product development | 039 127 128 134
+PD
+Workplace conduct | 002 020 021 137 250 251 252 254 255
+Creativity and decision-making | 012 017 126
+Goals and time management | 018 019 179
+Career exploration | 013 023 024 025 034 036 066
+Job search and networking | 022 026 027 029 030 031 037
+PR
+Promotional mix | 001 002 003
+Advertising media and design | 007 014 251
+Direct and digital promotion | 089 100 247
+Sales promotion | 249
+Public relations | 250 252 253
+Promotional ethics and regulation | 099 101
+SE
+Sales process and buying motives | 017 048 359
+Product knowledge and benefits | 062 109
+Customer service and retention | 076 828
+Selling policies and ethics | 106 108 932
+Sales technology | 107
+SM
+Management functions | 001
+Risk assessment | 076

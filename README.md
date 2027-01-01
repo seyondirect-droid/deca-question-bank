@@ -1,3 +1,7 @@
+# DECA Arena and Marketing Question Bank
+
+For the multiplayer game, run **Start DECA Arena.cmd**. See [Arena setup and publishing](arena/README.md).
+
 # DECA Marketing Question Bank
 
 Open **Open Question Bank.html** in a current desktop browser to start practicing immediately. The file includes the full playable catalog. Progress stays in that browser profile. Keep the file in the same location when resuming a drill.

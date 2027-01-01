@@ -1,0 +1,57 @@
+"""Exercise the multiplayer HTTP contract with two independent players."""
+import json
+import re
+import threading
+import unittest
+from urllib.error import HTTPError
+from urllib.request import Request, urlopen
+from unittest.mock import patch
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import arena_server as arena
+
+
+class MultiplayerTest(unittest.TestCase):
+    def test_match(self):
+        arena.questions = arena.load_questions()
+        with arena.ThreadingHTTPServer(("127.0.0.1", 0), arena.Handler) as server:
+            threading.Thread(target=server.serve_forever, daemon=True).start()
+            base = f"http://127.0.0.1:{server.server_port}"
+            def post(action, **data):
+                req = Request(base + "/api/arena/" + action, data=json.dumps(data).encode())
+                with urlopen(req) as response:
+                    return json.load(response)
+            try:
+                with urlopen(base + "/?join=A1T6P2") as res:
+                    self.assertIn(b"DECA Arena", res.read())
+                host = post("create", name="Host", minutes=1)
+                code = host["code"]
+                self.assertRegex(code, r"^(?:[A-Z][0-9]){3}$")
+                guest = post("join", code=code.lower(), name="Guest")
+                def player(action, actor, **data):
+                    return post(action, code=code, token=actor["token"], **data)
+                self.assertEqual(player("state",host)["players"], ["Host","Guest"])
+                with self.assertRaises(HTTPError):
+                    player("start",guest)
+                first = player("start",host)
+                self.assertEqual(first["question"], player("state",guest)["question"])
+                self.assertNotIn("answer",first["question"])
+                with self.assertRaises(HTTPError):
+                    post("join",code=code,name="Late")
+                answer = arena.rooms[code]["deck"][0]["answer"]
+                for actor in (host,guest):
+                    for _ in range(2):
+                        result = player("answer",actor,pos=0,choice=answer)
+                        self.assertEqual((result["pos"],result["score"]), (1,1))
+                with patch.object(arena.time,"monotonic",return_value=arena.rooms[code]["end"]+1):
+                    final = player("answer",guest,pos=1,choice=0)
+                    self.assertEqual(final["phase"],"finished")
+                    self.assertEqual(final["leaders"], [["Host",1],["Guest",1]])
+            finally:
+                server.shutdown()
+
+
+if __name__ == "__main__":
+    unittest.main()

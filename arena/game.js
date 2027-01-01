@@ -1,0 +1,97 @@
+const screen = document.querySelector('#screen');
+const message = document.querySelector('#message');
+const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const invite = new URL(location.href).searchParams.get('join')?.toUpperCase();
+let session = JSON.parse(sessionStorage.getItem('arena-session') || 'null');
+let state, busy = false, deadline = 0, lastView = '';
+const button = (action,label,style='') => '<button class="'+style+'" data-action="'+action+'">'+label+'</button>';
+function home(){
+  lastView='';
+  screen.innerHTML='<section class="hero"><div><small>DECA MARKETING</small><h1>Quiz Arena<span>.</span></h1><p>One clock. One point per correct answer.<br>Challenge your chapter to a live exam round.</p></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="gem">◆</div><b>✦</b><i>✦</i></div></section><h2>Play a game</h2><div class="cards">'+
+    '<button class="card" data-action="create"><span class="tile">＋</span><strong>Create game</strong><span>Set the timer and invite your players.</span><b>Host a room →</b></button>'+
+    '<button class="card" data-action="join"><span class="tile teal">↗</span><strong>Enter game code</strong><span>Join your friends in a shared lobby.</span><b>Join a room →</b></button></div>';
+}
+function form(mode){
+  const create = mode==='create';
+  screen.innerHTML='<section class="panel">'+button('home','← Home','back')+'<small>MATCH LOBBY</small><h1>'+(create?'Create game':'Join game')+'</h1><form data-mode="'+mode+'">'+
+    (create?'':'<label>Game code<input name="code" value="'+escapeHTML(invite||'')+'" placeholder="A1T6P2" pattern="([A-Za-z][0-9]){3}" maxlength="6" required></label>')+
+    '<label>Your nickname<input name="name" placeholder="Nickname" maxlength="24" required></label>'+
+    (create?'<label>Match duration<select name="duration"><option value="1">1 minute</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option><option value="10">10 minutes</option><option value="custom">Custom</option></select></label><label id="custom" hidden>Minutes (1–120)<input name="minutes" type="number" value="5" min="1" max="120" disabled></label>':'')+
+    '<button class="primary">'+(create?'Create lobby':'Join lobby')+' →</button></form></section>';
+  screen.querySelector('input').focus();
+}
+async function request(action, fields={}){
+  if(busy)return;
+  busy=true;
+  try{
+    const base=window.ARENA_SERVER || (location.protocol==='file:'?'http://127.0.0.1:8732':'');
+    const res=await fetch(base+'/api/arena/'+action,{method:'POST',body:JSON.stringify({...session,...fields}),signal:AbortSignal.timeout(10000)});
+    if(res.status===410){session=null;state=null;sessionStorage.removeItem('arena-session');home();}
+    if(!res.headers.get('content-type')?.includes('application/json'))throw Error('Game server unavailable. Open Start DECA Arena.cmd or connect the hosted server.');
+    const data=await res.json();
+    if(!res.ok)throw Error(data.error);
+    if(action==='create'||action==='join'){
+      session={code:data.code,token:data.token};
+      sessionStorage.setItem('arena-session',JSON.stringify(session));
+    }
+    state=data; deadline=Date.now()+data.remaining*1000;
+    message.textContent='';
+    const key=JSON.stringify({...data,remaining:0});
+    if(key!==lastView){lastView=key;render();}
+    clock();
+  }catch(err){message.textContent=err instanceof TypeError?'Could not reach the game server. Check your connection and try again.':err.message;}
+  finally{busy=false;}
+}
+function render(){
+  const s=state;
+  if(s.phase==='lobby'){
+    screen.innerHTML='<section class="panel"><small>LIVE LOBBY · '+s.minutes+' MIN</small><h1>Room lobby</h1><label>Game code</label><div class="code">'+s.code+'</div><div class="actions">'+button('copy','Copy code')+button('invite','Copy invite link')+'</div><h2>Players ('+s.players.length+')</h2><ul>'+s.players.map(n=>'<li>'+escapeHTML(n)+'</li>').join('')+'</ul>'+(s.host?button('start','Start game →','primary'):'<p>Waiting for the host to start…</p>')+'</section>';
+  }else if(s.phase==='playing'){
+    const q=s.question;
+    screen.innerHTML='<section class="panel"><div class="status"><strong id="clock"></strong><strong>'+s.score+' points</strong></div>'+
+      (s.feedback?'<p role="status" class="feedback">'+escapeHTML(s.feedback)+'</p>':'')+
+      (q?'<small>QUESTION '+(s.pos+1)+' · '+escapeHTML(q.area)+'</small>'+(q.scenario?'<p>'+escapeHTML(q.scenario)+'</p>':'')+'<h2>'+escapeHTML(q.stem)+'</h2><div class="answers">'+q.choices.map((choice,i)=>'<button data-choice="'+i+'"><b>'+String.fromCharCode(65+i)+'</b>'+escapeHTML(choice)+'</button>').join('')+'</div>':'<h2>All questions answered</h2><p>Rankings appear when time runs out.</p>')+'</section>';
+  }else{
+    let rank=0;
+    screen.innerHTML='<section class="panel"><small>FINAL RESULTS</small><h1>Leaderboard</h1><ol>'+s.leaders.map(([name,score],i)=>{
+      if(i===0||score!==s.leaders[i-1][1])rank=i+1;
+      return '<li><b>#'+rank+'</b> '+escapeHTML(name)+'<strong>'+score+' pts</strong></li>';
+    }).join('')+'</ol>'+button('done','Back to home','primary')+'</section>';
+  }
+}
+function clock(){
+  const el=document.querySelector('#clock');
+  if(!el)return;
+  const sec=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+  el.textContent=Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');
+  if(!sec)request('state');
+}
+screen.addEventListener('change',e=>{
+  if(e.target.name==='duration'){
+    const custom=document.querySelector('#custom');custom.hidden=e.target.value!=='custom';custom.querySelector('input').disabled=custom.hidden;
+  }
+});
+screen.addEventListener('submit',e=>{
+  e.preventDefault();
+  const fields=Object.fromEntries(new FormData(e.target));
+  fields.minutes=Number(fields.duration==='custom'?fields.minutes:fields.duration);
+  request(e.target.dataset.mode,fields);
+});
+screen.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const a=b.dataset.action;
+  if(b.dataset.choice!==undefined){await request('answer',{pos:state.pos,choice:Number(b.dataset.choice)});return;}
+  if(a==='copy'||a==='invite'){
+    const url=new URL(location.href);url.searchParams.set('join',state.code);
+    const value=a==='copy'?state.code:url.href;
+    try{await navigator.clipboard.writeText(value);message.textContent='Copied.';}catch{window.prompt('Copy to share',value);}return;
+  }
+  if(a==='start'){await request('start');return;}
+  if(a==='done'){sessionStorage.removeItem('arena-session');session=null;state=null;history.replaceState(null,'',location.pathname);}
+  if(a==='home'||a==='done'){message.textContent='';home();}
+  if(a==='join'||a==='create'){message.textContent='';form(a);}
+});
+if(session&&(!invite||invite===session.code)){request('state');}
+else{session=null;if(invite)form('join');else home();}
+setInterval(()=>{if(session&&(!state||state.phase==='lobby'))request('state');},1500);
+setInterval(clock,250);

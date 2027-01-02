@@ -51,12 +51,17 @@ class MultiplayerTest(unittest.TestCase):
                     self.assertEqual(player("state",host)["rank"],1)
                 wrong = (arena.rooms[code]["deck"][1]["answer"]+1)%4
                 player("answer", guest, pos=1, choice=wrong)
+                correct = arena.rooms[code]["deck"][2]["answer"]
+                result = player("answer",guest,pos=2,choice=correct)
+                self.assertEqual(result["lastAnswer"],dict(pos=2,selected=correct,correct=correct))
+                self.assertEqual(result["rank"],2)
                 with patch.object(arena.time,"monotonic",return_value=arena.rooms[code]["end"]+1):
                     final = player("answer",guest,pos=1,choice=0)
                     self.assertEqual(final["phase"],"finished")
-                    self.assertEqual(final["leaders"], [["Host",1],["Guest",1]])
+                    self.assertEqual([p["total"] for p in final["standings"]],[90,73.33])
+                    self.assertEqual(final["leaders"], [["Host",1],["Guest",2]])
                     self.assertEqual([(r["rank"], r["accuracy"], r["color"]) for r in final["standings"]],
-                                     [(1,100,"#ac91ff"), (1,50,"#1144cc")])
+                                     [(1,100,"#ac91ff"), (2,67,"#1144cc")])
             finally:
                 server.shutdown()
 

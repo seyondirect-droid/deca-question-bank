@@ -29,6 +29,16 @@ def load_questions():
         return list(unique.values())
 
 
+def match_score(player, top_points):
+    """Competition score in hundredths, so equal displayed totals share rank."""
+    points, attempts = player["score"], player["pos"]
+    if not points:
+        return 0
+    numerator = points * (8000 * top_points + 2000 * attempts)
+    denominator = attempts * top_points
+    return (2 * numerator + denominator) // (2 * denominator)
+
+
 def game(action, data):
     now = time.monotonic()
     for key in list(rooms):
@@ -82,25 +92,31 @@ def game(action, data):
         right = choice == q["answer"]
         player["score"] += int(right)
         player["feedback"] = "Correct! +1 point" if right else "Correct answer: " + q["choices"][q["answer"]]
+        player["lastAnswer"] = dict(pos=player["pos"], selected=choice, correct=q["answer"])
         player["pos"] += 1
     state = dict(code=code, token=token, host=room["host"] == token, phase=phase, minutes=room["minutes"],
                  players=[p["name"] for p in room["players"].values()], pos=player["pos"], score=player["score"],
                  remaining=max(0,room["end"]-now), feedback=player["feedback"])
     if phase == "lobby":
         state["colors"] = [p["color"] for p in room["players"].values()]
+    if phase != "lobby":
+        top_points = max(p["score"] for p in room["players"].values())
+        totals = {key: match_score(p, top_points) for key, p in room["players"].items()}
     if phase == "playing":
-        state["rank"] = 1 + sum(p["score"] > player["score"] for p in room["players"].values())
+        state["rank"] = 1 + sum(total > totals[token] for total in totals.values())
+        state["lastAnswer"] = player.get("lastAnswer")
     if phase == "playing" and player["pos"] < len(questions):
         q = room["deck"][player["pos"]]
         state["question"] = {k:q[k] for k in ("area","scenario","stem","choices")}
     if phase == "finished":
-        ordered = sorted(room["players"].values(), key=lambda p: -p["score"])
+        ordered = [room["players"][key] for key in sorted(totals, key=totals.get, reverse=True)]
         state["leaders"] = [(p["name"], p["score"]) for p in ordered]
         standings = []
         for index, p in enumerate(ordered):
-            if index == 0 or p["score"] != ordered[index - 1]["score"]:
+            total = match_score(p, top_points) / 100
+            if index == 0 or total != standings[-1]["total"]:
                 rank = index + 1
-            standings.append(dict(name=p["name"], color=p["color"], rank=rank, points=p["score"],
+            standings.append(dict(name=p["name"], color=p["color"], rank=rank, points=p["score"], total=total,
                                   answered=p["pos"], accuracy=round(100*p["score"]/p["pos"]) if p["pos"] else None))
         state["standings"] = standings
     return state

@@ -3,7 +3,7 @@ const message = document.querySelector('#message');
 const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const invite = new URL(location.href).searchParams.get('join')?.toUpperCase();
 let session = JSON.parse(sessionStorage.getItem('arena-session') || 'null');
-let pendingAction;
+let pendingAction, reveal, revealTimer;
 let state, busy = false, deadline = 0, lastView = '';
 const button = (action,label,style='') => '<button class="'+style+'" data-action="'+action+'">'+label+'</button>';
 function updateStanding(){
@@ -23,7 +23,7 @@ function home(){
   screen.innerHTML=`
     <section class="hero">
       <div class="intro"><small>Marketing cluster</small><h1>Quiz<br><em>Arena<span>.</span></em></h1>
-      <p>Race the clock with your chapter.<br>Every correct answer earns a point.</p></div>
+      <p>Race the clock with your chapter.<br>Rank by accuracy (80%) and points (20%).</p></div>
       <div class="deck" aria-hidden="true">
         <div class="playing-card bolt"><i class="pip">ϟ</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">ϟ</i></div>
         <div class="playing-card comet"><i class="pip">✦</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">✦</i></div>
@@ -58,14 +58,14 @@ function previewColor(color){
 screen.addEventListener('input',e=>{if(e.target.name==='color')previewColor(e.target.value);});
 function leaderboard(rows){
   const accuracy=p=>p.accuracy==null?'—':p.accuracy+'%';
-  const stats=p=>`<div class="pod-stats"><span><b>${p.points}</b> pts</span><span><b>${accuracy(p)}</b> accuracy</span></div>`;
+  const stats=p=>`<div class="pod-stats"><span><b>${p.total??"—"}</b> score</span><span><b>${p.points}</b> pts</span><span><b>${accuracy(p)}</b> accuracy</span></div>`;
   const ranks=[2,1,3].filter(rank=>rows.some(p=>p.rank===rank));
   const steps=ranks.map(rank=>{
     const players=rows.filter(p=>p.rank===rank);
     return `<section class="step place-${rank}"><div class="pod-icons">${players.map(p=>avatar(p.color)).join('')}</div><div class="plinth"><div class="place-number"><span>#</span>${rank}</div>${players.map(p=>`<div class="medalist"><strong>${escapeHTML(p.name)}</strong>${stats(p)}</div>`).join('')}</div></section>`;
   }).join('');
   const confetti=Array.from({length:26},(_,i)=>`<i style="--x:${(i*37)%100}%;--delay:${(i%7)*.09}s;--spin:${i%2?230:-200}deg;--coat:${palette[i%6]}"></i>`).join('');
-  return `<section class="ceremony"><div class="stage"><div class="confetti" aria-hidden="true">${confetti}</div><small>Final results</small><h1>Match podium</h1><div class="podium">${steps}</div></div><div class="scoreboard"><h2>Full standings</h2><table><thead><tr><th scope="col">Place</th><th scope="col">Player</th><th scope="col">Points</th><th scope="col">Accuracy</th></tr></thead><tbody>${rows.map(p=>`<tr><td>#${p.rank}</td><th scope="row"><div>${avatar(p.color)}<span>${escapeHTML(p.name)}</span></div></th><td>${p.points}</td><td title="${p.points} correct out of ${p.answered??0} answered">${accuracy(p)}</td></tr>`).join('')}</tbody></table>${button('done','Back to home','primary')}</div></section>`;
+  return `<section class="ceremony"><div class="stage"><div class="confetti" aria-hidden="true">${confetti}</div><small>Final results</small><h1>Match podium</h1><div class="podium">${steps}</div></div><div class="scoreboard"><h2>Full standings</h2><p>Accuracy earns up to 80 score. Points earn up to 20, relative to the most points in the room.</p><table><thead><tr><th scope="col">Place</th><th scope="col">Player</th><th scope="col">Score</th><th scope="col">Points</th><th scope="col">Accuracy</th></tr></thead><tbody>${rows.map(p=>`<tr><td>#${p.rank}</td><th scope="row"><div>${avatar(p.color)}<span>${escapeHTML(p.name)}</span></div></th><td>${p.total??"—"}</td><td>${p.points}</td><td title="${p.points} correct out of ${p.answered??0} answered">${accuracy(p)}</td></tr>`).join('')}</tbody></table>${button('done','Back to home','primary')}</div></section>`;
 }
 function form(mode){
   const create = mode==='create';
@@ -93,13 +93,19 @@ async function request(action, fields={}){
       session={code:data.code,token:data.token};
       sessionStorage.setItem('arena-session',JSON.stringify(session));
     }
+    if(action==='answer' && data.phase==='playing' && data.lastAnswer?.pos===fields.pos && state.question){
+      clearTimeout(revealTimer);
+      reveal={...data.lastAnswer, question:state.question};
+      revealTimer=setTimeout(()=>{reveal=null;if(state?.phase==='playing'){render();clock();}},reveal.correct===reveal.selected?1150:2400);
+    }
+    if(data.phase!=='playing'){clearTimeout(revealTimer);reveal=null;}
     state=data; deadline=Date.now()+data.remaining*1000;
     message.textContent='';
     updateStanding();
     const key=JSON.stringify({...data,remaining:0,rank:0});
     if(key!==lastView){lastView=key;render();}
     clock();
-  }catch(err){message.textContent=err instanceof TypeError?'Could not reach the game server. Check your connection and try again.':err.message;}
+  }catch(err){if(action==='answer'&&!reveal&&state?.phase==='playing')render();message.textContent=err instanceof TypeError?'Could not reach the game server. Check your connection and try again.':err.message;}
   finally{
     busy=false;
     const next=pendingAction;pendingAction=null;
@@ -111,10 +117,16 @@ function render(){
   if(s.phase==='lobby'){
     screen.innerHTML='<section class="panel"><small>LIVE LOBBY · '+s.minutes+' MIN</small><h1>Room lobby</h1><label>Game code</label><div class="code">'+s.code+'</div><div class="actions">'+button('copy','Copy code')+button('invite','Copy invite link')+'</div><h2>Players ('+s.players.length+')</h2><ul>'+s.players.map((n,i)=>'<li class="lobby-player">'+avatar(s.colors?.[i])+escapeHTML(n)+'</li>').join('')+'</ul>'+(s.host?button('start','Start game →','primary'):'<p>Waiting for the host to start…</p>')+'</section>';
   }else if(s.phase==='playing'){
-    const q=s.question;
-    screen.innerHTML='<section class="panel question-panel"><div class="status"><span>Time left</span><strong id="clock"></strong></div>'+
-      (s.feedback?'<p role="status" class="feedback">'+escapeHTML(s.feedback)+'</p>':'')+
-      (q?'<small>QUESTION '+(s.pos+1)+' · '+escapeHTML(q.area)+'</small>'+(q.scenario?'<p>'+escapeHTML(q.scenario)+'</p>':'')+'<h2>'+escapeHTML(q.stem)+'</h2><div class="answers">'+q.choices.map((choice,i)=>'<button data-choice="'+i+'"><b>'+String.fromCharCode(65+i)+'</b>'+escapeHTML(choice)+'</button>').join('')+'</div>':'<h2>All questions answered</h2><p>Rankings appear when time runs out.</p>')+'</section>';
+    const q=reveal?.question??s.question;
+    const right=reveal && reveal.selected===reveal.correct;
+    function answerChoice(choice,i){
+      const correct=reveal?.correct===i, wrong=reveal?.selected===i && !correct;
+      const mark=correct?'✓ Correct':wrong?'✕ Your choice':'';
+      return `<button data-choice="${i}" class="${correct?'correct-choice':wrong?'wrong-choice':''}" ${reveal?'disabled':''}><b>${String.fromCharCode(65+i)}</b><span>${escapeHTML(choice)}</span>${mark?`<em>${mark}</em>`:''}</button>`;
+    }
+    screen.innerHTML='<section class="panel question-panel'+(right?' correct-panel':'')+'"><div class="status"><span>Time left</span><strong id="clock"></strong></div>'+
+      (reveal && s.feedback?'<p role="status" class="feedback">'+escapeHTML(s.feedback)+'</p>':'')+
+      (q?'<small>QUESTION '+((reveal?.pos??s.pos)+1)+' · '+escapeHTML(q.area)+'</small>'+(q.scenario?'<p>'+escapeHTML(q.scenario)+'</p>':'')+'<h2>'+escapeHTML(q.stem)+'</h2><div class="answers">'+q.choices.map(answerChoice).join('')+'</div>':'<h2>All questions answered</h2><p>Rankings appear when time runs out.</p>')+'</section>';
   }else{
     let rank=0;
     const rows=s.standings??s.leaders.map(([name,points],i)=>{
@@ -146,7 +158,7 @@ screen.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.color){previewColor(b.dataset.color);return;}
   const a=b.dataset.action;
-  if(b.dataset.choice!==undefined){await request('answer',{pos:state.pos,choice:Number(b.dataset.choice)});return;}
+  if(b.dataset.choice!==undefined){if(reveal||b.disabled)return;screen.querySelectorAll('[data-choice]').forEach(el=>el.disabled=true);await request('answer',{pos:state.pos,choice:Number(b.dataset.choice)});if(!busy&&!reveal&&state?.phase==='playing')render();return;}
   if(a==='copy'||a==='invite'){
     const url=new URL(location.href);url.searchParams.set('join',state.code);
     const value=a==='copy'?state.code:url.href;

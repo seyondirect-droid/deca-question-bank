@@ -12,14 +12,29 @@ function updateStanding(){
   header.classList.toggle('in-match',playing);
   const label=playing ? 'Rank #'+(state.rank ?? '—')+' · '+state.score+(state.score===1?' point':' points') : 'Marketing Cluster';
   const badge=header.querySelector('span');
-  if(badge.textContent!==label)badge.textContent=label;
+  if(badge.textContent!==label){
+    badge.textContent=label;
+    if(playing && !matchMedia('(prefers-reduced-motion: reduce)').matches)badge.animate([{transform:'scale(.96)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],{duration:240});
+  }
 }
 function home(){
   updateStanding();
   lastView='';
-  screen.innerHTML='<section class="hero"><div><small>DECA MARKETING</small><h1>Quiz Arena<span>.</span></h1><p>One clock. One point per correct answer.<br>Challenge your chapter to a live exam round.</p></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="gem">◆</div><b>✦</b><i>✦</i></div></section><h2>Play a game</h2><div class="cards">'+
-    '<button class="card" data-action="create"><span class="tile">＋</span><strong>Create game</strong><span>Set the timer and invite your players.</span><b>Host a room →</b></button>'+
-    '<button class="card" data-action="join"><span class="tile teal">↗</span><strong>Enter game code</strong><span>Join your friends in a shared lobby.</span><b>Join a room →</b></button></div>';
+  screen.innerHTML=`
+    <section class="hero">
+      <div class="intro"><small>Marketing cluster</small><h1>Quiz<br><em>Arena<span>.</span></em></h1>
+      <p>Race the clock with your chapter.<br>Every correct answer earns a point.</p></div>
+      <div class="deck" aria-hidden="true">
+        <div class="playing-card bolt"><i class="pip">ϟ</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">ϟ</i></div>
+        <div class="playing-card comet"><i class="pip">✦</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">✦</i></div>
+        <div class="playing-card ace"><i class="pip">◆</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">◆</i></div>
+        <i class="spark s1">✧</i><i class="spark s2">✦</i>
+      </div>
+    </section>
+    <div class="cards">
+      <button class="card host" data-action="create"><span class="tile" aria-hidden="true">＋</span><span><strong>Create game</strong><span class="detail">Set the timer and invite your players.</span></span><b aria-hidden="true">↗</b></button>
+      <button class="card join" data-action="join"><span class="tile" aria-hidden="true">⌁</span><span><strong>Enter game code</strong><span class="detail">Join a friend's room.</span></span><b aria-hidden="true">↗</b></button>
+    </div>`;
 }
 function form(mode){
   const create = mode==='create';
@@ -73,7 +88,7 @@ function render(){
     let rank=0;
     screen.innerHTML='<section class="panel"><small>FINAL RESULTS</small><h1>Leaderboard</h1><ol>'+s.leaders.map(([name,score],i)=>{
       if(i===0||score!==s.leaders[i-1][1])rank=i+1;
-      return '<li><b>#'+rank+'</b> '+escapeHTML(name)+'<strong>'+score+' pts</strong></li>';
+      return '<li class="'+(rank===1?'winner':'')+'"><b>#'+rank+'</b> '+escapeHTML(name)+'<strong>'+score+' pts</strong></li>';
     }).join('')+'</ol>'+button('done','Back to home','primary')+'</section>';
   }
 }

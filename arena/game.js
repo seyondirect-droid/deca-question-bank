@@ -22,19 +22,29 @@ function home(){
   lastView='';
   screen.innerHTML=`
     <section class="hero home-hero">
-      <div class="intro"><small>Marketing cluster</small><h1>Quiz<br><em>Arena<span>.</span></em></h1>
-      <p>Race the clock with your chapter.<br>Rank by accuracy (80%) and points (20%).</p></div>
+      <div class="intro"><h1>DECA <em>Arena<span>.</span></em></h1></div>
       <div class="deck" aria-hidden="true">
         <div class="playing-card bolt"><i class="pip">ϟ</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">ϟ</i></div>
         <div class="playing-card comet"><i class="pip">✦</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">✦</i></div>
         <div class="playing-card ace"><i class="pip">◆</i><div class="portrait"><div class="figure"></div><div class="face"></div></div><i class="pip last">◆</i></div>
         <i class="spark s1">✧</i><i class="spark s2">✦</i>
       </div>
-    </section>
     <div class="cards home-actions">
       <button class="card host" data-action="create"><span class="tile" aria-hidden="true">＋</span><span><strong>Create game</strong><span class="detail">Set the timer and invite your players.</span></span><b aria-hidden="true">↗</b></button>
-      <button class="card join" data-action="join"><span class="tile" aria-hidden="true">⌁</span><span><strong>Enter game code</strong><span class="detail">Join a friend's room.</span></span><b aria-hidden="true">↗</b></button>
-    </div>`;
+      <button class="card join" data-action="join"><span class="tile" aria-hidden="true">#</span><span><strong>Enter game code</strong><span class="detail">Join a friend's room.</span></span><b aria-hidden="true">↗</b></button>
+    </div></section>`;
+  const deck=screen.querySelector('.deck');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  deck.addEventListener('pointermove',event=>{
+    if(reduce.matches || event.pointerType==='touch')return;
+    const rect=deck.getBoundingClientRect();
+    const x=(event.clientX-rect.left)/rect.width-.5;
+    const y=(event.clientY-rect.top)/rect.height-.5;
+    deck.style.setProperty('--tilt',x*12+'deg');
+    deck.style.setProperty('--lift',-y*14+'deg');
+    deck.style.setProperty('--gaze',x*9+'px');
+  });
+  deck.addEventListener('pointerleave',()=>deck.removeAttribute('style'));
 }
 const defaultColor='#ac91ff';
 const palette=[defaultColor,'#ff91be','#ff985b','#ffd664','#86dda6','#72cfff'];
@@ -129,21 +139,35 @@ function leaderboard(rows){
   const confetti=Array.from({length:26},(_,i)=>`<i style="--x:${(i*37)%100}%;--delay:${(i%7)*.09}s;--spin:${i%2?230:-200}deg;--coat:${palette[i%6]}"></i>`).join('');
   return `<section class="ceremony"><div class="stage"><div class="confetti" aria-hidden="true">${confetti}</div><small>Final results</small><h1>Match podium</h1><div class="podium">${steps}</div></div><div class="scoreboard"><h2>Full standings</h2><p>Accuracy earns up to 80 score. Points earn up to 20, relative to the most points in the room.</p><table><thead><tr><th scope="col">Place</th><th scope="col">Player</th><th scope="col">Score</th><th scope="col">Points</th><th scope="col">Accuracy</th></tr></thead><tbody>${rows.map(p=>`<tr><td>#${p.rank}</td><th scope="row"><div>${avatar(p.color,p.look)}<span>${escapeHTML(p.name)}</span></div></th><td>${p.total??"—"}</td><td>${p.points}</td><td title="${p.points} correct out of ${p.answered??0} answered">${accuracy(p)}</td></tr>`).join('')}</tbody></table>${button('done','Back to home','primary')}</div></section>`;
 }
+function timeSelector(){
+  const times=[5,10,20,30,'custom'];
+  const choices=times.map((time,i)=>`
+    <label class="time-choice">
+      <input type="radio" name="duration" value="${time}" ${i===0?'checked':''}>
+      <span>${time==='custom'?'Custom time':time+' minutes'}</span>
+    </label>`).join('');
+  return `<fieldset class="time-picker">
+    <legend>Match duration</legend>${choices}
+    <label id="custom" hidden>Minutes (1–120)<input name="minutes" type="number" value="5" min="1" max="120" required disabled></label>
+  </fieldset>`;
+}
 function form(mode){
-  const create = mode==='create';
+  const create=mode==='create';
   screen.innerHTML=`<section class="panel setup-screen ${mode}-screen">
-    ${button('home','← Home','back')}<div class="setup-header"><span aria-hidden="true">${create?'＋':'↗'}</span><h1>${create?'Create game':'Join game'}</h1></div>
     <form data-mode="${mode}" class="setup-form">
       <div class="setup-fields">
+        <button type="button" data-action="home" class="back">← Home</button>
+        <div class="setup-header"><span aria-hidden="true">${create?'＋':'↗'}</span><h1>${create?'Create game':'Join game'}</h1></div>
         ${create?'':'<label>Game code<input name="code" value="'+escapeHTML(invite||'')+'" placeholder="A1T6P2" pattern="([A-Za-z][0-9]){3}" maxlength="6" required></label>'}
         <label>Your nickname<input name="name" placeholder="Nickname" maxlength="24" required></label>
-        ${create?'<label>Match duration<select name="duration"><option value="1">1 minute</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option><option value="10">10 minutes</option><option value="custom">Custom</option></select></label><label id="custom" hidden>Minutes (1–120)<input name="minutes" type="number" value="5" min="1" max="120" disabled></label>':''}
+        ${create?timeSelector():''}
       </div>
       ${iconPicker()}
       <button class="primary setup-submit">${create?'Create lobby':'Join lobby'} <span aria-hidden="true">→</span></button>
     </form>
   </section>`;
-  screen.querySelector('.setup-fields input').focus({preventScroll:true});
+  window.scrollTo(0,0);
+  if(matchMedia('(pointer:fine)').matches)screen.querySelector('.setup-fields input').focus({preventScroll:true});
 }
 async function request(action, fields={}){
   if(busy){

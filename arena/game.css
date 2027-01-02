@@ -124,3 +124,70 @@ ul,ol{list-style:none;padding:0}li{padding:10px 14px;border-bottom:1px solid var
 @keyframes studio-pop{from{scale:.86;rotate:-8deg}to{scale:1;rotate:0deg}}
 @media(max-width:650px){.setup-form{grid-template-columns:1fr;gap:14px}.setup-submit{justify-self:stretch}}
 @media(prefers-reduced-motion:reduce){.home-hero .deck:hover,.home-actions .card:hover,.home-actions .card:hover .tile,.home-actions .card:hover>b,.studio-tools .swatches button:hover,.studio-tools .shuffle:hover span,.setup-submit:hover span{transform:none}}
+
+/* Lobby invitation and player stage */
+.room { padding: 30px 0 60px; animation: setup-in .45s ease-out both; }
+.invite-strip {
+  display: grid; grid-template-columns: auto 1fr auto; gap: clamp(14px,3vw,40px);
+  align-items: center; padding: clamp(16px,3vw,32px);
+  background: #f2edff; border: 1px solid #e1d6ff; border-radius: 27px;
+  box-shadow: 0 5px #e7dffc;
+}
+.room-qr img { display:block; width:138px; height:auto; border-radius:14px; image-rendering:pixelated; }
+.room-address { display:grid; gap:5px; justify-items:start; overflow-wrap:anywhere; }
+.room small {color:var(--purple-dark)}
+.room-address strong {font-size:clamp(15px,2vw,24px);letter-spacing:-.04em}
+.room button {transition:transform .27s cubic-bezier(.2,.9,.35,1.5),box-shadow .22s}
+.room button:hover {transform:translateY(-3px)}
+.room button:active {transform:translateY(2px) scale(.97)}
+.share-link,.edit-look {border:1px solid #d1c2ef;background:white;color:var(--purple-dark);padding:9px 15px;font-weight:750;border-radius:12px}
+.room-number {background:transparent;border:none;text-align:center;padding:0}
+.room-number .code {display:block;font-size:clamp(35px,6vw,78px);color:var(--purple-dark);letter-spacing:.032em;line-height:1.16;text-shadow:0 4px #dacafa}
+.room-bar {display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:40px 0 30px}
+.room-bar h1 {font-size:clamp(30px,4vw,48px);margin:0;line-height:1.1}
+.room-count {font-size:17px;font-weight:750;display:flex;align-items:center;gap:10px}
+.room-count:before {content:"";width:10px;height:10px;background:#3f9a64;border-radius:50%;box-shadow:0 0 0 5px #e3f6e9}
+.launch,.waiting {justify-self:end}
+.launch {border:0;border-radius:15px;background:var(--purple);color:white;font-weight:800;font-size:19px;padding:14px 25px;box-shadow:0 5px #422b89}
+.waiting {font-size:14px;font-weight:700;color:var(--muted)}
+.room-grid {display:flex;flex-wrap:wrap;justify-content:center;gap:28px 20px;padding:36px 20px;border-radius:24px;background:radial-gradient(#d8cef0 1px,transparent 1.4px) 0 0/19px 19px,#faf8ff}
+.player-tile {position:relative;display:flex;align-items:center;justify-content:center;padding:12px 38px 12px 64px;min-height:64px;width:calc((100% - 40px)/3);border-radius:17px;border:1px solid #e4dfed;background:white;box-shadow:var(--shadow);animation:player-arrival .6s cubic-bezier(.22,.9,.32,1.18) both}
+.player-tile strong {font-size:clamp(16px,1.6vw,21px);overflow-wrap:anywhere;letter-spacing:-.025em}
+.player-tile.mine {border-color:#b69de9}
+.player-tile small {position:absolute;right:8px;top:7px;font-size:9px;letter-spacing:.05em}
+.player-icon {position:absolute;left:4px;rotate:-9deg;transition:transform .38s cubic-bezier(.22,.9,.35,1.6)}
+.player-icon .avatar {--size:56px;animation:studio-pop .48s cubic-bezier(.2,.9,.3,1.5) both}
+.player-tile:nth-child(even) .player-icon {rotate:7deg}
+.player-tile:hover .player-icon {transform:translateY(-7px) rotate(11deg) scale(1.12)}
+.room-tools {display:flex;align-items:center;justify-content:center;gap:16px;margin:25px auto;font-weight:700;color:var(--muted)}
+.room-editor {margin:auto;width:min(430px,94vw);padding:20px;max-height:92dvh}
+.room-editor::backdrop {background:#29204666;backdrop-filter:blur(5px)}
+.look-row {display:flex;justify-content:space-between;align-items:center;gap:4px;margin-bottom:8px;flex-wrap:wrap}
+.look-row>div {display:flex;gap:3px;flex-wrap:wrap}
+.look-row button {padding:5px 6px;border-radius:8px;font-size:12px;text-transform:capitalize}
+.look-row button[aria-pressed=true] {background:var(--purple);color:white}
+.avatar.shape-bean {border-radius:50%}
+.avatar.shape-cat u,.avatar.shape-star u {position:absolute;background:var(--coat);inset:-14% 0 50%;clip-path:polygon(0 0,40% 35%,60% 35%,100% 0,100% 95%,0 95%)}
+.avatar.shape-star {border-radius:45%}
+.avatar.shape-star u {inset:-12%;clip-path:polygon(50% 0,66% 29%,99% 36%,75% 59%,81% 96%,50% 79%,19% 96%,25% 59%,1% 36%,34% 29%)}
+.avatar:before,.avatar:after,.avatar i {z-index:1}
+.avatar.mood-wink:after,.avatar.mood-happy:before,.avatar.mood-happy:after {height:5%;width:15%;border-radius:10px;transform:rotate(-10deg)}
+.avatar.mood-happy i {height:19%;background:var(--features)}
+.avatar.mood-cool:before,.avatar.mood-cool:after {width:32%;height:20%;top:37%;border-radius:8% 8% 50% 50%;background:linear-gradient(120deg,#261d40 53%,#756d9a 54% 65%,#261d40 66%);outline:1px solid #ffffff99}
+.avatar.mood-cool:before {left:13%}.avatar.mood-cool:after {right:13%}
+.avatar b {position:absolute;z-index:2;width:47%;height:36%;top:-18%;right:4%;transform:rotate(12deg)}
+.avatar.extra-crown b {background:#ffcb35;clip-path:polygon(0 10%,27% 42%,50% 0,75% 42%,100% 10%,87% 100%,12% 100%);box-shadow:inset 0 -4px #e78a25}
+.avatar.extra-bow b {background:#ef427c;clip-path:polygon(0 0,50% 34%,100% 0,100% 100%,50% 70%,0 100%)}
+.avatar.extra-sprout b {background:#45a662;clip-path:polygon(0 0,35% 10%,51% 38%,68% 10%,100% 0,83% 50%,56% 60%,56% 100%,44% 100%,44% 60%,10% 45%)}
+@keyframes player-arrival {0%{opacity:0;transform:translateY(18px) scale(.8)}65%{opacity:1;transform:translateY(-4px) scale(1.035)}100%{opacity:1;transform:none}}
+@media(max-width:850px){.player-tile{width:calc(50% - 10px)}.room-qr img{width:112px}}
+@media(max-width:680px){
+  .invite-strip{grid-template-columns:auto 1fr;gap:14px}
+  .room-address{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}
+  .room-address small{display:none}.room-address strong{font-size:13px}
+  .room-number{grid-column:2;grid-row:1}.room-number .code{font-size:8vw}
+  .room-qr img{width:22vw}.room-bar{grid-template-columns:1fr auto;margin:24px 0}
+  .room-bar h1{display:none}.launch{font-size:16px;padding:11px 17px}
+  .room-grid{padding:23px 12px;gap:21px}.player-tile{width:100%}
+  .share-link{font-size:13px;padding:8px;flex:none}
+}

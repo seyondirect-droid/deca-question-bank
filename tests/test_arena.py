@@ -35,6 +35,9 @@ class MultiplayerTest(unittest.TestCase):
                 self.assertEqual(player("state",host)["players"], ["Host","Guest"])
                 with self.assertRaises(HTTPError):
                     player("start",guest)
+                styled = player("style", guest, color="#1144cc", look="cat-wink-bow")
+                self.assertEqual(styled["me"],1)
+                self.assertEqual(player("state",host)["looks"],["block-smile-plain","cat-wink-bow"])
                 first = player("start",host)
                 self.assertEqual(first["question"], player("state",guest)["question"])
                 self.assertEqual(first["rank"],1)

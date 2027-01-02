@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = {"/": ("index.html", "text/html"), "/index.html": ("index.html", "text/html")}
-for asset, mime in [("game.js", "text/javascript"), ("game.css", "text/css"), ("config.js", "text/javascript")]:
+for asset, mime in [("game.js", "text/javascript"), ("qrcode.js", "text/javascript"), ("game.css", "text/css"), ("config.js", "text/javascript")]:
     ASSETS["/arena/" + asset] = ("arena/" + asset, mime)
 rooms = {}
 lock = threading.Lock()
@@ -46,6 +46,10 @@ def game(action, data):
             del rooms[key]
     code = str(data.get("code", "")).upper()
     token = data.get("token", "")
+    if action in ("create", "join", "style"):
+        look = data.get("look", "block-smile-plain")
+        if not isinstance(look,str) or not re.fullmatch(r"(block|bean|cat|star)-(smile|wink|happy|cool)-(plain|crown|bow|sprout)",look):
+            raise ValueError("Choose a valid avatar.")
     if action in ("create", "join"):
         name = str(data.get("name", "")).strip()
         if not 1 <= len(name) <= 24:
@@ -70,13 +74,18 @@ def game(action, data):
         if any(p["name"].casefold() == name.casefold() for p in room["players"].values()):
             raise ValueError("That nickname is taken in this room.")
         token = secrets.token_urlsafe(24)
-        room["players"][token] = dict(name=name, color=color.lower(), pos=0, score=0, feedback=None)
+        room["players"][token] = dict(name=name, color=color.lower(), look=look, pos=0, score=0, feedback=None)
         if action == "create":
             room["host"] = token
     room = rooms.get(code)
     if not room or token not in room["players"]:
         raise KeyError("Your room has expired. Return home to join another.")
     player = room["players"][token]
+    if action == "style" and not room["end"]:
+        color = data.get("color")
+        if not isinstance(color,str) or not re.fullmatch(r"#[0-9a-fA-F]{6}", color):
+            raise ValueError("Choose a valid color.")
+        player.update(color=color.lower(), look=look)
     if action == "start" and not room["end"]:
         if room["host"] != token:
             raise ValueError("Only the host can start the game.")
@@ -98,6 +107,8 @@ def game(action, data):
                  players=[p["name"] for p in room["players"].values()], pos=player["pos"], score=player["score"],
                  remaining=max(0,room["end"]-now), feedback=player["feedback"])
     if phase == "lobby":
+        state["me"] = list(room["players"]).index(token)
+        state["looks"] = [p["look"] for p in room["players"].values()]
         state["colors"] = [p["color"] for p in room["players"].values()]
     if phase != "lobby":
         top_points = max(p["score"] for p in room["players"].values())
@@ -116,7 +127,7 @@ def game(action, data):
             total = match_score(p, top_points) / 100
             if index == 0 or total != standings[-1]["total"]:
                 rank = index + 1
-            standings.append(dict(name=p["name"], color=p["color"], rank=rank, points=p["score"], total=total,
+            standings.append(dict(name=p["name"], color=p["color"], look=p["look"], rank=rank, points=p["score"], total=total,
                                   answered=p["pos"], accuracy=round(100*p["score"]/p["pos"]) if p["pos"] else None))
         state["standings"] = standings
     return state
@@ -141,7 +152,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         action = self.path.removeprefix("/api/arena/")
-        if action not in ("create","join","start","answer","state"):
+        if action not in ("create","join","start","answer","state","style"):
             return self.reply(404,b"{}")
         try:
             size = int(self.headers.get("Content-Length",0))

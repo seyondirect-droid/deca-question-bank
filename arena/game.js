@@ -39,12 +39,22 @@ function home(){
 const defaultColor='#ac91ff';
 const palette=[defaultColor,'#ff91be','#ff985b','#ffd664','#86dda6','#72cfff'];
 function safeColor(value){return /^#[0-9a-f]{6}$/i.test(value)?value:defaultColor;}
-function avatar(color){
+const styles = {
+  Shape: ['block','bean','cat','star'],
+  Face: ['smile','wink','happy','cool'],
+  Extra: ['plain','crown','bow','sprout']
+};
+function parts(look){
+  const selected=String(look).split('-');
+  return Object.values(styles).map((choices,i)=>choices.includes(selected[i])?selected[i]:choices[0]);
+}
+function avatar(color,look){
+  const [shape,face,extra]=parts(look);
   color=safeColor(color);
   const rgb=[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255)
     .map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);
   const dark=.2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]<.18;
-  return `<span class="avatar" aria-hidden="true" style="--coat:${color};--features:${dark?'#fff':'#211932'}"><i></i></span>`;
+  return `<span class="avatar shape-${shape} mood-${face} extra-${extra}" aria-hidden="true" style="--coat:${color};--features:${dark?'#fff':'#211932'}"><i></i><u></u><b></b></span>`;
 }
 const colorNames=['Lavender','Bubblegum','Peach','Marigold','Mint','Sky'];
 const colorPattern=/^#[0-9a-f]{6}$/i;
@@ -61,12 +71,14 @@ function colorShades(color){
 function shadeButtons(base,current){
   return colorShades(base).map((c,i)=>`<button type="button" data-shade="${c}" aria-label="${['Lightest','Light','Original','Deep','Darkest'][i]} ${c}" aria-pressed="${c===current}" style="--coat:${c}"></button>`).join('');
 }
-function iconPicker(){
-  const color=safeColor(localStorage.getItem('arena-icon')).toLowerCase();
+function iconPicker(color=safeColor(localStorage.getItem('arena-icon')).toLowerCase(), look=localStorage.getItem('arena-look')){
+  const selected=parts(look);
+  const controls=Object.entries(styles).map(([label,choices],i)=>`
+    <div class="look-row"><strong>${label}</strong><div>${choices.map(choice=>`<button type="button" data-part="${i}" data-option="${choice}" aria-pressed="${selected[i]===choice}">${choice}</button>`).join('')}</div></div>`).join('');
   return `<fieldset class="icon-picker avatar-studio">
     <legend>Avatar studio</legend>
-    <div class="studio-stage"><span class="studio-star one" aria-hidden="true">✦</span><span class="studio-star two" aria-hidden="true">✧</span><div id="icon-preview">${avatar(color)}</div></div>
-    <div class="studio-tools">
+    <div class="studio-stage"><span class="studio-star one" aria-hidden="true">✦</span><span class="studio-star two" aria-hidden="true">✧</span><div id="icon-preview">${avatar(color,look)}</div></div><input type="hidden" name="look" value="${selected.join('-')}">
+    <div class="studio-tools">${controls}
       <div class="studio-tool-heading"><strong>Color presets</strong><button type="button" class="shuffle" data-shuffle aria-label="Randomize avatar color"><span aria-hidden="true">⤨</span> Surprise me</button></div>
       <div class="swatches">${palette.map((c,i)=>`<button type="button" data-color="${c}" aria-label="${colorNames[i]}, ${c}" aria-pressed="${c===color}" style="--coat:${c}"></button>`).join('')}</div>
       <div class="studio-shade"><strong>Shades</strong><div class="swatches" id="studio-shades">${shadeButtons(color,color)}</div></div>
@@ -80,7 +92,9 @@ function previewColor(color,{fromShade=false,animate=false,fromHex=false}={}){
   studio.querySelector('input[name=color]').value=color;
   if(!fromHex)studio.querySelector('#avatar-hex').value=color.toUpperCase();
   const preview=studio.querySelector('#icon-preview');
-  preview.innerHTML=avatar(color);
+  const look=studio.querySelector('[name=look]').value;
+  preview.innerHTML=avatar(color,look);
+  if(!studio.closest('dialog'))localStorage.setItem('arena-look',look);
   studio.querySelectorAll('[data-color]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.color===color));
   if(fromShade){
     studio.querySelectorAll('[data-shade]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.shade===color));
@@ -95,7 +109,7 @@ function previewColor(color,{fromShade=false,animate=false,fromHex=false}={}){
       {transform:'none',offset:1}
     ],{duration:490,easing:'cubic-bezier(.22,.78,.3,1)'});
   }
-  localStorage.setItem('arena-icon',color);
+  if(!studio.closest('dialog'))localStorage.setItem('arena-icon',color);
 }
 screen.addEventListener('input',e=>{
   if(e.target.name==='color')previewColor(e.target.value);
@@ -110,10 +124,10 @@ function leaderboard(rows){
   const ranks=[2,1,3].filter(rank=>rows.some(p=>p.rank===rank));
   const steps=ranks.map(rank=>{
     const players=rows.filter(p=>p.rank===rank);
-    return `<section class="step place-${rank}"><div class="pod-icons">${players.map(p=>avatar(p.color)).join('')}</div><div class="plinth"><div class="place-number"><span>#</span>${rank}</div>${players.map(p=>`<div class="medalist"><strong>${escapeHTML(p.name)}</strong>${stats(p)}</div>`).join('')}</div></section>`;
+    return `<section class="step place-${rank}"><div class="pod-icons">${players.map(p=>avatar(p.color,p.look)).join('')}</div><div class="plinth"><div class="place-number"><span>#</span>${rank}</div>${players.map(p=>`<div class="medalist"><strong>${escapeHTML(p.name)}</strong>${stats(p)}</div>`).join('')}</div></section>`;
   }).join('');
   const confetti=Array.from({length:26},(_,i)=>`<i style="--x:${(i*37)%100}%;--delay:${(i%7)*.09}s;--spin:${i%2?230:-200}deg;--coat:${palette[i%6]}"></i>`).join('');
-  return `<section class="ceremony"><div class="stage"><div class="confetti" aria-hidden="true">${confetti}</div><small>Final results</small><h1>Match podium</h1><div class="podium">${steps}</div></div><div class="scoreboard"><h2>Full standings</h2><p>Accuracy earns up to 80 score. Points earn up to 20, relative to the most points in the room.</p><table><thead><tr><th scope="col">Place</th><th scope="col">Player</th><th scope="col">Score</th><th scope="col">Points</th><th scope="col">Accuracy</th></tr></thead><tbody>${rows.map(p=>`<tr><td>#${p.rank}</td><th scope="row"><div>${avatar(p.color)}<span>${escapeHTML(p.name)}</span></div></th><td>${p.total??"—"}</td><td>${p.points}</td><td title="${p.points} correct out of ${p.answered??0} answered">${accuracy(p)}</td></tr>`).join('')}</tbody></table>${button('done','Back to home','primary')}</div></section>`;
+  return `<section class="ceremony"><div class="stage"><div class="confetti" aria-hidden="true">${confetti}</div><small>Final results</small><h1>Match podium</h1><div class="podium">${steps}</div></div><div class="scoreboard"><h2>Full standings</h2><p>Accuracy earns up to 80 score. Points earn up to 20, relative to the most points in the room.</p><table><thead><tr><th scope="col">Place</th><th scope="col">Player</th><th scope="col">Score</th><th scope="col">Points</th><th scope="col">Accuracy</th></tr></thead><tbody>${rows.map(p=>`<tr><td>#${p.rank}</td><th scope="row"><div>${avatar(p.color,p.look)}<span>${escapeHTML(p.name)}</span></div></th><td>${p.total??"—"}</td><td>${p.points}</td><td title="${p.points} correct out of ${p.answered??0} answered">${accuracy(p)}</td></tr>`).join('')}</tbody></table>${button('done','Back to home','primary')}</div></section>`;
 }
 function form(mode){
   const create = mode==='create';
@@ -154,6 +168,11 @@ async function request(action, fields={}){
       revealTimer=setTimeout(()=>{reveal=null;if(state?.phase==='playing'){render();clock();}},reveal.correct===reveal.selected?1150:2400);
     }
     if(data.phase!=='playing'){clearTimeout(revealTimer);reveal=null;}
+    if(action==='style'){
+      localStorage.setItem('arena-look',fields.look);
+      localStorage.setItem('arena-icon',fields.color);
+      screen.querySelector('dialog')?.close();
+    }
     state=data; deadline=Date.now()+data.remaining*1000;
     message.textContent='';
     updateStanding();
@@ -167,10 +186,52 @@ async function request(action, fields={}){
     if(next && session)request(next.action,next.fields);
   }
 }
+function renderRoom(s){
+  let room=screen.querySelector('.room');
+  if(!room){
+    screen.innerHTML=`<section class="room">
+      <div class="invite-strip">
+        <div class="room-qr"></div>
+        <div class="room-address"><small>Join at</small><strong>${escapeHTML(location.host)}</strong>
+        ${button('invite','Copy invite link','share-link')}</div>
+        <button data-action="copy" class="room-number" aria-label="Copy game code ${s.code}"><small>Game code</small><span class="code">${s.code}</span></button>
+      </div>
+      <div class="room-bar"><div class="room-count" aria-live="polite"></div>
+      <h1>Lobby</h1>
+      ${s.host?button('start','Start game →','launch'): '<span class="waiting">Waiting for host</span>'}</div>
+      <div class="room-grid"></div>
+      <div class="room-tools">${button('edit-avatar','Edit avatar','edit-look')}<span>${s.minutes} min</span></div>
+      <dialog class="panel room-editor"></dialog>
+    </section>`;
+    room=screen.querySelector('.room');
+    const link=new URL(location.href);
+    link.searchParams.set('join',s.code);
+    const qr=qrcode(0,'M');
+    qr.addData(link.href);
+    qr.make();
+    room.querySelector('.room-qr').innerHTML=qr.createImgTag(5,20,'Scan to join');
+  }
+  const grid=room.querySelector('.room-grid');
+  room.querySelector('.room-count').textContent=s.players.length+(s.players.length===1?' player':' players');
+  s.players.forEach((name,i)=>{
+    let tile=grid.children[i];
+    if(!tile){
+      tile=document.createElement('div');
+      tile.className='player-tile'+(i===s.me?' mine':'');
+      tile.innerHTML=`<div class="player-icon"></div><strong>${escapeHTML(name)}</strong>${i===s.me?'<small>You</small>':''}`;
+      grid.append(tile);
+    }
+    const key=s.colors[i]+s.looks[i];
+    if(tile.dataset.look!==key){
+      tile.querySelector('.player-icon').innerHTML=avatar(s.colors[i],s.looks[i]);
+      tile.dataset.look=key;
+    }
+  });
+}
 function render(){
   const s=state;
   if(s.phase==='lobby'){
-    screen.innerHTML='<section class="panel"><small>LIVE LOBBY · '+s.minutes+' MIN</small><h1>Room lobby</h1><label>Game code</label><div class="code">'+s.code+'</div><div class="actions">'+button('copy','Copy code')+button('invite','Copy invite link')+'</div><h2>Players ('+s.players.length+')</h2><ul>'+s.players.map((n,i)=>'<li class="lobby-player">'+avatar(s.colors?.[i])+escapeHTML(n)+'</li>').join('')+'</ul>'+(s.host?button('start','Start game →','primary'):'<p>Waiting for the host to start…</p>')+'</section>';
+    renderRoom(s);
   }else if(s.phase==='playing'){
     const q=reveal?.question??s.question;
     const right=reveal && reveal.selected===reveal.correct;
@@ -211,6 +272,16 @@ screen.addEventListener('submit',e=>{
 });
 screen.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.option){
+    const studio=b.closest('.avatar-studio');
+    const field=studio.querySelector('[name=look]');
+    const selected=parts(field.value);
+    selected[Number(b.dataset.part)]=b.dataset.option;
+    field.value=selected.join('-');
+    b.parentElement.querySelectorAll('button').forEach(option=>option.setAttribute('aria-pressed',option===b));
+    previewColor(studio.querySelector('[name=color]').value,{animate:true,fromShade:true});
+    return;
+  }
   if(b.dataset.color){previewColor(b.dataset.color,{animate:true});return;}
   if(b.dataset.shade){previewColor(b.dataset.shade,{fromShade:true,animate:true});return;}
   if(b.hasAttribute('data-shuffle')){
@@ -224,6 +295,13 @@ screen.addEventListener('click',async e=>{
     const value=a==='copy'?state.code:url.href;
     try{await navigator.clipboard.writeText(value);message.textContent='Copied.';}catch{window.prompt('Copy to share',value);}return;
   }
+  if(a==='edit-avatar'){
+    const editor=screen.querySelector('dialog');
+    editor.innerHTML='<form data-mode="style">'+iconPicker(state.colors[state.me],state.looks[state.me])+'<button class="primary">Save avatar</button><button type="button" data-action="cancel-edit">Cancel</button></form>';
+    editor.showModal();
+    return;
+  }
+  if(a==='cancel-edit'){b.closest('dialog').close();return;}
   if(a==='start'){await request('start');return;}
   if(a==='done'){sessionStorage.removeItem('arena-session');session=null;state=null;history.replaceState(null,'',location.pathname);}
   if(a==='home'||a==='done'){message.textContent='';home();}

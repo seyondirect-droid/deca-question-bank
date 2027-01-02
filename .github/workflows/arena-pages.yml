@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p public/arena
           cp index.html "Open Question Bank.html" public/
-          cp arena/game.js arena/game.css public/arena/
+          cp arena/game.js arena/game.css arena/qrcode.js public/arena/
           python - <<'PY'
           import json, os, pathlib
           from urllib.parse import urlsplit

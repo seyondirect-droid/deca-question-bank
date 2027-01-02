@@ -81,7 +81,7 @@ function render(){
     screen.innerHTML='<section class="panel"><small>LIVE LOBBY · '+s.minutes+' MIN</small><h1>Room lobby</h1><label>Game code</label><div class="code">'+s.code+'</div><div class="actions">'+button('copy','Copy code')+button('invite','Copy invite link')+'</div><h2>Players ('+s.players.length+')</h2><ul>'+s.players.map(n=>'<li>'+escapeHTML(n)+'</li>').join('')+'</ul>'+(s.host?button('start','Start game →','primary'):'<p>Waiting for the host to start…</p>')+'</section>';
   }else if(s.phase==='playing'){
     const q=s.question;
-    screen.innerHTML='<section class="panel"><div class="status"><span>Time left</span><strong id="clock"></strong></div>'+
+    screen.innerHTML='<section class="panel question-panel"><div class="status"><span>Time left</span><strong id="clock"></strong></div>'+
       (s.feedback?'<p role="status" class="feedback">'+escapeHTML(s.feedback)+'</p>':'')+
       (q?'<small>QUESTION '+(s.pos+1)+' · '+escapeHTML(q.area)+'</small>'+(q.scenario?'<p>'+escapeHTML(q.scenario)+'</p>':'')+'<h2>'+escapeHTML(q.stem)+'</h2><div class="answers">'+q.choices.map((choice,i)=>'<button data-choice="'+i+'"><b>'+String.fromCharCode(65+i)+'</b>'+escapeHTML(choice)+'</button>').join('')+'</div>':'<h2>All questions answered</h2><p>Rankings appear when time runs out.</p>')+'</section>';
   }else{

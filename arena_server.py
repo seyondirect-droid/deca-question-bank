@@ -2,6 +2,7 @@
 import json
 import os
 import random
+import re
 import secrets
 import sqlite3
 import string
@@ -39,6 +40,9 @@ def game(action, data):
         name = str(data.get("name", "")).strip()
         if not 1 <= len(name) <= 24:
             raise ValueError("Enter a nickname of 1–24 characters.")
+        color = data.get("color", "#ac91ff")
+        if not isinstance(color, str) or not re.fullmatch(r"#[0-9a-fA-F]{6}", color):
+            raise ValueError("Choose a valid icon color.")
         if action == "create":
             minutes = data.get("minutes")
             if type(minutes) is not int or not 1 <= minutes <= 120:
@@ -56,7 +60,7 @@ def game(action, data):
         if any(p["name"].casefold() == name.casefold() for p in room["players"].values()):
             raise ValueError("That nickname is taken in this room.")
         token = secrets.token_urlsafe(24)
-        room["players"][token] = dict(name=name, pos=0, score=0, feedback=None)
+        room["players"][token] = dict(name=name, color=color.lower(), pos=0, score=0, feedback=None)
         if action == "create":
             room["host"] = token
     room = rooms.get(code)
@@ -82,13 +86,23 @@ def game(action, data):
     state = dict(code=code, token=token, host=room["host"] == token, phase=phase, minutes=room["minutes"],
                  players=[p["name"] for p in room["players"].values()], pos=player["pos"], score=player["score"],
                  remaining=max(0,room["end"]-now), feedback=player["feedback"])
+    if phase == "lobby":
+        state["colors"] = [p["color"] for p in room["players"].values()]
     if phase == "playing":
         state["rank"] = 1 + sum(p["score"] > player["score"] for p in room["players"].values())
     if phase == "playing" and player["pos"] < len(questions):
         q = room["deck"][player["pos"]]
         state["question"] = {k:q[k] for k in ("area","scenario","stem","choices")}
     if phase == "finished":
-        state["leaders"] = sorted([(p["name"], p["score"]) for p in room["players"].values()], key=lambda row:-row[1])
+        ordered = sorted(room["players"].values(), key=lambda p: -p["score"])
+        state["leaders"] = [(p["name"], p["score"]) for p in ordered]
+        standings = []
+        for index, p in enumerate(ordered):
+            if index == 0 or p["score"] != ordered[index - 1]["score"]:
+                rank = index + 1
+            standings.append(dict(name=p["name"], color=p["color"], rank=rank, points=p["score"],
+                                  answered=p["pos"], accuracy=round(100*p["score"]/p["pos"]) if p["pos"] else None))
+        state["standings"] = standings
     return state
 
 

@@ -36,11 +36,42 @@ function home(){
       <button class="card join" data-action="join"><span class="tile" aria-hidden="true">⌁</span><span><strong>Enter game code</strong><span class="detail">Join a friend's room.</span></span><b aria-hidden="true">↗</b></button>
     </div>`;
 }
+const defaultColor='#ac91ff';
+const palette=[defaultColor,'#ff91be','#ff985b','#ffd664','#86dda6','#72cfff'];
+function safeColor(value){return /^#[0-9a-f]{6}$/i.test(value)?value:defaultColor;}
+function avatar(color){
+  color=safeColor(color);
+  const rgb=[1,3,5].map(i=>parseInt(color.slice(i,i+2),16)/255)
+    .map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);
+  const dark=.2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]<.18;
+  return `<span class="avatar" aria-hidden="true" style="--coat:${color};--features:${dark?'#fff':'#211932'}"><i></i></span>`;
+}
+function iconPicker(){
+  const color=safeColor(localStorage.getItem('arena-icon'));
+  return `<fieldset class="icon-picker"><legend>Your icon</legend><div class="picker-body"><div id="icon-preview">${avatar(color)}</div><div class="color-tools"><div class="swatches">${palette.map(c=>`<button type="button" data-color="${c}" aria-label="Choose ${c}" style="--coat:${c}"></button>`).join('')}</div><label class="custom-color">Custom color <input type="color" name="color" value="${color}"></label></div></div></fieldset>`;
+}
+function previewColor(color){
+  screen.querySelector('input[name=color]').value=color;
+  screen.querySelector('#icon-preview').innerHTML=avatar(color);
+  localStorage.setItem('arena-icon',color);
+}
+screen.addEventListener('input',e=>{if(e.target.name==='color')previewColor(e.target.value);});
+function leaderboard(rows){
+  const accuracy=p=>p.accuracy==null?'—':p.accuracy+'%';
+  const stats=p=>`<div class="pod-stats"><span><b>${p.points}</b> pts</span><span><b>${accuracy(p)}</b> accuracy</span></div>`;
+  const ranks=[2,1,3].filter(rank=>rows.some(p=>p.rank===rank));
+  const steps=ranks.map(rank=>{
+    const players=rows.filter(p=>p.rank===rank);
+    return `<section class="step place-${rank}"><div class="pod-icons">${players.map(p=>avatar(p.color)).join('')}</div><div class="plinth"><div class="place-number"><span>#</span>${rank}</div>${players.map(p=>`<div class="medalist"><strong>${escapeHTML(p.name)}</strong>${stats(p)}</div>`).join('')}</div></section>`;
+  }).join('');
+  const confetti=Array.from({length:26},(_,i)=>`<i style="--x:${(i*37)%100}%;--delay:${(i%7)*.09}s;--spin:${i%2?230:-200}deg;--coat:${palette[i%6]}"></i>`).join('');
+  return `<section class="ceremony"><div class="stage"><div class="confetti" aria-hidden="true">${confetti}</div><small>Final results</small><h1>Match podium</h1><div class="podium">${steps}</div></div><div class="scoreboard"><h2>Full standings</h2><table><thead><tr><th scope="col">Place</th><th scope="col">Player</th><th scope="col">Points</th><th scope="col">Accuracy</th></tr></thead><tbody>${rows.map(p=>`<tr><td>#${p.rank}</td><th scope="row"><div>${avatar(p.color)}<span>${escapeHTML(p.name)}</span></div></th><td>${p.points}</td><td title="${p.points} correct out of ${p.answered??0} answered">${accuracy(p)}</td></tr>`).join('')}</tbody></table>${button('done','Back to home','primary')}</div></section>`;
+}
 function form(mode){
   const create = mode==='create';
   screen.innerHTML='<section class="panel">'+button('home','← Home','back')+'<small>MATCH LOBBY</small><h1>'+(create?'Create game':'Join game')+'</h1><form data-mode="'+mode+'">'+
     (create?'':'<label>Game code<input name="code" value="'+escapeHTML(invite||'')+'" placeholder="A1T6P2" pattern="([A-Za-z][0-9]){3}" maxlength="6" required></label>')+
-    '<label>Your nickname<input name="name" placeholder="Nickname" maxlength="24" required></label>'+
+    '<label>Your nickname<input name="name" placeholder="Nickname" maxlength="24" required></label>'+iconPicker()+
     (create?'<label>Match duration<select name="duration"><option value="1">1 minute</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option><option value="10">10 minutes</option><option value="custom">Custom</option></select></label><label id="custom" hidden>Minutes (1–120)<input name="minutes" type="number" value="5" min="1" max="120" disabled></label>':'')+
     '<button class="primary">'+(create?'Create lobby':'Join lobby')+' →</button></form></section>';
   screen.querySelector('input').focus();
@@ -78,7 +109,7 @@ async function request(action, fields={}){
 function render(){
   const s=state;
   if(s.phase==='lobby'){
-    screen.innerHTML='<section class="panel"><small>LIVE LOBBY · '+s.minutes+' MIN</small><h1>Room lobby</h1><label>Game code</label><div class="code">'+s.code+'</div><div class="actions">'+button('copy','Copy code')+button('invite','Copy invite link')+'</div><h2>Players ('+s.players.length+')</h2><ul>'+s.players.map(n=>'<li>'+escapeHTML(n)+'</li>').join('')+'</ul>'+(s.host?button('start','Start game →','primary'):'<p>Waiting for the host to start…</p>')+'</section>';
+    screen.innerHTML='<section class="panel"><small>LIVE LOBBY · '+s.minutes+' MIN</small><h1>Room lobby</h1><label>Game code</label><div class="code">'+s.code+'</div><div class="actions">'+button('copy','Copy code')+button('invite','Copy invite link')+'</div><h2>Players ('+s.players.length+')</h2><ul>'+s.players.map((n,i)=>'<li class="lobby-player">'+avatar(s.colors?.[i])+escapeHTML(n)+'</li>').join('')+'</ul>'+(s.host?button('start','Start game →','primary'):'<p>Waiting for the host to start…</p>')+'</section>';
   }else if(s.phase==='playing'){
     const q=s.question;
     screen.innerHTML='<section class="panel question-panel"><div class="status"><span>Time left</span><strong id="clock"></strong></div>'+
@@ -86,10 +117,11 @@ function render(){
       (q?'<small>QUESTION '+(s.pos+1)+' · '+escapeHTML(q.area)+'</small>'+(q.scenario?'<p>'+escapeHTML(q.scenario)+'</p>':'')+'<h2>'+escapeHTML(q.stem)+'</h2><div class="answers">'+q.choices.map((choice,i)=>'<button data-choice="'+i+'"><b>'+String.fromCharCode(65+i)+'</b>'+escapeHTML(choice)+'</button>').join('')+'</div>':'<h2>All questions answered</h2><p>Rankings appear when time runs out.</p>')+'</section>';
   }else{
     let rank=0;
-    screen.innerHTML='<section class="panel"><small>FINAL RESULTS</small><h1>Leaderboard</h1><ol>'+s.leaders.map(([name,score],i)=>{
-      if(i===0||score!==s.leaders[i-1][1])rank=i+1;
-      return '<li class="'+(rank===1?'winner':'')+'"><b>#'+rank+'</b> '+escapeHTML(name)+'<strong>'+score+' pts</strong></li>';
-    }).join('')+'</ol>'+button('done','Back to home','primary')+'</section>';
+    const rows=s.standings??s.leaders.map(([name,points],i)=>{
+      if(!i||points!==s.leaders[i-1][1])rank=i+1;
+      return {rank,name,points};
+    });
+    screen.innerHTML=leaderboard(rows);
   }
 }
 function clock(){
@@ -112,6 +144,7 @@ screen.addEventListener('submit',e=>{
 });
 screen.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.color){previewColor(b.dataset.color);return;}
   const a=b.dataset.action;
   if(b.dataset.choice!==undefined){await request('answer',{pos:state.pos,choice:Number(b.dataset.choice)});return;}
   if(a==='copy'||a==='invite'){

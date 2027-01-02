@@ -29,7 +29,7 @@ class MultiplayerTest(unittest.TestCase):
                 host = post("create", name="Host", minutes=1)
                 code = host["code"]
                 self.assertRegex(code, r"^(?:[A-Z][0-9]){3}$")
-                guest = post("join", code=code.lower(), name="Guest")
+                guest = post("join", code=code.lower(), name="Guest",color="#1144cc")
                 def player(action, actor, **data):
                     return post(action, code=code, token=actor["token"], **data)
                 self.assertEqual(player("state",host)["players"], ["Host","Guest"])
@@ -49,10 +49,14 @@ class MultiplayerTest(unittest.TestCase):
                     expected_guest_rank = 2 if actor is host else 1
                     self.assertEqual(player("state",guest)["rank"],expected_guest_rank)
                     self.assertEqual(player("state",host)["rank"],1)
+                wrong = (arena.rooms[code]["deck"][1]["answer"]+1)%4
+                player("answer", guest, pos=1, choice=wrong)
                 with patch.object(arena.time,"monotonic",return_value=arena.rooms[code]["end"]+1):
                     final = player("answer",guest,pos=1,choice=0)
                     self.assertEqual(final["phase"],"finished")
                     self.assertEqual(final["leaders"], [["Host",1],["Guest",1]])
+                    self.assertEqual([(r["rank"], r["accuracy"], r["color"]) for r in final["standings"]],
+                                     [(1,100,"#ac91ff"), (1,50,"#1144cc")])
             finally:
                 server.shutdown()
 

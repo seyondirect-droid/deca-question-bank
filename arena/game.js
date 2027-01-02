@@ -21,7 +21,7 @@ function home(){
   updateStanding();
   lastView='';
   screen.innerHTML=`
-    <section class="hero">
+    <section class="hero home-hero">
       <div class="intro"><small>Marketing cluster</small><h1>Quiz<br><em>Arena<span>.</span></em></h1>
       <p>Race the clock with your chapter.<br>Rank by accuracy (80%) and points (20%).</p></div>
       <div class="deck" aria-hidden="true">
@@ -31,7 +31,7 @@ function home(){
         <i class="spark s1">✧</i><i class="spark s2">✦</i>
       </div>
     </section>
-    <div class="cards">
+    <div class="cards home-actions">
       <button class="card host" data-action="create"><span class="tile" aria-hidden="true">＋</span><span><strong>Create game</strong><span class="detail">Set the timer and invite your players.</span></span><b aria-hidden="true">↗</b></button>
       <button class="card join" data-action="join"><span class="tile" aria-hidden="true">⌁</span><span><strong>Enter game code</strong><span class="detail">Join a friend's room.</span></span><b aria-hidden="true">↗</b></button>
     </div>`;
@@ -46,16 +46,64 @@ function avatar(color){
   const dark=.2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]<.18;
   return `<span class="avatar" aria-hidden="true" style="--coat:${color};--features:${dark?'#fff':'#211932'}"><i></i></span>`;
 }
-function iconPicker(){
-  const color=safeColor(localStorage.getItem('arena-icon'));
-  return `<fieldset class="icon-picker"><legend>Your icon</legend><div class="picker-body"><div id="icon-preview">${avatar(color)}</div><div class="color-tools"><div class="swatches">${palette.map(c=>`<button type="button" data-color="${c}" aria-label="Choose ${c}" style="--coat:${c}"></button>`).join('')}</div><label class="custom-color">Custom color <input type="color" name="color" value="${color}"></label></div></div></fieldset>`;
+const colorNames=['Lavender','Bubblegum','Peach','Marigold','Mint','Sky'];
+const colorPattern=/^#[0-9a-f]{6}$/i;
+function colorShades(color){
+  const base=[1,3,5].map(i=>parseInt(color.slice(i,i+2),16));
+  return [
+    base.map(v=>Math.round(v+(255-v)*.62)),
+    base.map(v=>Math.round(v+(255-v)*.32)),
+    base,
+    base.map(v=>Math.round(v*.76)),
+    base.map(v=>Math.round(v*.48))
+  ].map(rgb=>'#'+rgb.map(v=>v.toString(16).padStart(2,'0')).join(''));
 }
-function previewColor(color){
-  screen.querySelector('input[name=color]').value=color;
-  screen.querySelector('#icon-preview').innerHTML=avatar(color);
+function shadeButtons(base,current){
+  return colorShades(base).map((c,i)=>`<button type="button" data-shade="${c}" aria-label="${['Lightest','Light','Original','Deep','Darkest'][i]} ${c}" aria-pressed="${c===current}" style="--coat:${c}"></button>`).join('');
+}
+function iconPicker(){
+  const color=safeColor(localStorage.getItem('arena-icon')).toLowerCase();
+  return `<fieldset class="icon-picker avatar-studio">
+    <legend>Avatar studio</legend>
+    <div class="studio-stage"><span class="studio-star one" aria-hidden="true">✦</span><span class="studio-star two" aria-hidden="true">✧</span><div id="icon-preview">${avatar(color)}</div></div>
+    <div class="studio-tools">
+      <div class="studio-tool-heading"><strong>Color presets</strong><button type="button" class="shuffle" data-shuffle aria-label="Randomize avatar color"><span aria-hidden="true">⤨</span> Surprise me</button></div>
+      <div class="swatches">${palette.map((c,i)=>`<button type="button" data-color="${c}" aria-label="${colorNames[i]}, ${c}" aria-pressed="${c===color}" style="--coat:${c}"></button>`).join('')}</div>
+      <div class="studio-shade"><strong>Shades</strong><div class="swatches" id="studio-shades">${shadeButtons(color,color)}</div></div>
+      <div class="studio-custom"><label class="custom-color">Custom color <input type="color" name="color" value="${color}"></label><label class="hex-control">Hex <input id="avatar-hex" type="text" value="${color.toUpperCase()}" maxlength="7" spellcheck="false" pattern="#?[0-9a-fA-F]{6}"></label></div>
+    </div>
+  </fieldset>`;
+}
+function previewColor(color,{fromShade=false,animate=false,fromHex=false}={}){
+  color=safeColor(color).toLowerCase();
+  const studio=screen.querySelector('.avatar-studio');
+  studio.querySelector('input[name=color]').value=color;
+  if(!fromHex)studio.querySelector('#avatar-hex').value=color.toUpperCase();
+  const preview=studio.querySelector('#icon-preview');
+  preview.innerHTML=avatar(color);
+  studio.querySelectorAll('[data-color]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.color===color));
+  if(fromShade){
+    studio.querySelectorAll('[data-shade]').forEach(el=>el.setAttribute('aria-pressed',el.dataset.shade===color));
+  }else{
+    studio.querySelector('#studio-shades').innerHTML=shadeButtons(color,color);
+  }
+  if(animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    preview.firstElementChild.animate([
+      {transform:'translateY(2px) rotate(-8deg) scale(1.07,.91)',offset:0},
+      {transform:'translateY(-17px) rotate(9deg) scale(.94,1.07)',offset:.46},
+      {transform:'translateY(1px) rotate(-2deg) scale(1.04,.96)',offset:.78},
+      {transform:'none',offset:1}
+    ],{duration:490,easing:'cubic-bezier(.22,.78,.3,1)'});
+  }
   localStorage.setItem('arena-icon',color);
 }
-screen.addEventListener('input',e=>{if(e.target.name==='color')previewColor(e.target.value);});
+screen.addEventListener('input',e=>{
+  if(e.target.name==='color')previewColor(e.target.value);
+  if(e.target.id==='avatar-hex'){
+    const value='#'+e.target.value.replace(/^#/,'');
+    if(colorPattern.test(value))previewColor(value,{fromHex:true});
+  }
+});
 function leaderboard(rows){
   const accuracy=p=>p.accuracy==null?'—':p.accuracy+'%';
   const stats=p=>`<div class="pod-stats"><span><b>${p.total??"—"}</b> score</span><span><b>${p.points}</b> pts</span><span><b>${accuracy(p)}</b> accuracy</span></div>`;
@@ -69,12 +117,19 @@ function leaderboard(rows){
 }
 function form(mode){
   const create = mode==='create';
-  screen.innerHTML='<section class="panel">'+button('home','← Home','back')+'<small>MATCH LOBBY</small><h1>'+(create?'Create game':'Join game')+'</h1><form data-mode="'+mode+'">'+
-    (create?'':'<label>Game code<input name="code" value="'+escapeHTML(invite||'')+'" placeholder="A1T6P2" pattern="([A-Za-z][0-9]){3}" maxlength="6" required></label>')+
-    '<label>Your nickname<input name="name" placeholder="Nickname" maxlength="24" required></label>'+iconPicker()+
-    (create?'<label>Match duration<select name="duration"><option value="1">1 minute</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option><option value="10">10 minutes</option><option value="custom">Custom</option></select></label><label id="custom" hidden>Minutes (1–120)<input name="minutes" type="number" value="5" min="1" max="120" disabled></label>':'')+
-    '<button class="primary">'+(create?'Create lobby':'Join lobby')+' →</button></form></section>';
-  screen.querySelector('input').focus();
+  screen.innerHTML=`<section class="panel setup-screen ${mode}-screen">
+    ${button('home','← Home','back')}<div class="setup-header"><span aria-hidden="true">${create?'＋':'↗'}</span><h1>${create?'Create game':'Join game'}</h1></div>
+    <form data-mode="${mode}" class="setup-form">
+      <div class="setup-fields">
+        ${create?'':'<label>Game code<input name="code" value="'+escapeHTML(invite||'')+'" placeholder="A1T6P2" pattern="([A-Za-z][0-9]){3}" maxlength="6" required></label>'}
+        <label>Your nickname<input name="name" placeholder="Nickname" maxlength="24" required></label>
+        ${create?'<label>Match duration<select name="duration"><option value="1">1 minute</option><option value="3">3 minutes</option><option value="5" selected>5 minutes</option><option value="10">10 minutes</option><option value="custom">Custom</option></select></label><label id="custom" hidden>Minutes (1–120)<input name="minutes" type="number" value="5" min="1" max="120" disabled></label>':''}
+      </div>
+      ${iconPicker()}
+      <button class="primary setup-submit">${create?'Create lobby':'Join lobby'} <span aria-hidden="true">→</span></button>
+    </form>
+  </section>`;
+  screen.querySelector('.setup-fields input').focus({preventScroll:true});
 }
 async function request(action, fields={}){
   if(busy){
@@ -156,7 +211,12 @@ screen.addEventListener('submit',e=>{
 });
 screen.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.color){previewColor(b.dataset.color);return;}
+  if(b.dataset.color){previewColor(b.dataset.color,{animate:true});return;}
+  if(b.dataset.shade){previewColor(b.dataset.shade,{fromShade:true,animate:true});return;}
+  if(b.hasAttribute('data-shuffle')){
+    const color='#'+Math.floor(Math.random()*0x1000000).toString(16).padStart(6,'0');
+    previewColor(color,{animate:true});return;
+  }
   const a=b.dataset.action;
   if(b.dataset.choice!==undefined){if(reveal||b.disabled)return;screen.querySelectorAll('[data-choice]').forEach(el=>el.disabled=true);await request('answer',{pos:state.pos,choice:Number(b.dataset.choice)});if(!busy&&!reveal&&state?.phase==='playing')render();return;}
   if(a==='copy'||a==='invite'){

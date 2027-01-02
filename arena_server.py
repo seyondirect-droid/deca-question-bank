@@ -82,6 +82,8 @@ def game(action, data):
     state = dict(code=code, token=token, host=room["host"] == token, phase=phase, minutes=room["minutes"],
                  players=[p["name"] for p in room["players"].values()], pos=player["pos"], score=player["score"],
                  remaining=max(0,room["end"]-now), feedback=player["feedback"])
+    if phase == "playing":
+        state["rank"] = 1 + sum(p["score"] > player["score"] for p in room["players"].values())
     if phase == "playing" and player["pos"] < len(questions):
         q = room["deck"][player["pos"]]
         state["question"] = {k:q[k] for k in ("area","scenario","stem","choices")}

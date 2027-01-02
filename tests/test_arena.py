@@ -37,6 +37,7 @@ class MultiplayerTest(unittest.TestCase):
                     player("start",guest)
                 first = player("start",host)
                 self.assertEqual(first["question"], player("state",guest)["question"])
+                self.assertEqual(first["rank"],1)
                 self.assertNotIn("answer",first["question"])
                 with self.assertRaises(HTTPError):
                     post("join",code=code,name="Late")
@@ -45,6 +46,9 @@ class MultiplayerTest(unittest.TestCase):
                     for _ in range(2):
                         result = player("answer",actor,pos=0,choice=answer)
                         self.assertEqual((result["pos"],result["score"]), (1,1))
+                    expected_guest_rank = 2 if actor is host else 1
+                    self.assertEqual(player("state",guest)["rank"],expected_guest_rank)
+                    self.assertEqual(player("state",host)["rank"],1)
                 with patch.object(arena.time,"monotonic",return_value=arena.rooms[code]["end"]+1):
                     final = player("answer",guest,pos=1,choice=0)
                     self.assertEqual(final["phase"],"finished")

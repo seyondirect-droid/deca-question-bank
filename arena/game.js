@@ -3,9 +3,19 @@ const message = document.querySelector('#message');
 const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const invite = new URL(location.href).searchParams.get('join')?.toUpperCase();
 let session = JSON.parse(sessionStorage.getItem('arena-session') || 'null');
+let pendingAction;
 let state, busy = false, deadline = 0, lastView = '';
 const button = (action,label,style='') => '<button class="'+style+'" data-action="'+action+'">'+label+'</button>';
+function updateStanding(){
+  const header=document.querySelector('header');
+  const playing=state?.phase==='playing';
+  header.classList.toggle('in-match',playing);
+  const label=playing ? 'Rank #'+(state.rank ?? '—')+' · '+state.score+(state.score===1?' point':' points') : 'Marketing Cluster';
+  const badge=header.querySelector('span');
+  if(badge.textContent!==label)badge.textContent=label;
+}
 function home(){
+  updateStanding();
   lastView='';
   screen.innerHTML='<section class="hero"><div><small>DECA MARKETING</small><h1>Quiz Arena<span>.</span></h1><p>One clock. One point per correct answer.<br>Challenge your chapter to a live exam round.</p></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="gem">◆</div><b>✦</b><i>✦</i></div></section><h2>Play a game</h2><div class="cards">'+
     '<button class="card" data-action="create"><span class="tile">＋</span><strong>Create game</strong><span>Set the timer and invite your players.</span><b>Host a room →</b></button>'+
@@ -21,7 +31,10 @@ function form(mode){
   screen.querySelector('input').focus();
 }
 async function request(action, fields={}){
-  if(busy)return;
+  if(busy){
+    if(action!=='state' && !pendingAction)pendingAction={action,fields};
+    return;
+  }
   busy=true;
   try{
     const base=window.ARENA_SERVER || (location.protocol==='file:'?'http://127.0.0.1:8732':'');
@@ -36,11 +49,16 @@ async function request(action, fields={}){
     }
     state=data; deadline=Date.now()+data.remaining*1000;
     message.textContent='';
-    const key=JSON.stringify({...data,remaining:0});
+    updateStanding();
+    const key=JSON.stringify({...data,remaining:0,rank:0});
     if(key!==lastView){lastView=key;render();}
     clock();
   }catch(err){message.textContent=err instanceof TypeError?'Could not reach the game server. Check your connection and try again.':err.message;}
-  finally{busy=false;}
+  finally{
+    busy=false;
+    const next=pendingAction;pendingAction=null;
+    if(next && session)request(next.action,next.fields);
+  }
 }
 function render(){
   const s=state;
@@ -48,7 +66,7 @@ function render(){
     screen.innerHTML='<section class="panel"><small>LIVE LOBBY · '+s.minutes+' MIN</small><h1>Room lobby</h1><label>Game code</label><div class="code">'+s.code+'</div><div class="actions">'+button('copy','Copy code')+button('invite','Copy invite link')+'</div><h2>Players ('+s.players.length+')</h2><ul>'+s.players.map(n=>'<li>'+escapeHTML(n)+'</li>').join('')+'</ul>'+(s.host?button('start','Start game →','primary'):'<p>Waiting for the host to start…</p>')+'</section>';
   }else if(s.phase==='playing'){
     const q=s.question;
-    screen.innerHTML='<section class="panel"><div class="status"><strong id="clock"></strong><strong>'+s.score+' points</strong></div>'+
+    screen.innerHTML='<section class="panel"><div class="status"><span>Time left</span><strong id="clock"></strong></div>'+
       (s.feedback?'<p role="status" class="feedback">'+escapeHTML(s.feedback)+'</p>':'')+
       (q?'<small>QUESTION '+(s.pos+1)+' · '+escapeHTML(q.area)+'</small>'+(q.scenario?'<p>'+escapeHTML(q.scenario)+'</p>':'')+'<h2>'+escapeHTML(q.stem)+'</h2><div class="answers">'+q.choices.map((choice,i)=>'<button data-choice="'+i+'"><b>'+String.fromCharCode(65+i)+'</b>'+escapeHTML(choice)+'</button>').join('')+'</div>':'<h2>All questions answered</h2><p>Rankings appear when time runs out.</p>')+'</section>';
   }else{
@@ -93,5 +111,5 @@ screen.addEventListener('click',async e=>{
 });
 if(session&&(!invite||invite===session.code)){request('state');}
 else{session=null;if(invite)form('join');else home();}
-setInterval(()=>{if(session&&(!state||state.phase==='lobby'))request('state');},1500);
+setInterval(()=>{if(session&&state?.phase!=='finished')request('state');},1500);
 setInterval(clock,250);
